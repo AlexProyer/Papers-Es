@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-11-29T20:45:04Z",
-  "latest": "2026-11-29",
+  "generated_at": "2026-12-01T02:48:37Z",
+  "latest": "2026-12-01",
   "days": [
+    {
+      "date": "2026-12-01",
+      "paper_count": 1,
+      "sources": [
+        "HuggingFace Daily Papers"
+      ],
+      "file": "2026-12-01.json"
+    },
     {
       "date": "2026-11-29",
       "paper_count": 0,

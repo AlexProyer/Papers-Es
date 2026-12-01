@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-01",
+  "report_type": "filtrado",
+  "evaluated": 30,
+  "selected": 1,
+  "papers": [
+    {
+      "id": "arxiv:2611.29912",
+      "rank": 1,
+      "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+      "authors": [
+        "Jiarui Guo",
+        "Jinkai Zhang",
+        "Yuanhong Yu",
+        "Yongchen Zai"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.29912",
+      "pdf_url": "https://arxiv.org/pdf/2611.29912",
+      "score": 54,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+5)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or image--text records. However, dense scene-graph representations impose substantial reasoning and context overhead on multimodal large language models, while image--text records cannot be directly converted into executable geometric routes. To address these limitations, we propose SuperNav-1.5, an agentic navigation system equipped with a structured spatial memory constructed by the agent. The memory consists of an area-segmented occupancy map annotated with agent-maintained, map-grounded memory nodes. This map guides the agent toward unvisited areas and provides executable routes to known locations. For multi-session navigation, we introduce agent-guided relocalization, whereby the agent infers an area prior from current observations and stored memory records to constrain geometric matching and localize the robot within the stored map. Together, these designs enable efficient navigation across session and successive object goals. Experiments show that our method outperforms baselines on single-object, multi-object, and demand-driven navigation benchmarks, with particularly strong gains in path efficiency. Multi-session evaluation demonstrates that the constructed memory can be reused, while deployment on a real quadruped robot further shows the system's applicability. Project Page: https://zju3dv.github.io/SuperNav-1.5/",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "SuperNav-1.5 introduce una memoria espacial estructurada para que los agentes naveguen eficientemente entre sesiones y alcancen múltiples objetivos.",
+        "problema": "Los sistemas de navegación actuales sufren por la ineficiencia en la memoria a nivel de escena, ya sea por el alto coste de los grafos de escena o la incapacidad de los registros de texto/imagen para generar rutas geométricas directas.",
+        "propuesta": "Proponemos SuperNav-1.5, un sistema de navegación con una memoria espacial estructurada. Esta memoria usa un mapa de ocupación segmentado por áreas con nodos de memoria que guían al agente hacia áreas no visitadas y proporcionan rutas ejecutables. Incluye una relocalización guiada por el agente para la navegación multi-sesión.",
+        "resultados": "SuperNav-1.5 supera a los métodos de referencia en navegación de un solo objeto, múltiples objetos y bajo demanda, mostrando mejoras significativas en la eficiencia de la ruta. La memoria construida es reutilizable en múltiples sesiones y se ha demostrado su aplicabilidad en un robot cuadrúpedo real.",
+        "por_que_importa": "Permite una navegación más eficiente y robusta en entornos complejos, reduciendo la necesidad de recalcular rutas y facilitando la consecución de objetivos sucesivos o a lo largo del tiempo, con potencial para robots y sistemas autónomos.",
+        "tags": [
+          "navegacion autonoma",
+          "memoria espacial",
+          "inteligencia artificial",
+          "vision por computador",
+          "sistemas multi-agente",
+          "robotica"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-01T02:48:37Z"
+      }
+    }
+  ],
+  "generated_at": "2026-12-01T02:48:37Z"
+}

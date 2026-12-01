@@ -14512,5 +14512,22 @@
     ],
     "model": "gemini-2.5-flash-lite",
     "generated_at": "2026-11-27T21:29:56Z"
+  },
+  "arxiv:2611.29912": {
+    "tldr": "SuperNav-1.5 introduce una memoria espacial estructurada para que los agentes naveguen eficientemente entre sesiones y alcancen múltiples objetivos.",
+    "problema": "Los sistemas de navegación actuales sufren por la ineficiencia en la memoria a nivel de escena, ya sea por el alto coste de los grafos de escena o la incapacidad de los registros de texto/imagen para generar rutas geométricas directas.",
+    "propuesta": "Proponemos SuperNav-1.5, un sistema de navegación con una memoria espacial estructurada. Esta memoria usa un mapa de ocupación segmentado por áreas con nodos de memoria que guían al agente hacia áreas no visitadas y proporcionan rutas ejecutables. Incluye una relocalización guiada por el agente para la navegación multi-sesión.",
+    "resultados": "SuperNav-1.5 supera a los métodos de referencia en navegación de un solo objeto, múltiples objetos y bajo demanda, mostrando mejoras significativas en la eficiencia de la ruta. La memoria construida es reutilizable en múltiples sesiones y se ha demostrado su aplicabilidad en un robot cuadrúpedo real.",
+    "por_que_importa": "Permite una navegación más eficiente y robusta en entornos complejos, reduciendo la necesidad de recalcular rutas y facilitando la consecución de objetivos sucesivos o a lo largo del tiempo, con potencial para robots y sistemas autónomos.",
+    "tags": [
+      "navegacion autonoma",
+      "memoria espacial",
+      "inteligencia artificial",
+      "vision por computador",
+      "sistemas multi-agente",
+      "robotica"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-01T02:48:37Z"
   }
 }
