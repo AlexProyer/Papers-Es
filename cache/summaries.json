@@ -14529,5 +14529,70 @@
     ],
     "model": "gemini-2.5-flash-lite",
     "generated_at": "2026-12-01T02:48:37Z"
+  },
+  "arxiv:2612.02356": {
+    "tldr": "Sage-Med-Harness revoluciona la creación de agentes de IA médica al estandarizar componentes y componerlos automáticamente.",
+    "problema": "Escalar agentes de IA a diversas tareas médicas se ve obstaculizado por la configuración manual de recursos y controles de ejecución.",
+    "propuesta": "Sage-Med-Harness es un framework abierto que crea agentes médicos bajo demanda, combinando un ecosistema unificado de más de 10,000 componentes médicos estandarizados con un compositor de 'harness' que evoluciona conjuntamente.",
+    "resultados": "El resumen no especifica resultados numéricos concretos, pero menciona la estandarización de más de 10,000 componentes médicos.",
+    "por_que_importa": "Permite una creación y despliegue más eficientes y escalables de agentes de IA para investigación biomédica y atención clínica, superando las limitaciones de la configuración manual.",
+    "tags": [
+      "IA médica",
+      "framework",
+      "escalabilidad",
+      "componentes",
+      "automatización",
+      "ciberseguridad"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-02T11:02:20Z"
+  },
+  "arxiv:2612.02084": {
+    "tldr": "Sage-Interaction revoluciona los asistentes IA permitiendo conversaciones fluidas mientras realizan tareas complejas en segundo plano.",
+    "problema": "Los asistentes IA actuales tienen dificultades para mantener conversaciones en tiempo real mientras ejecutan tareas que requieren más tiempo, lo que lleva a interrupciones o respuestas lentas.",
+    "propuesta": "Se propone Sage-Interaction, un modelo de interacción omnidireccional que combina comunicación full-duplex con delegación de tareas agentic mediante ejecución asíncrona en segundo plano.",
+    "resultados": "El resumen no especifica resultados numéricos concretos, pero menciona la generación de datos de interacción mediante un sistema multi-agente para entrenar el modelo en escenarios del mundo real.",
+    "por_que_importa": "Permite crear asistentes IA más eficientes y naturales, capaces de gestionar conversaciones y tareas complejas simultáneamente, mejorando la experiencia del usuario en la vida cotidiana y el trabajo científico.",
+    "tags": [
+      "asistentes IA",
+      "interacción humano-computadora",
+      "tareas asíncronas",
+      "delegación de tareas",
+      "conversación en tiempo real"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-02T11:02:48Z"
+  },
+  "arxiv:2612.01696": {
+    "tldr": "PoolBot, un robot humanoide, aprende a jugar billar con precisión, superando desafíos de movimiento y uso de herramientas.",
+    "problema": "Los robots humanoides tienen dificultades para combinar la locomoción con el uso preciso de herramientas, como se requiere en tareas como jugar al billar, donde pequeños errores en el lanzamiento de la bola de taco pueden hacer fallar la carambola.",
+    "propuesta": "Se presenta PoolBot, un robot humanoide diseñado específicamente para jugar al billar, capaz de moverse por la escena y realizar disparos precisos sin que el taco toque la mesa u otras bolas.",
+    "resultados": "El resumen no especifica resultados numéricos concretos, pero indica que el robot aborda los desafíos de precisión y posicionamiento necesarios para jugar al billar.",
+    "por_que_importa": "Demuestra el avance de los robots humanoides en tareas complejas que requieren coordinación de movimiento y manipulación fina, abriendo puertas a aplicaciones más sofisticadas en robótica de servicio y manufactura.",
+    "tags": [
+      "robótica humanoide",
+      "inteligencia artificial",
+      "billlar",
+      "control de movimiento",
+      "uso de herramientas"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-02T11:02:57Z"
+  },
+  "arxiv:2611.40962": {
+    "tldr": "InsightPro condensa conocimiento de investigación en IA, facilitando el descubrimiento científico autónomo para agentes.",
+    "problema": "La ideación de investigación y la conexión de ideas a través de la literatura son pasos cruciales pero complejos para el descubrimiento científico autónomo.",
+    "propuesta": "Se introduce InsightPro, una base de datos que sintetiza investigación en IA en 'insights' y problemas compactos, vinculados a sus fuentes, para mejorar el contexto de trabajo de los agentes.",
+    "resultados": "El resumen no especifica resultados numéricos, pero describe la funcionalidad de InsightPro para organizar conocimiento y facilitar el acceso a él por parte de agentes.",
+    "por_que_importa": "Permite a los agentes de IA acceder y razonar sobre conocimiento científico de forma más eficiente, acelerando el descubrimiento y la innovación en investigación.",
+    "tags": [
+      "IA",
+      "Investigación Autónoma",
+      "Gestión del Conocimiento",
+      "Descubrimiento Científico",
+      "Bases de Datos"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-02T11:03:06Z"
   }
 }

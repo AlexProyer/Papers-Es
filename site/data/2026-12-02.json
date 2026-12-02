@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-02",
+  "report_type": "filtrado",
+  "evaluated": 30,
+  "selected": 4,
+  "papers": [
+    {
+      "id": "arxiv:2612.02356",
+      "rank": 1,
+      "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+      "authors": [
+        "Jiashi Lin",
+        "Jianghan Shen",
+        "Chenyu Wang",
+        "Jie Huang"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02356",
+      "pdf_url": "https://arxiv.org/pdf/2612.02356",
+      "score": 63,
+      "topics": [
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: LLM"
+      ],
+      "abstract_en": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a co-evolving harness composer. The ecosystem standardizes over 10,000 medical components, combining open-source domain resources with runtime controls extracted from published studies. It audits each...",
+      "abstract_full": false,
+      "summary_es": {
+        "tldr": "Sage-Med-Harness revoluciona la creación de agentes de IA médica al estandarizar componentes y componerlos automáticamente.",
+        "problema": "Escalar agentes de IA a diversas tareas médicas se ve obstaculizado por la configuración manual de recursos y controles de ejecución.",
+        "propuesta": "Sage-Med-Harness es un framework abierto que crea agentes médicos bajo demanda, combinando un ecosistema unificado de más de 10,000 componentes médicos estandarizados con un compositor de 'harness' que evoluciona conjuntamente.",
+        "resultados": "El resumen no especifica resultados numéricos concretos, pero menciona la estandarización de más de 10,000 componentes médicos.",
+        "por_que_importa": "Permite una creación y despliegue más eficientes y escalables de agentes de IA para investigación biomédica y atención clínica, superando las limitaciones de la configuración manual.",
+        "tags": [
+          "IA médica",
+          "framework",
+          "escalabilidad",
+          "componentes",
+          "automatización",
+          "ciberseguridad"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-02T11:02:20Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.02084",
+      "rank": 2,
+      "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+      "authors": [
+        "Luxin Xu",
+        "Zhiqiu Zhang",
+        "Song Dai",
+        "Futing Wang"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02084",
+      "pdf_url": "https://arxiv.org/pdf/2612.02084",
+      "score": 61,
+      "topics": [
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+4)",
+        "🎯 temas: AI agents"
+      ],
+      "abstract_en": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can take substantially longer than a conversational response. We present Sage-Interaction, an interaction omni-model that combines full-duplex communication with agentic task delegation through asynchronous background execution. To train Sage-Interaction, we develop a role-playing multi-agent system that generates interaction data from real-world scenarios, such as travel planning and scientific calculation. We further introduce an asymmetric objective for audio-video supervision to account for...",
+      "abstract_full": false,
+      "summary_es": {
+        "tldr": "Sage-Interaction revoluciona los asistentes IA permitiendo conversaciones fluidas mientras realizan tareas complejas en segundo plano.",
+        "problema": "Los asistentes IA actuales tienen dificultades para mantener conversaciones en tiempo real mientras ejecutan tareas que requieren más tiempo, lo que lleva a interrupciones o respuestas lentas.",
+        "propuesta": "Se propone Sage-Interaction, un modelo de interacción omnidireccional que combina comunicación full-duplex con delegación de tareas agentic mediante ejecución asíncrona en segundo plano.",
+        "resultados": "El resumen no especifica resultados numéricos concretos, pero menciona la generación de datos de interacción mediante un sistema multi-agente para entrenar el modelo en escenarios del mundo real.",
+        "por_que_importa": "Permite crear asistentes IA más eficientes y naturales, capaces de gestionar conversaciones y tareas complejas simultáneamente, mejorando la experiencia del usuario en la vida cotidiana y el trabajo científico.",
+        "tags": [
+          "asistentes IA",
+          "interacción humano-computadora",
+          "tareas asíncronas",
+          "delegación de tareas",
+          "conversación en tiempo real"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-02T11:02:48Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.01696",
+      "rank": 3,
+      "title": "PoolBot: A Humanoid Robot for Playing Complete Racks of Pool",
+      "authors": [
+        "Haotian Meng",
+        "Ting Huang",
+        "Mingju Gao",
+        "Hao Tang"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01696",
+      "pdf_url": "https://arxiv.org/pdf/2612.01696",
+      "score": 57,
+      "topics": [
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🎯 temas: AI agents"
+      ],
+      "abstract_en": "Humanoid robots have made rapid progress in locomotion and whole-body control, but still struggle with tasks that combine moving around a scene with precise tool use. Pool is one such task: a small error in the cue ball's launch direction makes the object ball miss the pocket, and before each shot the robot must walk to a spot from which it can strike without the cue touching the table or other balls. To address these challenges, we present PoolBot, a...",
+      "abstract_full": false,
+      "summary_es": {
+        "tldr": "PoolBot, un robot humanoide, aprende a jugar billar con precisión, superando desafíos de movimiento y uso de herramientas.",
+        "problema": "Los robots humanoides tienen dificultades para combinar la locomoción con el uso preciso de herramientas, como se requiere en tareas como jugar al billar, donde pequeños errores en el lanzamiento de la bola de taco pueden hacer fallar la carambola.",
+        "propuesta": "Se presenta PoolBot, un robot humanoide diseñado específicamente para jugar al billar, capaz de moverse por la escena y realizar disparos precisos sin que el taco toque la mesa u otras bolas.",
+        "resultados": "El resumen no especifica resultados numéricos concretos, pero indica que el robot aborda los desafíos de precisión y posicionamiento necesarios para jugar al billar.",
+        "por_que_importa": "Demuestra el avance de los robots humanoides en tareas complejas que requieren coordinación de movimiento y manipulación fina, abriendo puertas a aplicaciones más sofisticadas en robótica de servicio y manufactura.",
+        "tags": [
+          "robótica humanoide",
+          "inteligencia artificial",
+          "billlar",
+          "control de movimiento",
+          "uso de herramientas"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-02T11:02:57Z"
+      }
+    },
+    {
+      "id": "arxiv:2611.40962",
+      "rank": 4,
+      "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
+      "authors": [
+        "Hanzuo Liu",
+        "Kaicheng Yang",
+        "Junfeng Tian",
+        "Defeng Zhou"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-11-30",
+      "url": "https://arxiv.org/abs/2611.40962",
+      "pdf_url": "https://arxiv.org/pdf/2611.40962",
+      "score": 52,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+3)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Research ideation is a pivotal first step toward autonomous scientific discovery. Human researchers often identify important problems in accumulated literature knowledge and connect insights within or across fields to propose new explanations or mechanisms for solving problems. Inspired by this process, we combine reusable external knowledge organization with reasoning in an agent's limited working context. We introduce InsightPro, a literature database that synthesizes AI research into compact insights and problems linked to supporting papers, enabling agents to access a field's...",
+      "abstract_full": false,
+      "summary_es": {
+        "tldr": "InsightPro condensa conocimiento de investigación en IA, facilitando el descubrimiento científico autónomo para agentes.",
+        "problema": "La ideación de investigación y la conexión de ideas a través de la literatura son pasos cruciales pero complejos para el descubrimiento científico autónomo.",
+        "propuesta": "Se introduce InsightPro, una base de datos que sintetiza investigación en IA en 'insights' y problemas compactos, vinculados a sus fuentes, para mejorar el contexto de trabajo de los agentes.",
+        "resultados": "El resumen no especifica resultados numéricos, pero describe la funcionalidad de InsightPro para organizar conocimiento y facilitar el acceso a él por parte de agentes.",
+        "por_que_importa": "Permite a los agentes de IA acceder y razonar sobre conocimiento científico de forma más eficiente, acelerando el descubrimiento y la innovación en investigación.",
+        "tags": [
+          "IA",
+          "Investigación Autónoma",
+          "Gestión del Conocimiento",
+          "Descubrimiento Científico",
+          "Bases de Datos"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-02T11:03:06Z"
+      }
+    }
+  ],
+  "generated_at": "2026-12-02T11:03:06Z"
+}
