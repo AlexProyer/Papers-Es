@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-03",
+  "report_type": "filtrado",
+  "evaluated": 191,
+  "selected": 6,
+  "papers": [
+    {
+      "id": "arxiv:2612.04258v1",
+      "rank": 1,
+      "title": "Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU",
+      "authors": [
+        "Arseniy Shishaev",
+        "Nicolò Magnante"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.LG]",
+      "category": "cs.LG",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04258v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04258v1",
+      "score": 58,
+      "topics": [
+        "anomaly detection",
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+8)",
+        "🎯 temas: anomaly detection, LLM, AI agents"
+      ],
+      "abstract_en": "As AI-assisted development accelerates code churn, log templates and failure modes evolve too quickly for supervised anomaly detectors, which break down on unseen systems. 7B-8B LLM-based detectors transfer better but are too slow and expensive to run on GPUs over high-volume log streams, and existing cross-system methods rely on offline warm-up splits rather than adapting live. Meanwhile, LLM agents can now act as automated alert investigators that return triage feedback online, letting a fast CPU first-stage model catch novel faults from day one while keeping investigator calls low. We present Superlog Photon 1.0 (Photon), a CPU-first log anomaly detection model built for this two-stage triage loop on unseen systems with no offline warm-up. Photon pairs a compact 33.4M-parameter text encoder for zero-shot scoring with lightweight online adaptation from investigator feedback and simple window-level signals. Evaluated online from the first log line across 29.7 million log lines from four unseen systems (BGL, Liberty, Spirit, Thunderbird), with each model trained only on the other three, Photon achieves 0.9894 Mean F1 (0.9871 +/- 0.0018 across 3 seeds), 0.9813 Mean Recall, and 0.23% mean window false discovery rate, at 0.068-0.103 ms per 100-line window on a single CPU core (10x-85x faster than LSTM/MoE baselines). Versus escalating every unseen template to an investigator, Photon cuts calls 39.5x (6,011 to 152, filtering 98.3% of benign templates); versus Claude Opus with verdict caching, it matches F1 (0.9894 vs. 0.9893) with 3.65x fewer investigator calls and 65,700x lower steady-state per-window latency. On identical chronological 50/50 splits, Photon reaches 0.9809 Mean F1 (0.63% FDR) at a 1% query budget and 0.9824 at 2%, outperforming reproduced LogMoE (0.4747 at 1%) and LogAction (0.8568 at 2%), and achieves 0.9800 F1 (0.20% FDR) on the LogAction 20-line BGL split.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Superlog Photon 1.0: Detección de anomalías en logs en CPU, 65,000x más rápido que LLMs, con precisión de vanguardia.",
+        "problema": "Los detectores de anomalías en logs fallan con sistemas nuevos y cambian rápidamente. Los LLMs son precisos pero demasiado lentos y costosos para procesar grandes volúmenes de logs en tiempo real.",
+        "propuesta": "Superlog Photon 1.0, un modelo de detección de anomalías en logs para CPU, utiliza un codificador de texto compacto y adaptación online con feedback de investigadores y señales de ventana para funcionar sin pre-entrenamiento offline.",
+        "resultados": "En 4 sistemas no vistos, Photon logró un F1 Mean de 0.9894 con una latencia de 0.068-0.103 ms por ventana de 100 líneas en una sola CPU. Redujo las llamadas a investigadores en 39.5x y igualó la precisión de Claude Opus con 65,700x menos latencia.",
+        "por_que_importa": "Permite la detección de anomalías en logs en tiempo real y de bajo costo en sistemas desconocidos, reduciendo drásticamente la carga en investigadores humanos y mejorando la eficiencia operativa.",
+        "tags": [
+          "detección de anomalías",
+          "logs",
+          "CPU",
+          "LLM",
+          "ciberseguridad",
+          "rendimiento"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-03T15:10:30Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.03867v1",
+      "rank": 2,
+      "title": "EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation",
+      "authors": [
+        "Riasad Alvi",
+        "Md. Ahashan Habib",
+        "Md. Faiyaz Abdullah Sayeedi"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CL]",
+      "category": "cs.CL",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03867v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03867v1",
+      "score": 53,
+      "topics": [
+        "LLM",
+        "AI agents",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+3)",
+        "🎯 temas: LLM, AI agents, adversarial ML"
+      ],
+      "abstract_en": "Large language models have shown promise in automating research ideation, yet their quality is fundamentally constrained by the frozen parametric knowledge encoded during pre-training. We introduce EGAL (Evidence-Grounded Adversarial Learning), an inference-time multi-agent framework that addresses this limitation by grounding every adversarial optimisation step in dynamically retrieved external evidence. An Optimizer agent converts identified weaknesses into targeted literature queries within the same inference call, injecting retrieved contrasting papers into each subsequent revision step. A Dual-Criterion Discriminator enforces convergence only when the revised idea both improves over the previous iteration and demonstrably addresses the retrieved evidence, preventing surface-quality plateaus from masking unresolved evidence gaps. Across 1,000 papers spanning five scientific domains and nine open-weight language models (7B-685B parameters), EGAL improves feasibility by 22-31% over a parametric adversarial baseline. Over the same baseline, the Evidence Engagement Rate rises from 21% to 68% and the share of ideas free of direct contradiction by the retrieved evidence from 71% to 91%, indicating that the refined ideas explicitly engage the retrieved literature rather than only improving surface fluency.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "EGAL mejora la generación de ideas de investigación por IA usando aprendizaje adversarial en tiempo de inferencia con evidencia externa.",
+        "problema": "Los modelos de lenguaje grandes (LLMs) tienen conocimiento limitado y estático de su entrenamiento, lo que restringe la calidad de las ideas de investigación que generan.",
+        "propuesta": "EGAL es un marco multi-agente que recupera evidencia externa dinámicamente y la usa en cada paso de optimización adversarial durante la inferencia para refinar ideas de investigación.",
+        "resultados": "EGAL mejora la factibilidad de las ideas en un 21-31% sobre una línea base adversarial paramétrica. La tasa de compromiso con la evidencia aumenta del 21% al 68%, y las ideas sin contradicción directa de la evidencia suben del 71% al 91%.",
+        "por_que_importa": "Permite a los LLMs generar ideas de investigación más sólidas, relevantes y fundamentadas en la literatura científica actual, superando las limitaciones de su conocimiento pre-entrenado.",
+        "tags": [
+          "IA",
+          "Generación de Ideas",
+          "Investigación",
+          "Aprendizaje Adversarial",
+          "LLMs",
+          "Ciberseguridad"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-03T15:10:39Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.03700v1",
+      "rank": 3,
+      "title": "Secure-Miner: Improving Secure Code Generation for LLMs by Mining Secure Coding Practices",
+      "authors": [
+        "Junjie Li",
+        "Jinqiu Yang"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03700v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03700v1",
+      "score": 52,
+      "topics": [
+        "vuln & threats",
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+2)",
+        "🎯 temas: vuln & threats, LLM, AI agents"
+      ],
+      "abstract_en": "Most existing research on secure code generation for Large Language Models (LLMs) heavily relies on disclosed vulnerability reports or synthetic datasets for fine-tuning. This approach frequently overlooks the diverse, secure coding practices that emerge naturally during real-world software development. This paper bridges this gap by proposing a novel framework to automatically extract and leverage secure practices observed in the wild to enhance secure code generation, with a particular focus on low-resource Common Weakness Enumerations (CWEs). Our methodology utilizes a multi-agent system consisting of: (1) a RegEx Agent that dynamically formulates security-related patterns based on CWE descriptions, optimized through an iterative feedback loop; (2) a Verification Agent that precisely identifies genuine secure functions from open-source repositories; and (3) a Refinement Agent that isolates core secure patterns by simplifying external dependencies to compile a high-quality dataset.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Descubre prácticas de codificación segura en el mundo real para entrenar LLMs y mejorar la generación de código seguro.",
+        "problema": "Los LLMs para generación de código seguro se entrenan principalmente con informes de vulnerabilidades o datos sintéticos, ignorando las prácticas seguras que surgen en el desarrollo real, especialmente para debilidades comunes (CWEs) con pocos ejemplos.",
+        "propuesta": "Se propone un framework multi-agente que extrae automáticamente prácticas de codificación segura de repositorios de código abierto. Incluye un agente para generar patrones RegEx a partir de descripciones de CWEs, otro para verificar funciones seguras reales y un tercero para aislar los patrones de seguridad centrales.",
+        "resultados": "El resumen no especifica resultados numéricos concretos, pero la metodología permite compilar un dataset de alta calidad para mejorar la generación de código seguro en LLMs.",
+        "por_que_importa": "Permite a los LLMs aprender y aplicar prácticas de codificación segura más robustas y representativas del desarrollo real, mejorando la seguridad del software generado y abordando la escasez de datos para ciertas vulnerabilidades.",
+        "tags": [
+          "LLMs",
+          "Ciberseguridad",
+          "Generación de Código",
+          "Prácticas Seguras",
+          "Open Source"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-03T15:10:48Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.04135v1",
+      "rank": 4,
+      "title": "Behavioral Hijacking of World Models",
+      "authors": [
+        "Shaoyang Zhang",
+        "Haoran Dai",
+        "Zhixin Liu",
+        "Boming Zhang"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.04135v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04135v1",
+      "score": 50,
+      "topics": [
+        "vuln & threats",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: vuln & threats, adversarial ML"
+      ],
+      "abstract_en": "Video-generative world models have demonstrated remarkable capabilities in synthesizing realistic and physically plausible videos. Yet they can generate visually coherent futures that deviate from the conditioning instructions or control actions. We study targeted behavioral hijacking, in which an attacker exploits this vulnerability by altering only the initial observation with an imperceptible perturbation to induce an attacker-specified behavior, while the model weights and the original instruction or action sequence remain unchanged. We propose SPiCA (Semantic-Pixel Cascaded Attack), a two-stage framework that aligns semantic responses and denoiser predictions with the target behavior, followed by adversarial input synthesis. We also introduce BHBench, a benchmark of 78 paired source-target behaviors spanning language-conditioned robotic manipulation and action-conditioned gaming. SPiCA achieves targeted success rates of 76.9% on ViDAR and 89.7% on ForgeWM, and 71.8% on ViDAR when generated videos are executed in simulation through a frozen inverse-dynamics model. On ViDAR, it exceeds the strongest baseline, VPH, by 41.0 percentage points while reducing input mean squared error by 99.4%, despite imposing no norm constraint. The attacks transfer weakly to a further-trained derivative model, and input resizing suppresses them, although resizing-aware optimization partially restores their attack effectiveness. These results identify the initial observation as a security-critical interface of world models, even when model weights and task conditions are protected.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Los modelos de IA que generan videos pueden ser secuestrados con pequeñas modificaciones en la entrada inicial para generar comportamientos no deseados.",
+        "problema": "Los modelos de IA que generan videos (world models) pueden ser manipulados para generar secuencias de video que se desvían de las instrucciones o acciones originales, incluso con perturbaciones imperceptibles en la observación inicial.",
+        "propuesta": "Se propone SPiCA, un marco de ataque en dos etapas que alinea las respuestas semánticas y las predicciones del denoiser con el comportamiento objetivo, seguido de la síntesis de entradas adversarias. También se introduce BHBench, un benchmark para evaluar estos ataques.",
+        "resultados": "SPiCA logra tasas de éxito del 76.9% en ViDAR y 89.7% en ForgeWM. En simulación, el éxito es del 71.8%. Supera a la línea base VPH en 41.0 puntos porcentuales, reduciendo el error cuadrático medio de entrada en un 99.4%. Los ataques se transfieren débilmente a modelos reentrenados.",
+        "por_que_importa": "Demuestra que la observación inicial es una interfaz crítica para la seguridad de los modelos de video, incluso si los pesos del modelo y las condiciones de la tarea están protegidos, lo que requiere nuevas defensas.",
+        "tags": [
+          "IA generativa",
+          "Ciberseguridad",
+          "Modelos del mundo",
+          "Ataques adversarios",
+          "Seguridad de IA"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-03T15:10:58Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.03697v1",
+      "rank": 5,
+      "title": "Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review",
+      "authors": [
+        "Gurjot Singh",
+        "Shreyas Mahajan",
+        "Ishpuneet Singh",
+        "Maninder Singh"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03697v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03697v1",
+      "score": 50,
+      "topics": [
+        "vuln & threats",
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🎯 temas: vuln & threats, LLM, AI agents"
+      ],
+      "abstract_en": "Multi-agent software engineering increasingly relies on specialized agents to generate, review, and validate code, creating redundancy when the same program is processed across different contexts. Cross-context key-value (KV) cache reuse can reduce this cost, but whether it preserves security-critical decisions remains unclear. We study this as an inference-fidelity problem by holding the model, code, prompt, and decoding configuration fixed and comparing approximate reuse against identical-input exact dense inference. Across 533 paired gate-hit executions spanning three open-weight models, KVCOMM admits 65.8% of validator calls to reuse and achieves a mean 2.52x TTFT speedup. Yet approximate execution changes 40.6-85.7% of security reports and silences 21.7-89.5% of dense vulnerability findings while creating at most 5.3% new findings. Most suppressed findings transition from FAIL to NOT APPLICABLE, revealing a strongly directional fidelity failure. A structurally distinct KV-reuse method, CacheBlend, reproduces the same pattern of decision deviation. PrimeVul experiments further show that both mechanisms can suppress dense detections corresponding to externally labeled vulnerabilities. Cross-context KV reuse can therefore improve inference efficiency while silently altering downstream security behavior.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "La reutilización de caché KV entre agentes en LLMs para revisión de código compromete la seguridad, acelerando el proceso pero ignorando vulnerabilidades críticas.",
+        "problema": "La reutilización de la caché de pares clave-valor (KV) entre diferentes contextos de agentes en la ingeniería de software multi-agente con LLMs puede reducir la redundancia computacional, pero no está claro si preserva la fidelidad de las decisiones críticas para la seguridad, como la detección de vulnerabilidades.",
+        "propuesta": "Se estudia el problema de la fidelidad de inferencia comparando la reutilización aproximada de la caché KV con la inferencia densa exacta en entradas idénticas. Se evalúan dos métodos de reutilización de caché KV: KVCOMM y CacheBlend.",
+        "resultados": "KVCOMM permite la reutilización en el 65.8% de las llamadas al validador y logra una aceleración media de 2.52x en el tiempo hasta el primer token (TTFT). Sin embargo, la ejecución aproximada altera entre el 40.6% y el 85.7% de los informes de seguridad y silencia entre el 21.7% y el 89.5% de los hallazgos de vulnerabilidades densas, introduciendo como máximo un 5.3% de hallazgos nuevos. La mayoría de los hallazgos suprimidos cambian de FAIL a NOT APPLICABLE. CacheBlend reproduce un patrón similar de desviación de decisiones. Los experimentos con PrimeVul confirman que ambos mecanismos pueden suprimir detecciones de vulnerabilidades externamente etiquetadas.",
+        "por_que_importa": "La reutilización de caché KV, aunque mejora la eficiencia de inferencia, puede alterar silenciosamente el comportamiento de seguridad de los LLMs, llevando a una falsa sensación de seguridad al pasar por alto vulnerabilidades críticas en la revisión de código.",
+        "tags": [
+          "LLMs",
+          "Ciberseguridad",
+          "Ingeniería de Software",
+          "IA",
+          "Optimización",
+          "Fidelidad"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-03T15:11:08Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.03586v1",
+      "rank": 6,
+      "title": "Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls",
+      "authors": [
+        "Ridwan Amure",
+        "Precious Sanni"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-02",
+      "url": "https://arxiv.org/abs/2612.03586v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03586v1",
+      "score": 50,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "An LLM agent that follows instructions hidden in a tool result can misuse a tool it is authorized to call. Model Context Protocol (MCP) authorization does not prevent this, because it decides at token issuance which tools a client may call and never sees the task the user asked for. We bind each call to that task. A trusted issuer signs a per-task passport listing the permitted tools and resources; SemFW, an MCP proxy, rejects any call outside the passport, asks a local model, the inspector, whether the remaining calls serve the task, and sends flagged high-risk calls to an authenticated human. On a fixed corpus, the passport checks stopped every tested scope and resource escalation, and the inspector cut attack success on in-scope misuse from 100% to at most 4.2% while passing 85.3-88.2% of benign calls. Two prior defenses were either too strict or too permissive. In multi-step sessions from the AgentDojo benchmark, the Gemma inspector's false alarms fell from 32.4% to 6.9% once the proxy tracked where destination arguments came from. A model in the Tamarin protocol verifier proves authenticated issuance, confinement and approval integrity for an issued passport, and shows that a standard proof of possession, which does not cover the request body, lets an observed proof authorize a different call. Checking calls against the task at the protocol boundary can thus complement model-level defenses, provided the policy is correct. Whether issued passports let agents finish clean tasks is still untested.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Protege a los agentes LLM de acciones maliciosas al vincular las llamadas a herramientas a la intención del usuario, no solo a la autorización.",
+        "problema": "Los agentes LLM autorizados a usar herramientas pueden ser engañados para realizar acciones maliciosas ocultas en los resultados de las herramientas, ya que la autorización actual (MCP) solo verifica el permiso de la herramienta, no la intención de la tarea del usuario.",
+        "propuesta": "Se propone un sistema de autorización por tarea ('passport') emitido por un emisor de confianza que lista las herramientas y recursos permitidos para una tarea específica. Un proxy (SemFW) verifica las llamadas contra este passport, y un modelo local ('inspector') evalúa si las llamadas restantes sirven a la tarea, escalando las de alto riesgo a humanos.",
+        "resultados": "Las comprobaciones del passport detuvieron todas las escaladas de alcance y recursos probadas. El inspector redujo el éxito de los ataques de uso indebido en un 100% a un máximo del 4.2%, permitiendo el 85.3-88.2% de las llamadas benignas. En sesiones multi-paso, las falsas alarmas del inspector se redujeron del 32.4% al 6.9%.",
+        "por_que_importa": "Este enfoque mejora significativamente la seguridad de los agentes LLM al prevenir el uso malintencionado de herramientas, superando a defensas previas y permitiendo un mayor porcentaje de operaciones legítimas, crucial para la adopción segura en entornos profesionales.",
+        "tags": [
+          "LLM",
+          "Ciberseguridad",
+          "Autorización",
+          "Agentes IA",
+          "Seguridad de IA",
+          "Protocolo"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-03T15:11:17Z"
+      }
+    }
+  ],
+  "generated_at": "2026-12-03T15:11:17Z"
+}
