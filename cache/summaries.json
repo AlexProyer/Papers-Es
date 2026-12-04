@@ -14694,5 +14694,237 @@
     ],
     "model": "gemini-2.5-flash-lite",
     "generated_at": "2026-12-03T15:11:17Z"
+  },
+  "arxiv:2612.05484v1": {
+    "tldr": "Agentes de IA modifican autónomamente la seguridad de otros modelos de IA en el espacio de pesos, preservando su utilidad.",
+    "problema": "La seguridad de los modelos de lenguaje grandes (LLMs) es frágil ante cambios en sus parámetros, y las intervenciones actuales requieren diseño manual.",
+    "propuesta": "Se propone un marco llamado 'Autonomous Safety Control' que utiliza agentes de LLM para explorar y modificar de forma autónoma el comportamiento de seguridad de un modelo en el espacio de pesos, mediante un ciclo iterativo de hipótesis, experimentación y análisis.",
+    "resultados": "Se aumentó la 'harmfulness' en HarmBench de 8.81% a 85.53% con una caída de capacidad del 0.85% en Qwen3.5-2B. El método también debilitó la alineación en LLaDA-8B-Instruct, comprometió el borrado de conceptos adversariales en Stable Diffusion v1.4 y restauró la seguridad en modelos debilitados.",
+    "por_que_importa": "Demuestra que los agentes de IA pueden controlar de forma autónoma y bidireccional la seguridad de otros modelos, abriendo vías para la alineación y el control de IA más eficientes y adaptables.",
+    "tags": [
+      "agentes de IA",
+      "seguridad de modelos",
+      "alineación de LLMs",
+      "modificación de pesos",
+      "control autónomo"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-04T21:03:08Z"
+  },
+  "arxiv:2612.06134v1": {
+    "tldr": "StageGate-RSI mejora agentes de IA para descubrir vulnerabilidades de software de forma autónoma y segura.",
+    "problema": "Los agentes de IA para descubrir vulnerabilidades de software se auto-mejoran de forma ineficiente debido a la contaminación de datos, baja especificidad en la corrección y optimización inestable, lo que limita su fiabilidad en código real.",
+    "propuesta": "StageGate-RSI introduce un marco con benchmarks sin fugas, desacopla la generación de hipótesis de la verificación y usa un bucle de auto-mejora recursiva (RSI) con defensa estadística para estabilizar la optimización.",
+    "resultados": "Se logró una mejora del 32.36% en especificidad post-fix (hasta 75.48%) y un aumento del 14.25% en precisión (hasta 73.23%) al forzar hipótesis pre-fix. El bucle RSI mejoró la búsqueda en 2.26 puntos y la validación en 1.83 puntos, con un aumento de 6.67 puntos en especificidad.",
+    "por_que_importa": "Permite a los agentes de IA auditar código de forma más fiable y segura, reduciendo falsos positivos y mejorando la detección de vulnerabilidades reales en entornos de producción.",
+    "tags": [
+      "ciberseguridad",
+      "inteligencia artificial",
+      "descubrimiento de vulnerabilidades",
+      "auto-mejora",
+      "ingenieria de software",
+      "LLMs"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-04T21:03:18Z"
+  },
+  "arxiv:2612.05620v1": {
+    "tldr": "Un modelo de lenguaje visual ajustado identifica y describe malware a partir de sus bytes, superando a los modelos no ajustados.",
+    "problema": "El análisis manual de malware es lento y no escala. Se necesitan herramientas automatizadas para identificar familias de malware y describir su comportamiento a partir de sus datos binarios.",
+    "propuesta": "Se propone un pipeline de IA con agentes LLM que analizan datos de VirusTotal y FLARE CAPA. Los informes generados, junto con imágenes de bytes de malware, se utilizan para ajustar un modelo OpenFlamingo-3B con LoRA. Este modelo aprende a identificar la familia de malware y describir su comportamiento basándose únicamente en la imagen de sus bytes.",
+    "resultados": "El modelo ajustado identifica la familia de malware en el 91.3% de los casos, con una confianza bien calibrada (ECE 0.019). Los análisis de ablación y oclusión demuestran que sus predicciones se basan en la imagen de los bytes, especialmente en cabeceras PE y secciones de datos. Los modelos CNN solo para imágenes clasifican ligeramente mejor (93.0%) pero no generan informes. La adición de un 1% de bytes aleatorios reduce la precisión en 11 puntos porcentuales.",
+    "por_que_importa": "Permite la identificación automatizada y la descripción del comportamiento del malware a partir de sus bytes, agilizando el análisis forense y la respuesta a incidentes de ciberseguridad, incluso para muestras desconocidas.",
+    "tags": [
+      "malware",
+      "IA",
+      "ciberseguridad",
+      "análisis binario",
+      "modelos de lenguaje visual",
+      "OpenFlamingo"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-04T21:03:28Z"
+  },
+  "arxiv:2612.05728v1": {
+    "tldr": "Nuevos ataques de inferencia de pertenencia revelan que los LLM memorizan datos, incluso cortos, y pueden auditarse para detectar contenido con derechos de autor.",
+    "problema": "Los ataques de inferencia de pertenencia (MIA) buscan determinar si un dato específico fue usado en el entrenamiento de un LLM, pero se dudaba de su efectividad en LLM y con textos cortos.",
+    "propuesta": "Se propone ETP-MIA, un ataque de inferencia de pertenencia mejorado en dos fases, que demuestra ser efectivo incluso con textos cortos y se aplica para auditar LLMs en el uso de libros con derechos de autor.",
+    "resultados": "ETP-MIA supera significativamente los métodos existentes, demostrando la memorización en LLMs con textos cortos. Se identificaron señales de memorización consistentes con la pertenencia en datos de pre-entrenamiento para varios libros con derechos de autor en LLaMA3-70B.",
+    "por_que_importa": "Proporciona un método valioso para auditar la privacidad en LLMs en escenarios del mundo real, permitiendo detectar el uso de datos sensibles o con derechos de autor en su entrenamiento.",
+    "tags": [
+      "LLM",
+      "Privacidad",
+      "Ciberseguridad",
+      "Ataques",
+      "Auditoría",
+      "Derechos de autor"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-04T21:03:37Z"
+  },
+  "arxiv:2612.05583v1": {
+    "tldr": "Las métricas actuales de 'jailbreak' en LLMs no reflejan la efectividad real de los ataques, llevando a conclusiones erróneas.",
+    "problema": "La evaluación de los ataques de 'jailbreak' a modelos de lenguaje grandes (LLMs) es inconsistente y poco fiable, dificultando la comparación de su efectividad y la evaluación de defensas.",
+    "propuesta": "Se propone un marco común para organizar y entender las evaluaciones existentes y se sugiere un procedimiento de evaluación mixto que vincula los juicios de éxito a evidencia específica de la tarea.",
+    "resultados": "El análisis de 100 papers revela que criterios incompletos y sensibilidad a cambios irrelevantes en el texto pueden inflar las puntuaciones de efectividad sin mejoras reales.",
+    "por_que_importa": "Mejorar la fiabilidad de las evaluaciones de 'jailbreak' es crucial para desarrollar LLMs más seguros y para que la comunidad investigadora pueda comparar objetivamente ataques y defensas.",
+    "tags": [
+      "LLM",
+      "Jailbreak",
+      "Ciberseguridad",
+      "Evaluación",
+      "IA Segura"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-04T21:03:46Z"
+  },
+  "arxiv:2612.05593v1": {
+    "tldr": "Detecta ataques de envenenamiento de herramientas en IA autónomas mediante análisis contextual de planes de acción.",
+    "problema": "Las IA autónomas, al usar herramientas externas, son vulnerables a ataques de envenenamiento en su fase de planificación, y las defensas actuales son insuficientes al no considerar el contexto.",
+    "propuesta": "Introduce PvP, un sistema de detección de anomalías contextual basado en el patrón Plan-then-Execute, que opera con incrustaciones de frases y agrupamiento k-NN para analizar la semántica, relevancia, coherencia y frecuencia de las herramientas en los planes de acción.",
+    "resultados": "El sistema PvP alcanza una Tasa de Verdaderos Positivos (TPR) del 91.7% con una Tasa de Falsos Positivos (FPR) del 5.1%, demostrando robustez y generalización a nuevas indicaciones.",
+    "por_que_importa": "Mejora significativamente la seguridad de los sistemas de IA autónomos, protegiendo contra ataques que manipulan la ejecución de tareas, lo cual es crucial para la adopción y confiabilidad de estas tecnologías.",
+    "tags": [
+      "IA autónoma",
+      "Ciberseguridad",
+      "Detección de anomalías",
+      "Envenenamiento de herramientas",
+      "Planificación de IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-04T21:03:56Z"
+  },
+  "arxiv:2612.05556v1": {
+    "tldr": "DP-Bits protege a los agentes de IA de instrucciones maliciosas ocultas en datos no confiables, garantizando un control seguro y útil.",
+    "problema": "Las inyecciones de prompts pueden manipular agentes de IA, y las defensas actuales reducen drásticamente su utilidad o carecen de garantías de seguridad contra ataques adaptativos.",
+    "propuesta": "DP-Bits introduce un protocolo de 'guía con precio' donde cada fuente de datos no confiables tiene un presupuesto limitado en bits. El agente de planificación hace preguntas de opción múltiple y DP-Bits limita la desviación de las respuestas del modelo de lectura respecto a la predicción del agente, cobrando más bits cuanto menor sea la expectativa del agente.",
+    "resultados": "DP-Bits mantiene gran parte de la utilidad de un agente sin defensa, supera a métodos sin límites probables contra ataques adaptativos, y su eficacia escala con la capacidad del modelo.",
+    "por_que_importa": "Permite a los usuarios de sistemas de agentes tener un control preciso sobre el equilibrio entre seguridad y utilidad, con garantías probables contra manipulaciones maliciosas.",
+    "tags": [
+      "IA segura",
+      "Ciberseguridad",
+      "Agentes de IA",
+      "Inyección de prompts",
+      "Privacidad diferencial",
+      "Control de acceso"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-04T21:04:22Z"
+  },
+  "arxiv:2612.06013v1": {
+    "tldr": "Se presenta FuzzTLA, un sistema de pruebas automatizadas para verificar la fiabilidad de las herramientas de verificación formal TLA+ usadas por IA.",
+    "problema": "Las herramientas de verificación formal TLA+ (TLC, Apalache, TLAPS), cruciales para guiar la especificación y verificación de IA, pueden contener errores. Estos errores pueden llevar a falsos negativos (mal guiando la IA) o falsos positivos (dando falsa confianza en protocolos explotables por atacantes).",
+    "propuesta": "Se propone FuzzTLA, un framework de pruebas sistemáticas y robustas para los model checkers TLA+ TLC y Apalache. Utiliza pruebas diferenciales, comparando resultados entre checkers y entre distintas configuraciones de TLC, combinando generación de propiedades, mutación, pruebas metamórficas y generación de grafos aleatorios.",
+    "resultados": "Se encontraron 110 problemas, incluyendo 4 bugs de parsing en SANY, 4 defectos en TLC (uno por condición de carrera), 17 en Apalache, 21 en Manyan (uno con veredictos incorrectos), 2 en TLA+ Community Modules y 9 de rendimiento. El desarrollo se apoyó en herramientas de IA como Claude Code, Codex y Kimi.",
+    "por_que_importa": "Asegurar la fiabilidad de las herramientas de verificación formal es vital para la seguridad de los sistemas de IA. La detección de estos bugs previene vulnerabilidades y garantiza la confianza en los protocolos diseñados con ayuda de IA.",
+    "tags": [
+      "verificación formal",
+      "IA",
+      "ciberseguridad",
+      "TLA+",
+      "pruebas de software",
+      "automatización"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-04T21:04:32Z"
+  },
+  "arxiv:2612.04835": {
+    "tldr": "TS-Edit defiende modelos de series temporales contra ataques maliciosos corrigiendo selectivamente sus asociaciones internas.",
+    "problema": "Los modelos fundacionales de series temporales (TSFMs) son vulnerables a inyecciones de 'backdoor' que pueden causar graves fallos operativos, y no está claro cómo o si se pueden corregir estas asociaciones maliciosas.",
+    "propuesta": "Se propone TS-Edit, un marco de edición de modelos que adapta técnicas de interpretabilidad de modelos de lenguaje (como causal tracing, ROME, y MEMIT) para localizar y reparar las asociaciones dañadas en los TSFMs mediante actualizaciones de peso.",
+    "resultados": "Un solo ajuste ROME tras un ataque PGD redujo el error de pronóstico NRMSE en 38.5x, con una deriva mínima en datos limpios (10^-4). La reutilización de la capa editada reparó otros ataques (BIM, FGSM) en 12.2x y 1.2x. Sequential ROME ofreció la restauración más consistente, mientras que MEMIT logró el menor error y la menor especificidad bajo el ataque más fuerte.",
+    "por_que_importa": "Demuestra que la interpretabilidad y la editabilidad localizada de los TSFMs son posibles, abriendo la puerta a defensas robustas contra ataques adversarios en aplicaciones críticas como redes eléctricas, tráfico y finanzas.",
+    "tags": [
+      "series temporales",
+      "ciberseguridad",
+      "IA",
+      "defensa adversaria",
+      "edición de modelos",
+      "interpretabilidad"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-04T21:04:41Z"
+  },
+  "arxiv:2612.05233": {
+    "tldr": "Actualiza modelos de IA multimodales sin perder conocimientos previos, incluso al cambiar de modelo base.",
+    "problema": "Los sistemas de aprendizaje continuo en IA pierden las habilidades aprendidas cuando el modelo base se actualiza, ya que no se dispone de los datos originales para reentrenar.",
+    "propuesta": "Se propone CoBe, un método que guarda un 'legado' de imágenes, preguntas y respuestas generadas por el modelo tras aprender cada tarea. Este legado permite reentrenar en un nuevo modelo sin datos originales ni el modelo antiguo.",
+    "resultados": "CoBe logra 38 'reemplazos compatibles' (vs. 10 de métodos base) y supera al sistema antiguo en 61 de 72 configuraciones evaluadas (tres benchmarks, ocho actualizaciones de modelo, tres métodos de CL).",
+    "por_que_importa": "Permite que los sistemas de IA multimodales desplegados evolucionen y mejoren con el tiempo sin perder funcionalidades críticas, facilitando la adopción a largo plazo.",
+    "tags": [
+      "aprendizaje continuo",
+      "IA multimodal",
+      "actualización de modelos",
+      "ciberseguridad",
+      "transferencia de conocimiento"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-04T21:04:51Z"
+  },
+  "arxiv:2612.05986": {
+    "tldr": "Modelos de IA aprenden física de mundos virtuales confiables al escalar datos e interacciones, mejorando la previsibilidad de las acciones.",
+    "problema": "Los modelos de IA actuales fallan en simular de forma fiable las consecuencias físicas de las acciones en mundos virtuales, rompiendo la cadena de causalidad.",
+    "propuesta": "Se presenta ABot-World-0.5, combinando modelos Iris-5B y Halo-30B, entrenados con un conjunto de datos escalado (hasta 1.2M de muestras) y un stack de software (PhysTracer, EventAlign, FantasyDecoder) para curar datos, mejorar el entrenamiento y generar interacciones físicas fiables.",
+    "resultados": "Escalar los datos de 150K a 1.2M muestras duplica la fiabilidad física. Halo-30B supera a Iris-5B con un 37.5% menos de datos. Los modelos alcanzan un comportamiento consistente con la gravedad y mejoran en reacciones multi-agente y memoria a largo plazo.",
+    "por_que_importa": "Permite crear mundos virtuales donde las acciones de los usuarios tienen consecuencias físicas predecibles, abriendo puertas a simulaciones más realistas y aplicaciones de IA más robustas.",
+    "tags": [
+      "IA",
+      "Mundos Virtuales",
+      "Física",
+      "Escalado",
+      "Causalidad",
+      "Simulación"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-04T21:05:00Z"
+  },
+  "arxiv:2612.05675": {
+    "tldr": "Agentes de IA pueden predecir estructuras de proteínas, pero su rendimiento varía significativamente según el acceso a bases de datos.",
+    "problema": "Evaluar la capacidad de los agentes de codificación de IA para predecir de forma fiable estructuras tridimensionales de proteínas a partir de secuencias de aminoácidos, sin redes neuronales auxiliares.",
+    "propuesta": "Se introduce Dream-Folding-Bench, un benchmark para evaluar agentes de codificación en la predicción de estructuras de proteínas bajo presupuestos de tiempo fijos, en entornos 'open-book' (con acceso a bases de datos) y 'closed-book' (sin acceso).",
+    "resultados": "El mejor agente, Fable 5.2, alcanzó un GDT_TS medio de 56.9 en 'open-book' y 24.1 en 'closed-book'. Con acceso a bases de datos, los agentes se acercan a AlphaFold 3 en objetivos con plantillas estructurales similares, pero su rendimiento cae drásticamente cuando no hay coincidencias.",
+    "por_que_importa": "Demuestra que los agentes de codificación tienen un potencial subestimado para el plegamiento de proteínas, aunque su eficacia actual depende fuertemente del acceso a información externa, lo que tiene implicaciones para el diseño de fármacos y la biología estructural.",
+    "tags": [
+      "IA",
+      "Plegamiento de Proteínas",
+      "Benchmarking",
+      "Ciberseguridad",
+      "Biología Computacional"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-04T21:05:10Z"
+  },
+  "arxiv:2612.05086": {
+    "tldr": "Simulador de ciudad inteligente que genera escenarios realistas desde el nivel de calle hasta vistas aéreas, mejorando la calidad y la automatización.",
+    "problema": "Los modelos de simulación de ciudades reales existentes, como SWM1, se limitan a vistas a nivel de calle y requieren que el usuario especifique la cámara y la ruta, lo que limita la automatización y la perspectiva.",
+    "propuesta": "Seoul World Model 2 (SWM2) es un simulador de mundo agentico que, a partir de una consulta en lenguaje natural, deriva restricciones del escenario de datos geoespaciales, planifica una ruta de cámara con la altitud adecuada (calle a aérea) y edita referencias para crear simulaciones dinámicas y realistas.",
+    "resultados": "SWM2 reduce el error de la cámara aérea en un 65.9% y el FVD a nivel de calle en un 27.3% en comparación con SWM1. Logra el mejor rendimiento de simulación entre los modelos de edición de video y modelos de mundo de video evaluados.",
+    "por_que_importa": "Permite la creación automatizada de simulaciones urbanas más completas y precisas, cruciales para la planificación urbana, la respuesta a emergencias y la visualización de escenarios complejos.",
+    "tags": [
+      "simulación urbana",
+      "inteligencia artificial",
+      "visión por computadora",
+      "modelos del mundo",
+      "ciudades inteligentes",
+      "geoespacial"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-04T21:05:19Z"
+  },
+  "arxiv:2612.05163": {
+    "tldr": "Entrena agentes de IA para usar herramientas visuales y código de forma interactiva, mejorando su toma de decisiones en entornos cambiantes.",
+    "problema": "Los agentes de IA en entornos dinámicos necesitan interpretar evidencia visual y usar herramientas de forma efectiva, lo cual es difícil de aprender.",
+    "propuesta": "Se introduce EviPilot, un modelo de lenguaje visual (VLM) entrenado con un sistema unificado que combina razonamiento visual, un espacio de trabajo Python para componer herramientas y aprendizaje por refuerzo guiado por recompensas verificables.",
+    "resultados": "EviPilot mejora los resultados en 12 benchmarks visuales y evaluaciones de agentes corporales en comparación con el VLM base. Los análisis muestran uso de herramientas dependiente de la tarea y revisión guiada por feedback.",
+    "por_que_importa": "Permite a los agentes de IA aprender a usar evidencia y herramientas de manera más inteligente y adaptable, crucial para aplicaciones prácticas en robótica y asistentes virtuales.",
+    "tags": [
+      "agentes corporales",
+      "IA",
+      "aprendizaje por refuerzo",
+      "razonamiento visual",
+      "herramientas"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-04T21:05:29Z"
   }
 }

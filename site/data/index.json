@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-03T15:11:17Z",
-  "latest": "2026-12-03",
+  "generated_at": "2026-12-04T21:05:29Z",
+  "latest": "2026-12-04",
   "days": [
+    {
+      "date": "2026-12-04",
+      "paper_count": 14,
+      "sources": [
+        "HuggingFace Daily Papers",
+        "Semantic Scholar",
+        "arXiv"
+      ],
+      "file": "2026-12-04.json"
+    },
     {
       "date": "2026-12-03",
       "paper_count": 6,
