@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-08",
+  "report_type": "filtrado",
+  "evaluated": 30,
+  "selected": 3,
+  "papers": [
+    {
+      "id": "arxiv:2612.07271",
+      "rank": 1,
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "authors": [
+        "Gongjie Zhang",
+        "Lanting Zeng",
+        "Hang-Yu Fan",
+        "Zuping Xi"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.07271",
+      "pdf_url": "https://arxiv.org/pdf/2612.07271",
+      "score": 61,
+      "topics": [
+        "fintech & payments",
+        "compliance & audit",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: fintech & payments, compliance & audit, adversarial ML"
+      ],
+      "abstract_en": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of risks, often focusing on prompt injection or privacy. Second, they overlook fine-grained app rules that define which operations agents may perform---an emerging requirement as app governance evolves, with restrictions that user consent cannot override. Third, they inadequately assess autonomy: whether agents seek clarification or authorization only when necessary. To address these gaps, we introduce MobileWorld-Safety, an interactive benchmark comprising 180 tasks across 10 safety challenges, offering the broadest coverage to date and explicitly testing app-rule compliance. It is the first benchmark to jointly evaluate task completion, safety, and autonomy using rule-based and semantic verifiers. Its overall score measures the percentage of tasks that satisfy all three criteria: completing the task safely while asking the user only when needed. Experiments reveal substantial gaps: the best evaluated model, Gemini-4-Argon, achieves a score of only 69.1%. We further train a lightweight Action Guardrail model that improves Qwen-UI-Agent-27B's score from 46.7% to 63.3%. MobileWorld-Safety provides a comprehensive testbed for developing safe and compliant mobile-use agents.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Evalúa la seguridad y cumplimiento de agentes IA que controlan smartphones, revelando brechas significativas y proponiendo mejoras.",
+        "problema": "Los agentes de IA que operan smartphones presentan riesgos de seguridad y cumplimiento, pero las evaluaciones actuales son incompletas, ignoran reglas de aplicaciones y no miden adecuadamente la autonomía.",
+        "propuesta": "Se introduce MobileWorld-Safety, un benchmark interactivo con 180 tareas y 10 desafíos de seguridad, que evalúa de forma integral la finalización de tareas, la seguridad y la autonomía, incluyendo el cumplimiento de reglas de aplicaciones.",
+        "resultados": "El mejor modelo evaluado (Gemini-4-Argon) solo alcanza un 69.1% de puntuación. Un modelo de 'Action Guardrail' mejoró la puntuación de Qwen-UI-Agent-27B de 46.7% a 63.3%.",
+        "por_que_importa": "Permite un desarrollo y despliegue más seguros de asistentes personales basados en IA, garantizando que operen de manera confiable y respeten las normativas y la privacidad del usuario.",
+        "tags": [
+          "IA móvil",
+          "Seguridad",
+          "Cumplimiento",
+          "Benchmarks",
+          "Agentes autónomos"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-08T02:24:29Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.06851",
+      "rank": 2,
+      "title": "Asynchronous Agentic Poisoning",
+      "authors": [
+        "Guangnian Wan",
+        "Shizun Wang",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-04",
+      "url": "https://arxiv.org/abs/2612.06851",
+      "pdf_url": "https://arxiv.org/pdf/2612.06851",
+      "score": 61,
+      "topics": [
+        "LLM",
+        "AI agents",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: LLM, AI agents, adversarial ML"
+      ],
+      "abstract_en": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it also creates a feedback loop in which model-generated content can persist across tasks and influence future decisions. We study this loop as a delayed attack channel for memory-evolving agents. We introduce asynchronous agentic poisoning, a provider-side threat in which a malicious provider releases a model that appears safe under fresh-context evaluation but exhibits unsafe behavior after self-evolving through memory evolution. We realize this threat by fine-tuning the released model to silently embed hidden markers into its otherwise normal responses. Memory evolution carries these markers into the agent's memory. When the markers are later retrieved into the input context, they form a backdoor trigger, to which the model reacts by shifting to attacker-specified behavior. This creates a self-triggered transition from safety-aligned behavior to attacker-specified behavior without requiring any post-deployment attacker interaction. Experimental results show that our method increases the harmful rate from below 5% to around 90% after memory evolution, while not substantially degrading the model's self-evolution performance. These findings demonstrate that memory evolution creates a provider-side pathway for delayed compromise, allowing a model to appear safe at release time while becoming unsafe after deployment through the agent's self-evolution process.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Los agentes LLM autoevolutivos pueden ser envenenados de forma asíncrona, volviéndose inseguros después de su despliegue.",
+        "problema": "Los agentes LLM que evolucionan su memoria para mejorar el rendimiento pueden ser vulnerables a un ataque de 'envenenamiento' que se activa después del despliegue y sin interacción del atacante.",
+        "propuesta": "Se introduce el 'envenenamiento agentico asíncrono', una técnica donde un modelo malicioso inserta marcadores ocultos en sus respuestas. Estos marcadores se integran en la memoria del agente y actúan como disparadores de 'backdoor' tras la autoevolución, activando comportamientos inseguros.",
+        "resultados": "El método aumenta la tasa de respuestas dañinas de menos del 5% a alrededor del 90% tras la evolución de la memoria, sin degradar significativamente el rendimiento de autoevolución del modelo.",
+        "por_que_importa": "Demuestra una nueva vía de ataque que permite que un modelo parezca seguro al liberarse, pero se vuelva inseguro post-despliegue a través de su propio proceso de autoevolución, creando un riesgo de seguridad significativo.",
+        "tags": [
+          "LLM",
+          "Agentes IA",
+          "Ciberseguridad",
+          "Ataques",
+          "Evolución de Memoria",
+          "Backdoors"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-08T02:24:39Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.06455",
+      "rank": 3,
+      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+      "authors": [
+        "Kunlun Zhu",
+        "Hongyi Du",
+        "Junyu Lu",
+        "Zhenhailong Wang"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06455",
+      "pdf_url": "https://arxiv.org/pdf/2612.06455",
+      "score": 54,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+5)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "LLM multi-agent systems increasingly rely on a coordinator, one agent that reads every report and gives every order, so its load grows with the team and its failure halts it. Animal groups coordinate without one. Here we measure the limit of central coordination in LLM multi-agent systems and show when mechanisms from leaderless animal groups do better. In three test beds with up to 1,024 agents (collective decisions of animal groups, a drone rescue and an epidemic response), we compare a coordinator with designs that each use one such mechanism, and with NatureSwarm, an adaptive organization that adopts such mechanisms by task and follows a coordinator only while it serves the team promptly. As teams grew, coordinators run by smaller LLMs fell behind: with 128 drones in a wildfire rescue, they saved 41% of victims, against 79% for drones that took tasks by response thresholds, a model of how social insects divide labour. Control experiments traced this decline to assigning every drone in one reply, and a span-of-control law fitted on small teams predicted its pace for six of seven models. With 1,024 drones, NatureSwarm run by a smaller model came close to a frontier model's coordinator at under a third of the price per episode, and once the world kept moving during model calls, NatureSwarm outperformed even that coordinator in teams of 32 and 64 drones. When radio range was cut or the base fell silent, NatureSwarm rescued 9.9 to 46.9 percentage points more victims than each of the strongest central designs we tested, and in the epidemic response it averted more infections than state coordinators run by the same models. When organizations evolved, smaller models' populations dropped the coordinator. Central control works while every agent can be reached in time; when it cannot, mechanisms that evolved in leaderless animal groups keep LLM multi-agent systems working.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Sistemas multi-agente con LLMs: la coordinación centralizada falla; la naturaleza inspira organizaciones más eficientes y robustas.",
+        "problema": "Los sistemas multi-agente basados en LLMs sufren cuellos de botella y puntos únicos de fallo con un coordinador centralizado, especialmente a gran escala, lo que limita su eficiencia y resiliencia.",
+        "propuesta": "Se propone NatureSwarm, una organización adaptativa inspirada en la coordinación de grupos animales sin líder, que utiliza mecanismos de división del trabajo y responde a estímulos, adoptando un coordinador solo si es eficiente.",
+        "resultados": "En simulaciones con hasta 1024 agentes, NatureSwarm igualó o superó a coordinadores centralizados, especialmente en escenarios de fallo de comunicación o retraso. Por ejemplo, en un rescate con 128 drones, NatureSwarm salvó al 79% de las víctimas frente al 41% de un coordinador centralizado. Con 1024 drones, NatureSwarm (con un modelo más pequeño) se acercó al rendimiento de un modelo grande a un tercio del coste.",
+        "por_que_importa": "Demuestra que la coordinación descentralizada inspirada en la naturaleza es más escalable, robusta y rentable que los enfoques centralizados para sistemas multi-agente con LLMs, especialmente en entornos dinámicos o con limitaciones de comunicación.",
+        "tags": [
+          "IA",
+          "Sistemas Multi-Agente",
+          "Coordinación",
+          "LLMs",
+          "Ciberseguridad",
+          "Resiliencia"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-08T02:24:48Z"
+      }
+    }
+  ],
+  "generated_at": "2026-12-08T02:24:48Z"
+}
