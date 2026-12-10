@@ -15244,5 +15244,56 @@
     ],
     "model": "gemini-2.5-flash-lite",
     "generated_at": "2026-12-08T23:42:56Z"
+  },
+  "arxiv:2612.14208v1": {
+    "tldr": "Estima la profundidad métrica de forma continua y a alta velocidad para robótica y conducción autónoma usando eventos y modelos preentrenados.",
+    "problema": "La estimación de profundidad métrica con cámaras RGB tiene lagunas temporales en cambios rápidos de escena. Las cámaras de eventos capturan información entre fotogramas, pero integrarlas con modelos RGB preexistentes es un desafío.",
+    "propuesta": "Un framework que utiliza cámaras de eventos para actualizar continuamente la información de profundidad métrica obtenida de modelos RGB preentrenados. Combina un 'SlowPath' para anclajes temporales y 'FastPath' recurrente para la evolución con eventos, reutilizando el mismo decodificador.",
+    "resultados": "Supera benchmarks específicos de datasets (DSEC, M3ED, EventKitchen) con un solo checkpoint. La compensación por eventos reduce el error AbsRel hasta un 18.3% en condiciones de oscuridad y desenfoque de movimiento. Demuestra transferencia parcial a cámaras RGB-evento no vistas.",
+    "por_que_importa": "Permite una estimación de profundidad más robusta y en tiempo real, crucial para la navegación segura y la interacción de robots en entornos dinámicos, superando las limitaciones de las cámaras RGB tradicionales.",
+    "tags": [
+      "profundidad métrica",
+      "cámaras de eventos",
+      "visión por computador",
+      "robótica",
+      "conducción autónoma",
+      "aprendizaje profundo"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-10T03:24:58Z"
+  },
+  "arxiv:2612.13684": {
+    "tldr": "AmphionLive: un agente de voz de código abierto que permite interacciones fluidas y en tiempo real, combinando habla y herramientas.",
+    "problema": "Los agentes de voz tradicionales son lentos y no permiten interrupciones o conversaciones concurrentes, lo que limita la naturalidad y eficiencia de la interacción.",
+    "propuesta": "Se propone AmphionLive, un agente de voz full-duplex que empareja un frontend de habla rápida con un backend de LLM asíncrono. Maneja habla y texto intercalados, permitiendo interrupciones y llamadas a herramientas concurrentes.",
+    "resultados": "El modelo AmphionLive-1.0-9B ofrece baja latencia, toma de turnos natural y supera a otros modelos de código abierto en el uso de herramientas en benchmarks como Full-Duplex-Bench y VoiceBench.",
+    "por_que_importa": "Permite interacciones de voz mucho más naturales y eficientes, similares a las humanas, abriendo puertas a asistentes virtuales más capaces y receptivos.",
+    "tags": [
+      "agente de voz",
+      "full-duplex",
+      "interacción en tiempo real",
+      "LLM",
+      "código abierto",
+      "asistente virtual"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-10T03:25:07Z"
+  },
+  "arxiv:2612.11333": {
+    "tldr": "Mejora la interacción de modelos de lenguaje con videos en tiempo real mediante un método de autoaprendizaje y destilación de políticas.",
+    "problema": "Los modelos actuales de lenguaje multimodal (MLLMs) fallan en la interacción de video en streaming debido a un desajuste temporal entre la consulta y el contexto global, y a la incapacidad de permanecer en silencio cuando es apropiado.",
+    "propuesta": "Se propone StreamAPD, un paradigma de destilación de políticas agenticas auto-supervisado en una sola etapa. Utiliza un marco previo (StreamAgent) como 'profesor' para destilar el comportamiento multi-paso directamente en los pesos del modelo, permitiendo inferencia de extremo a extremo.",
+    "resultados": "StreamAPD iguala o supera a StreamAgent y a otros MLLMs online en nueve benchmarks de streaming. Logra mejoras significativas en percepción, memoria e interacción proactiva, con aumentos de hasta +13.13 puntos en la puntuación general y +28.40 puntos en StreamingBench Proactive.",
+    "por_que_importa": "Permite que los modelos de IA comprendan y respondan de manera más efectiva a videos en tiempo real, crucial para aplicaciones como la vigilancia, la asistencia remota y la experiencia de usuario interactiva.",
+    "tags": [
+      "MLLMs",
+      "Video en Streaming",
+      "Destilación de Políticas",
+      "IA Agentica",
+      "Interacción en Tiempo Real",
+      "Ciberseguridad"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-10T03:25:17Z"
   }
 }

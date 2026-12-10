@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-10",
+  "report_type": "filtrado",
+  "evaluated": 67,
+  "selected": 3,
+  "papers": [
+    {
+      "id": "arxiv:2612.14208v1",
+      "rank": 1,
+      "title": "RGB Anchors, Event Updates: High-Rate Streaming Metric Depth with Geometry Foundation Models",
+      "authors": [
+        "Tianbo Liu",
+        "Tao Wan",
+        "Muxin Liu",
+        "Xiaojun Qi"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CV]",
+      "category": "cs.CV",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14208v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.14208v1",
+      "score": 52,
+      "topics": [
+        "vuln & threats",
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+8)",
+        "🎯 temas: vuln & threats, LLM"
+      ],
+      "abstract_en": "Metric depth estimation supports autonomous driving and robotic interaction, yet conventional RGB-based predictions are tied to image acquisition, leaving temporal gaps during rapid scene changes. Event streams provide complementary observations between frames, but exploiting them requires preserving the rich geometry priors acquired through RGB pretraining. We introduce a framework that uses events to continuously maintain pretrained RGB metric geometry. At RGB timestamps, a SlowPath establishes temporally stabilized metric anchors and applies gated event residuals to compensate for degraded visual evidence. Between frames, a recurrent FastPath evolves the anchored multi-scale features using incoming events without re-executing the RGB encoder. Both pathways reuse the same metric decoder, unifying spatial correction and temporal updating through constrained residual adaptation, endpoint feature supervision, and cross-rate consistency. Event normalization and explicit time conditioning support heterogeneous cameras and configurable RGB anchor and depth-query rates. A single checkpoint jointly trained on DSEC, M3ED, and EventKitchen outperforms dataset-specific baselines across all three benchmarks. Event compensation further reduces AbsRel by up to 18.3% under combined synthetic darkness and motion blur on DSEC. Qualitative results on self-recorded sequences, obtained without adaptation to the new sensor pair, suggest partial transfer to an unseen RGB-event camera.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Estima la profundidad métrica de forma continua y a alta velocidad para robótica y conducción autónoma usando eventos y modelos preentrenados.",
+        "problema": "La estimación de profundidad métrica con cámaras RGB tiene lagunas temporales en cambios rápidos de escena. Las cámaras de eventos capturan información entre fotogramas, pero integrarlas con modelos RGB preexistentes es un desafío.",
+        "propuesta": "Un framework que utiliza cámaras de eventos para actualizar continuamente la información de profundidad métrica obtenida de modelos RGB preentrenados. Combina un 'SlowPath' para anclajes temporales y 'FastPath' recurrente para la evolución con eventos, reutilizando el mismo decodificador.",
+        "resultados": "Supera benchmarks específicos de datasets (DSEC, M3ED, EventKitchen) con un solo checkpoint. La compensación por eventos reduce el error AbsRel hasta un 18.3% en condiciones de oscuridad y desenfoque de movimiento. Demuestra transferencia parcial a cámaras RGB-evento no vistas.",
+        "por_que_importa": "Permite una estimación de profundidad más robusta y en tiempo real, crucial para la navegación segura y la interacción de robots en entornos dinámicos, superando las limitaciones de las cámaras RGB tradicionales.",
+        "tags": [
+          "profundidad métrica",
+          "cámaras de eventos",
+          "visión por computador",
+          "robótica",
+          "conducción autónoma",
+          "aprendizaje profundo"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-10T03:24:58Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.13684",
+      "rank": 1,
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "authors": [
+        "Jiaqi Li",
+        "Yutong Bian",
+        "Yanglin Zhang",
+        "Zihao Wang"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13684",
+      "pdf_url": "https://arxiv.org/pdf/2612.13684",
+      "score": 54,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+5)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, $τ$-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "AmphionLive: un agente de voz de código abierto que permite interacciones fluidas y en tiempo real, combinando habla y herramientas.",
+        "problema": "Los agentes de voz tradicionales son lentos y no permiten interrupciones o conversaciones concurrentes, lo que limita la naturalidad y eficiencia de la interacción.",
+        "propuesta": "Se propone AmphionLive, un agente de voz full-duplex que empareja un frontend de habla rápida con un backend de LLM asíncrono. Maneja habla y texto intercalados, permitiendo interrupciones y llamadas a herramientas concurrentes.",
+        "resultados": "El modelo AmphionLive-1.0-9B ofrece baja latencia, toma de turnos natural y supera a otros modelos de código abierto en el uso de herramientas en benchmarks como Full-Duplex-Bench y VoiceBench.",
+        "por_que_importa": "Permite interacciones de voz mucho más naturales y eficientes, similares a las humanas, abriendo puertas a asistentes virtuales más capaces y receptivos.",
+        "tags": [
+          "agente de voz",
+          "full-duplex",
+          "interacción en tiempo real",
+          "LLM",
+          "código abierto",
+          "asistente virtual"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-10T03:25:07Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.11333",
+      "rank": 2,
+      "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "authors": [
+        "Hongbo Liu",
+        "Peixian Chen",
+        "Kai Zou",
+        "Dian Zheng"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11333",
+      "pdf_url": "https://arxiv.org/pdf/2612.11333",
+      "score": 54,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+5)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improving rapidly with their iterative advancements. However, their performance in streaming video interaction has noticeably stagnated. We attribute this discrepancy to two major gaps. First, the temporal scope required by a streaming query frequently misaligns with the global context assumed in offline settings; we define this as Intent Mismatch. Second, offline-trained models inherently lack the ability to remain silent when appropriate; we define this as Proactive Mismatch. To bridge both gaps, we first introduce StreamAgent, a training-free agentic framework that guides offline MLLMs to focus on current frames before retrieving earlier evidence on demand, and to actively control when to respond. While StreamAgent brings broad gains without training, its multi-step pipeline requires extra computation and remains susceptible to errors in intermediate frame selection and response filtering. To address this, we propose StreamAPD, a single-stage, self-supervised agentic policy distillation paradigm. By using StreamAgent built on the same base model as a teacher, StreamAPD internalizes this multi-step behavior directly into the model weights for end-to-end inference. Experiments across nine streaming benchmarks and three MLLM backbones show that StreamAPD matches or surpasses StreamAgent and existing online MLLMs while preserving the models' offline video understanding capabilities, achieving broad and substantial gains across streaming perception, memory, and proactive interaction (e.g., up to +13.13 points in Overall score and +28.40 points on StreamingBench Proactive).",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Mejora la interacción de modelos de lenguaje con videos en tiempo real mediante un método de autoaprendizaje y destilación de políticas.",
+        "problema": "Los modelos actuales de lenguaje multimodal (MLLMs) fallan en la interacción de video en streaming debido a un desajuste temporal entre la consulta y el contexto global, y a la incapacidad de permanecer en silencio cuando es apropiado.",
+        "propuesta": "Se propone StreamAPD, un paradigma de destilación de políticas agenticas auto-supervisado en una sola etapa. Utiliza un marco previo (StreamAgent) como 'profesor' para destilar el comportamiento multi-paso directamente en los pesos del modelo, permitiendo inferencia de extremo a extremo.",
+        "resultados": "StreamAPD iguala o supera a StreamAgent y a otros MLLMs online en nueve benchmarks de streaming. Logra mejoras significativas en percepción, memoria e interacción proactiva, con aumentos de hasta +13.13 puntos en la puntuación general y +28.40 puntos en StreamingBench Proactive.",
+        "por_que_importa": "Permite que los modelos de IA comprendan y respondan de manera más efectiva a videos en tiempo real, crucial para aplicaciones como la vigilancia, la asistencia remota y la experiencia de usuario interactiva.",
+        "tags": [
+          "MLLMs",
+          "Video en Streaming",
+          "Destilación de Políticas",
+          "IA Agentica",
+          "Interacción en Tiempo Real",
+          "Ciberseguridad"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-10T03:25:17Z"
+      }
+    }
+  ],
+  "generated_at": "2026-12-10T03:25:17Z"
+}
