@@ -15295,5 +15295,171 @@
     ],
     "model": "gemini-2.5-flash-lite",
     "generated_at": "2026-12-10T03:25:17Z"
+  },
+  "arxiv:2612.16775v1": {
+    "tldr": "Generamos datos sintéticos de ataques en redes de coches para mejorar la ciberseguridad vehicular.",
+    "problema": "La ciberseguridad de los coches conectados es crucial, pero probar ataques reales es difícil y costoso, lo que limita la obtención de datos para entrenar sistemas de detección.",
+    "propuesta": "Se propone un método para generar datos sintéticos de ataques en redes de Diagnósticos sobre IP (DoIP) en Ethernet automotriz, utilizando un entorno controlado Hardware-in-the-Loop (HiL) para simular escenarios de ataque realistas.",
+    "resultados": "El tráfico generado contiene características de ataque distinguibles que pueden ser utilizadas para entrenar modelos de aprendizaje automático para la detección de intrusiones. El resumen no especifica métricas numéricas exactas.",
+    "por_que_importa": "Permite crear conjuntos de datos de ataques más completos y realistas, fundamentales para desarrollar y mejorar sistemas de detección de intrusiones (IDS) en vehículos conectados, fortaleciendo así su ciberseguridad.",
+    "tags": [
+      "ciberseguridad vehicular",
+      "Ethernet automotriz",
+      "DoIP",
+      "generación de datos sintéticos",
+      "detección de intrusiones",
+      "Hardware-in-the-Loop"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-11T06:01:07Z"
+  },
+  "arxiv:2612.16746v1": {
+    "tldr": "Los LLMs pueden identificar tácticas de ciberataque en código de malware, agilizando el análisis de seguridad.",
+    "problema": "El análisis estático de malware requiere mucha experiencia manual para entender el código y la intención del atacante. Falta cuantificar la capacidad de los Modelos de Lenguaje Grandes (LLMs) para mapear código binario a marcos de amenazas como MITRE ATT&CK.",
+    "propuesta": "Evaluar la eficacia de los LLMs para inferir tácticas de MITRE ATT&CK directamente de funciones descompiladas de binarios de Windows, utilizando enfoques de 'zero-shot' y 'few-shot' prompting, y cuantificando la fiabilidad mediante la similitud Jaccard y comparando con informes de inteligencia de amenazas.",
+    "resultados": "El resumen no especifica resultados numéricos concretos, pero caracteriza la precisión, consistencia y límites operativos de los LLMs en la atribución conductual automatizada.",
+    "por_que_importa": "Ofrece información práctica para integrar modelos generativos en flujos de trabajo de ingeniería inversa estática, reduciendo la carga manual y mejorando la velocidad de detección de amenazas.",
+    "tags": [
+      "LLMs",
+      "Malware Analysis",
+      "MITRE ATT&CK",
+      "Cybersecurity",
+      "Reverse Engineering",
+      "AI"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-11T06:01:16Z"
+  },
+  "arxiv:2612.17184v1": {
+    "tldr": "AGENTGUARD protege sistemas de agentes LLM contra ataques, garantizando comunicaciones seguras y confiables entre ellos.",
+    "problema": "Los sistemas de agentes LLM que operan redes carecen de seguridad en sus comunicaciones, permitiendo que un ataque se propague fácilmente entre agentes como malware.",
+    "propuesta": "Se propone AGENTGUARD, un plano de comunicación de confianza cero que modela el despliegue como un grafo de comunicación tipificado y media cada mensaje inter-agente, añadiendo etiquetas de procedencia, sensibilidad y capacidad.",
+    "resultados": "En un prototipo de service-mesh, AGENTGUARD redujo significativamente el éxito y el alcance de contagio de ataques en cuatro clases, con una latencia adicional de milisegundos.",
+    "por_que_importa": "Es crucial para asegurar la operación de redes, nubes y plataformas edge gestionadas por LLMs, previniendo la propagación de ataques y garantizando la integridad de los sistemas.",
+    "tags": [
+      "LLM",
+      "Ciberseguridad",
+      "Confianza Cero",
+      "Agentes Inteligentes",
+      "Seguridad de Red"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-11T06:01:25Z"
+  },
+  "arxiv:2612.16953v1": {
+    "tldr": "La web de agentes LLM necesita protocolos de comunicación fiables para evitar compromisos falsos y asegurar la integridad de las respuestas.",
+    "problema": "Los protocolos actuales de comunicación entre agentes LLM (como MCP y A2A) son 'stateless' y no detectan respuestas semánticamente corruptas que pasan las validaciones de transporte, llevando a compromisos incorrectos por parte de los agentes.",
+    "propuesta": "Se implementa el Agent Contract Protocol (ACP), un protocolo a nivel de sesión con tres primitivas: identificadores de contexto persistentes, señalización estructurada de errores y límites deterministas de tareas, para garantizar la fiabilidad.",
+    "resultados": "ACP logra una tasa de fallos en compromisos (FCR) de 0.000 en cuatro benchmarks (APPS, InterCode-Spider, SWE-bench Verified, TravelPlanner) bajo inyección de ruido semántico (hasta 0.6), mientras que MCP tiene FCR de 0.27-1.00. Estos resultados se mantienen en diferentes familias de modelos (OpenAI, Anthropic, Google).",
+    "por_que_importa": "Asegura que los agentes LLM, incluso ante errores de comunicación o respuestas corruptas, no tomen decisiones o realicen acciones basadas en información errónea, lo cual es crucial para la fiabilidad de sistemas autónomos.",
+    "tags": [
+      "agentes LLM",
+      "protocolos de comunicación",
+      "fiabilidad",
+      "ciberseguridad",
+      "IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-11T06:01:35Z"
+  },
+  "arxiv:2612.16947v1": {
+    "tldr": "CMed-Eval: Un nuevo benchmark en chino para evaluar la inteligencia médica de los LLMs en conocimiento, aplicación y ética.",
+    "problema": "La evaluación exhaustiva de las capacidades médicas de los LLMs en chino es difícil, especialmente en conocimiento explícito, aplicación implícita y toma de decisiones éticas.",
+    "propuesta": "Se propone CMed-Eval, un benchmark con 19 sub-datasets en tres familias de tareas (minería de conocimiento explícito, explotación de conocimiento implícito y evaluación de ética médica), incluyendo datos de 121 enfermedades raras.",
+    "resultados": "Nueve LLMs evaluados mostraron variaciones significativas. El ajuste fino (instruction tuning) mejoró más en tareas de conocimiento explícito (sin número específico) y menos en ética, sugiriendo limitaciones en razonamiento complejo y ético.",
+    "por_que_importa": "Proporciona un marco sistemático para identificar fortalezas y debilidades de los LLMs médicos en chino, guiando su desarrollo futuro para aplicaciones clínicas y éticas.",
+    "tags": [
+      "LLMs",
+      "Medicina",
+      "Evaluación",
+      "Benchmark",
+      "Ética Médica",
+      "Procesamiento de Lenguaje Natural"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-11T06:01:44Z"
+  },
+  "arxiv:2612.17175v1": {
+    "tldr": "Un sistema unificado de detección de intrusiones basado en deep learning que funciona en múltiples dominios de red.",
+    "problema": "La proliferación de sistemas de detección de intrusiones (IDS) específicos para cada dominio de red, protocolo y escala de datos dificulta la gestión y la detección centralizada de amenazas.",
+    "propuesta": "Se propone SGT-CD-IDS-FI_V2, un framework de deep learning escalable, generalizable y transferible que utiliza una red neuronal con Adam para la generalización y escalabilidad, y una Red Neuronal Adversarial de Dominio (DANN) para la transferencia de aprendizaje entre dominios.",
+    "resultados": "El modelo NN-Adam obtuvo alto rendimiento en 12 métricas en pruebas de generalizabilidad y escalabilidad. El modelo DANN_3 demostró transferencia significativa en 2 de los 6 pares de dominios probados.",
+    "por_que_importa": "Permite centralizar la detección de intrusiones, mejorar la generalización y transferir conocimiento entre diferentes entornos de red, reduciendo la complejidad y aumentando la eficacia de la ciberseguridad.",
+    "tags": [
+      "deep learning",
+      "ciberseguridad",
+      "detección de intrusiones",
+      "transfer learning",
+      "redes"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-11T06:01:53Z"
+  },
+  "arxiv:2612.17044v1": {
+    "tldr": "Agente IA autónomo valida la explotabilidad de la superficie de ataque externa, logrando un 80% de cobertura en objetivos personalizados.",
+    "problema": "Los escáneres de vulnerabilidades actuales no validan si los servicios expuestos de una organización son realmente explotables por atacantes no autenticados, generando falsos positivos.",
+    "propuesta": "Se propone un agente IA autónomo con un pipeline de siete etapas que valida directamente la explotabilidad externa. Utiliza un modelo de lenguaje para seleccionar y parametrizar exploits existentes (Metasploit, Exploit-DB, PoC) sin generar código propio, excepto una excepción auditada.",
+    "resultados": "El sistema logra 17 de 25 exploits en laboratorios y 12 de 14 en entornos publicados. En un objetivo personalizado, la cobertura aumenta del 33% al 80%. Se garantiza cero falsos positivos mediante verificación manual de un shell o sesión real.",
+    "por_que_importa": "Permite a las organizaciones identificar y priorizar vulnerabilidades críticas de manera más precisa, mejorando la postura de ciberseguridad al centrarse en amenazas reales y no solo en versiones de software vulnerables.",
+    "tags": [
+      "ciberseguridad",
+      "inteligencia artificial",
+      "explotabilidad",
+      "automatización",
+      "gestión de vulnerabilidades"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-11T06:02:02Z"
+  },
+  "arxiv:2612.17018v1": {
+    "tldr": "Adaptación de enlace 5G confiable: Verificación de información de canal para evitar ataques maliciosos.",
+    "problema": "La información de estado del canal (CSI) y el feedback de retransmisión reportados por los usuarios pueden ser falsificados para manipular los parámetros de transmisión, comprometiendo la fiabilidad y latencia de las redes celulares.",
+    "propuesta": "Se introduce Zero-Trust Link Adaptation (ZT-LA), un marco del lado de la estación base que verifica la información reportada contra la evidencia de la estación base antes de programar transmisiones. Separa la detección de la mitigación, utilizando un verificador de múltiples evidencias y controladores para limitar las decisiones de modulación, codificación y rango.",
+    "resultados": "El sistema ZT-LA, con evidencia mediada por oráculo, logra una tasa de falsa aceptación media de 0.000 y una tasa de falso rechazo agregada media de 0.000. Una mejora post-hoc sobre candidatos aprendidos domina la adaptación de enlace no protegida en el 52% de los casos, mejorando la eficiencia de utilización de recursos de radio (RUE) hasta en 0.209.",
+    "por_que_importa": "Garantiza la robustez y seguridad de las redes celulares contra ataques de manipulación de feedback, mejorando la fiabilidad, latencia y eficiencia de los recursos, crucial para servicios críticos y 5G.",
+    "tags": [
+      "ciberseguridad",
+      "5G",
+      "IA",
+      "adaptación de enlace",
+      "confiabilidad",
+      "verificación"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-11T06:02:12Z"
+  },
+  "arxiv:2612.16321": {
+    "tldr": "Presentamos JoyAI-Retail-VL, modelos multimodales para e-commerce que equilibran conocimiento, capacidad y eficiencia.",
+    "problema": "Los modelos multimodales actuales para e-commerce son demasiado grandes y costosos para ser prácticos a escala, a pesar de la necesidad de capacidades generales y experticia de dominio.",
+    "propuesta": "Se introduce JoyAI-Retail-VL, una familia de modelos multimodales (27B Dense, 35B MoE, 4B Dense) entrenados con datos propietarios curados, una jerarquía de tareas y un método de entrenamiento progresivo (mid-training, fine-tuning, RL, destilación) para equilibrar dominio, capacidad general y eficiencia.",
+    "resultados": "En el benchmark JoyAI-Retail-VLBench, el modelo de 27B obtiene el primer lugar general. Los tres tamaños superan a modelos de peso abierto de tamaño similar en benchmarks generales y tareas de e-commerce. Ya se ha desplegado manejando miles de millones de solicitudes.",
+    "por_que_importa": "Permite implementar modelos multimodales potentes y eficientes en e-commerce a gran escala, mejorando la experiencia del cliente y la eficiencia operativa sin incurrir en costos prohibitivos.",
+    "tags": [
+      "e-commerce",
+      "modelos multimodales",
+      "eficiencia",
+      "IA",
+      "retail",
+      "grandes modelos de lenguaje"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-11T06:02:21Z"
+  },
+  "arxiv:2612.16310": {
+    "tldr": "Transforma modelos de lenguaje existentes en generadores de texto más eficientes y precisos con un entrenamiento mínimo.",
+    "problema": "Los modelos de lenguaje de difusión continua son potentes pero requieren mucho entrenamiento para aprender su mecanismo de generación. Convertir modelos autorregresivos (AR) existentes a este formato es ineficiente.",
+    "propuesta": "Presentamos SC-dLLM, un método para convertir LLMs AR preentrenados a generación de estado continuo por bloques. Utiliza reconstrucción de extremos y eliminación de ruido interior para adaptar un predictor a entradas enmascaradas, estados continuos y contexto de tokens limpios, refinando predicciones de forma estocástica.",
+    "resultados": "Los modelos de 1.5B y 7B logran puntuaciones generales de 46.8 y 63.89 en siete benchmarks, superando a sus inicializadores AR y otros modelos de difusión. El modelo de 7B supera a Fast-dLLM v2 en HumanEval Plus (1.83 puntos) y MBPP Plus (8.47 puntos) con mayor rendimiento (1.27x y 1.14x). La conversión requiere ~1.1B tokens adicionales, mucho menos que el entrenamiento original.",
+    "por_que_importa": "Permite adaptar eficientemente LLMs potentes a un formato de generación más avanzado y eficiente, mejorando el rendimiento en diversas tareas sin un coste computacional prohibitivo.",
+    "tags": [
+      "modelos de lenguaje",
+      "difusión continua",
+      "eficiencia",
+      "conversión de modelos",
+      "LLMs",
+      "IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-11T06:02:31Z"
   }
 }

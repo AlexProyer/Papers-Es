@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-11",
+  "report_type": "filtrado",
+  "evaluated": 182,
+  "selected": 12,
+  "papers": [
+    {
+      "id": "arxiv:2612.16775v1",
+      "rank": 1,
+      "title": "An Industry Experience on Exploring Attack Scenario Generation for Automotive Ethernet: Focus on DoIP",
+      "authors": [
+        "Deborah Amanor",
+        "Kuo-Yun Liang",
+        "Mahshid Helali Moghadam",
+        "Jan Tobias Mühlberg"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16775v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16775v1",
+      "score": 59,
+      "topics": [
+        "cybersecurity",
+        "vuln & threats",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+9)",
+        "🎯 temas: cybersecurity, vuln & threats, adversarial ML"
+      ],
+      "abstract_en": "The growth of connected vehicles creates a pressing need for in-vehicle cybersecurity solutions, particularly intrusion detection (IDS) and response systems, to address the evolving threat landscape. As attack techniques become more sophisticated, adaptive machine learning (ML)-based mechanisms are essential for detecting current and emerging threats. However, safety, cost, and ethical constraints limit the feasibility of testing diverse attack scenarios on real vehicles, which leads to a scarcity of representative attack data. To address this challenge, we present an approach for generating synthetic attack data for Diagnostics over IP (DoIP) in Automotive Ethernet networks. Using a controlled Hardware-in-the-Loop (HiL) setup, we simulate representative on-board attack scenarios and capture both benign and malicious traffic that reflects protocol behavior, payload structures, and adversarial patterns. Beyond data generation, we assess the usefulness of the resulting dataset for IDS development by extracting Indicators of Compromise (IoCs) and evaluating baseline machine-learning classifiers. The results show that the generated traffic contains distinguishable attack characteristics that can support learning-based detection. This work provides a practical foundation for data-driven security research in automotive networks to advance IDS development in connected vehicle environments.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Generamos datos sintéticos de ataques en redes de coches para mejorar la ciberseguridad vehicular.",
+        "problema": "La ciberseguridad de los coches conectados es crucial, pero probar ataques reales es difícil y costoso, lo que limita la obtención de datos para entrenar sistemas de detección.",
+        "propuesta": "Se propone un método para generar datos sintéticos de ataques en redes de Diagnósticos sobre IP (DoIP) en Ethernet automotriz, utilizando un entorno controlado Hardware-in-the-Loop (HiL) para simular escenarios de ataque realistas.",
+        "resultados": "El tráfico generado contiene características de ataque distinguibles que pueden ser utilizadas para entrenar modelos de aprendizaje automático para la detección de intrusiones. El resumen no especifica métricas numéricas exactas.",
+        "por_que_importa": "Permite crear conjuntos de datos de ataques más completos y realistas, fundamentales para desarrollar y mejorar sistemas de detección de intrusiones (IDS) en vehículos conectados, fortaleciendo así su ciberseguridad.",
+        "tags": [
+          "ciberseguridad vehicular",
+          "Ethernet automotriz",
+          "DoIP",
+          "generación de datos sintéticos",
+          "detección de intrusiones",
+          "Hardware-in-the-Loop"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-11T06:01:07Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.16746v1",
+      "rank": 2,
+      "title": "From Malware Functions to MITRE ATT&CK Tactics: Evaluating the Capability of Large Language Models",
+      "authors": [
+        "Anagha S Nair",
+        "Vignesh Kumar Kembu",
+        "K V Riya",
+        "Antony Samuel"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16746v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16746v1",
+      "score": 59,
+      "topics": [
+        "cybersecurity",
+        "vuln & threats",
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+9)",
+        "🎯 temas: cybersecurity, vuln & threats, LLM"
+      ],
+      "abstract_en": "Static malware analysis demands substantial reverse engineering expertise to manually inspect decompiled code and infer adversarial intent. While Large Language Models (LLMs) show promise in automated code comprehension, their capacity to map low-level binary logic to standardized threat frameworks remains largely unquantified. In this work, we evaluate the efficacy of LLM in inferring MITRE ATT&CK tactics directly from decompiled routines of Windows Portable Executable (PE) binaries. Specifically, we statically extract individual functions via Ghidra and assess model performance under zero-shot and few-shot prompting regimes. To evaluate attribution reliability, we quantify inter-model agreement via Jaccard similarity and benchmark predicted tactic sets against ground-truth threat intelligence reports. Our findings characterize the accuracy, consistency, and operational boundaries of LLMs in automated behavioral attribution, offering actionable insights for integrating generative models into static reverse engineering workflows.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Los LLMs pueden identificar tácticas de ciberataque en código de malware, agilizando el análisis de seguridad.",
+        "problema": "El análisis estático de malware requiere mucha experiencia manual para entender el código y la intención del atacante. Falta cuantificar la capacidad de los Modelos de Lenguaje Grandes (LLMs) para mapear código binario a marcos de amenazas como MITRE ATT&CK.",
+        "propuesta": "Evaluar la eficacia de los LLMs para inferir tácticas de MITRE ATT&CK directamente de funciones descompiladas de binarios de Windows, utilizando enfoques de 'zero-shot' y 'few-shot' prompting, y cuantificando la fiabilidad mediante la similitud Jaccard y comparando con informes de inteligencia de amenazas.",
+        "resultados": "El resumen no especifica resultados numéricos concretos, pero caracteriza la precisión, consistencia y límites operativos de los LLMs en la atribución conductual automatizada.",
+        "por_que_importa": "Ofrece información práctica para integrar modelos generativos en flujos de trabajo de ingeniería inversa estática, reduciendo la carga manual y mejorando la velocidad de detección de amenazas.",
+        "tags": [
+          "LLMs",
+          "Malware Analysis",
+          "MITRE ATT&CK",
+          "Cybersecurity",
+          "Reverse Engineering",
+          "AI"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-11T06:01:16Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.17184v1",
+      "rank": 3,
+      "title": "Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems",
+      "authors": [
+        "Md Tahmid Rashid",
+        "Md Jawad Siddique"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17184v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17184v1",
+      "score": 56,
+      "topics": [
+        "cybersecurity",
+        "vuln & threats",
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: cybersecurity, vuln & threats, LLM"
+      ],
+      "abstract_en": "Multi-agent large language model (LLM) systems now help operate networks, clouds, and edge platforms, yet the channel over which their agents, tools, and memories communicate carries no security semantics. A message records nothing about where its content came from, what actions it may trigger, or how to contain it once malicious. A single crafted prompt, poisoned document, or compromised tool can capture one agent and spread across a deployment like malware on a network, and defenses that inspect a single model or host cannot stop a threat that moves between agents. We present AGENTGUARD, a zero-trust communication plane that models a deployment as a typed communication graph and mediates every inter-agent message in path. AGENTGUARD carries provenance, sensitivity, capability, and semantic-taint labels across agent boundaries, sharpens taint via Bayesian update, and places inspection where it removes the most attack reachability under a compute budget and latency bound. We prove the placement problem NP-hard and its containment objective monotone submodular, yielding a greedy placement with a (1 - 1/e) guarantee under the compute budget, a no-regret online variant, and a bound tying detection delay to inspection density. On a service-mesh prototype tested against four attack classes, AGENTGUARD significantly cuts attack success and contagion reach at single-digit-millisecond added latency.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "AGENTGUARD protege sistemas de agentes LLM contra ataques, garantizando comunicaciones seguras y confiables entre ellos.",
+        "problema": "Los sistemas de agentes LLM que operan redes carecen de seguridad en sus comunicaciones, permitiendo que un ataque se propague fácilmente entre agentes como malware.",
+        "propuesta": "Se propone AGENTGUARD, un plano de comunicación de confianza cero que modela el despliegue como un grafo de comunicación tipificado y media cada mensaje inter-agente, añadiendo etiquetas de procedencia, sensibilidad y capacidad.",
+        "resultados": "En un prototipo de service-mesh, AGENTGUARD redujo significativamente el éxito y el alcance de contagio de ataques en cuatro clases, con una latencia adicional de milisegundos.",
+        "por_que_importa": "Es crucial para asegurar la operación de redes, nubes y plataformas edge gestionadas por LLMs, previniendo la propagación de ataques y garantizando la integridad de los sistemas.",
+        "tags": [
+          "LLM",
+          "Ciberseguridad",
+          "Confianza Cero",
+          "Agentes Inteligentes",
+          "Seguridad de Red"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-11T06:01:25Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.16953v1",
+      "rank": 4,
+      "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+      "authors": [
+        "Vishesh Narayan",
+        "Faizan Wajid",
+        "Ashok Agrawala"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.SE]",
+      "category": "cs.SE",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16953v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16953v1",
+      "score": 53,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+9)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A. Prevailing agent communication protocols adopt stateless, request-response interaction models that cannot prevent false commitments: cases where an agent confidently commits an incorrect answer after receiving a semantically corrupted tool response that passes transport-layer validation intact. Because such corruption is invisible to the protocol, output verification is required independently of model intelligence. To examine whether a session-layer design can address this gap, we implement the Agent Contract Protocol (ACP), a proof-of-concept protocol built on three primitives: persistent context handles, structured error signaling, and deterministic task bounds. We evaluate ACP against MCP across four published benchmarks: APPS (code generation), InterCode-Spider (multi-turn SQL), SWE-bench Verified (software engineering), and TravelPlanner (constrained planning) under controlled semantic noise injection at the tool-output level. Across all benchmarks and noise levels ($ε\\in [0.0-0.6]$), ACP achieves an FCR of 0.000: no committed output fails the execution oracle. MCP, lacking protocol-level verification, achieves FCR of 0.27-1.00 depending on task difficulty, even at zero injected noise. These results hold across three model families: OpenAI (GPT-4o-mini), Anthropic (Claude Haiku 4.5), and Google (Gemini 2.5 Flash), confirming that the reliability gap is structural, not capability-dependent. More capable models achieve higher task completion rates under ACP, demonstrating that the protocol channels capability rather than suppressing it.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "La web de agentes LLM necesita protocolos de comunicación fiables para evitar compromisos falsos y asegurar la integridad de las respuestas.",
+        "problema": "Los protocolos actuales de comunicación entre agentes LLM (como MCP y A2A) son 'stateless' y no detectan respuestas semánticamente corruptas que pasan las validaciones de transporte, llevando a compromisos incorrectos por parte de los agentes.",
+        "propuesta": "Se implementa el Agent Contract Protocol (ACP), un protocolo a nivel de sesión con tres primitivas: identificadores de contexto persistentes, señalización estructurada de errores y límites deterministas de tareas, para garantizar la fiabilidad.",
+        "resultados": "ACP logra una tasa de fallos en compromisos (FCR) de 0.000 en cuatro benchmarks (APPS, InterCode-Spider, SWE-bench Verified, TravelPlanner) bajo inyección de ruido semántico (hasta 0.6), mientras que MCP tiene FCR de 0.27-1.00. Estos resultados se mantienen en diferentes familias de modelos (OpenAI, Anthropic, Google).",
+        "por_que_importa": "Asegura que los agentes LLM, incluso ante errores de comunicación o respuestas corruptas, no tomen decisiones o realicen acciones basadas en información errónea, lo cual es crucial para la fiabilidad de sistemas autónomos.",
+        "tags": [
+          "agentes LLM",
+          "protocolos de comunicación",
+          "fiabilidad",
+          "ciberseguridad",
+          "IA"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-11T06:01:35Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.16947v1",
+      "rank": 5,
+      "title": "CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models",
+      "authors": [
+        "Mengchen Zhao",
+        "Shuoran Jiang",
+        "Yang Yang",
+        "Xiangping Wu"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CL]",
+      "category": "cs.CL",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16947v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16947v1",
+      "score": 53,
+      "topics": [
+        "vuln & threats",
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+9)",
+        "🎯 temas: vuln & threats, LLM"
+      ],
+      "abstract_en": "Comprehensively evaluating the diverse medical capabilities of large language models (LLMs) remains challenging, particularly in Chinese-language contexts. This study aims to develop a comprehensive Chinese medical benchmark that jointly evaluates medical knowledge acquisition, knowledge application, and ethical decision-making. We developed CMed-Eval, comprising 19 sub-datasets organized into three progressively challenging task families: explicit knowledge mining, implicit knowledge exploitation, and medical ethics evaluation. Unlike existing benchmarks centered primarily on medical question answering or examinations, CMed-Eval integrates structured information extraction, complex knowledge-intensive tasks, and medical ethics within a unified framework. It also incorporates diagnosis and treatment data covering 121 rare diseases. Nine LLMs were evaluated under zero-shot and few-shot settings, and two representative models were further instruction-tuned for comparison. The evaluated models exhibited substantial performance variation across task families. Instruction tuning produced the largest improvements on explicit-knowledge tasks, smaller gains on implicit-knowledge tasks, and the most limited gains on medical-ethics tasks, indicating that its effectiveness decreases as tasks require more complex knowledge application and ethical reasoning. CMed-Eval provides a systematic and fine-grained framework for assessing Chinese medical capabilities in LLMs. Its innovative integration of progressively organized knowledge tasks, medical ethics evaluation, and rare-disease scenarios enables a more comprehensive identification of model strengths and limitations and offers guidance for the targeted development of medical LLMs.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "CMed-Eval: Un nuevo benchmark en chino para evaluar la inteligencia médica de los LLMs en conocimiento, aplicación y ética.",
+        "problema": "La evaluación exhaustiva de las capacidades médicas de los LLMs en chino es difícil, especialmente en conocimiento explícito, aplicación implícita y toma de decisiones éticas.",
+        "propuesta": "Se propone CMed-Eval, un benchmark con 19 sub-datasets en tres familias de tareas (minería de conocimiento explícito, explotación de conocimiento implícito y evaluación de ética médica), incluyendo datos de 121 enfermedades raras.",
+        "resultados": "Nueve LLMs evaluados mostraron variaciones significativas. El ajuste fino (instruction tuning) mejoró más en tareas de conocimiento explícito (sin número específico) y menos en ética, sugiriendo limitaciones en razonamiento complejo y ético.",
+        "por_que_importa": "Proporciona un marco sistemático para identificar fortalezas y debilidades de los LLMs médicos en chino, guiando su desarrollo futuro para aplicaciones clínicas y éticas.",
+        "tags": [
+          "LLMs",
+          "Medicina",
+          "Evaluación",
+          "Benchmark",
+          "Ética Médica",
+          "Procesamiento de Lenguaje Natural"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-11T06:01:44Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.17175v1",
+      "rank": 6,
+      "title": "Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning",
+      "authors": [
+        "Georg Thamer Francis",
+        "Selim Akyokus"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17175v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17175v1",
+      "score": 50,
+      "topics": [
+        "vuln & threats",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: vuln & threats, adversarial ML"
+      ],
+      "abstract_en": "Network domain specific Intrusion Detection Systems(IDS) have diversified to target specific domains or specific attacks per domain, creating a large number of them. Different features, protocols and data scales are the major contributing factors towards this direction. In This study, we propose a cross domain Scalable, generalizable, and transferrable framework we call SGT-CD-IDS-FI_V2 for detecting attacks on three network domains (general, MQTT protocol, and Industrial IoT) for the purpose of centralizing these IDS systems and detecting invariant features across the network types using deep learning (DL). We carefully selected 3 datasets from different domains( CICIDS_2017, MQTT_IDS_2020, and Wustl_IIoT_2021) involving 15 individual scenarios containing 13 attacks within their binary classification data for generalizability, alongside 3 merged scenarios for scalability test and as 6 pairs for train-on- source test on target transferability test. A Neural network architecture with the Adam solver is used for the generalizability and scalability scenarios(15 + 3), followed by a Domain Adversarial NN(DANN) for Transfer Learning(TL) cross-domain transferability test (3 datasets, 6 source-target pairs) in which we conducted 3 experiments in with a total of 18 executions. The NN-Adam achieved high performance in 12 performance metrics across the generalizability and scalability tests, and DANN_3 meaningfully transferred in two source-target pairs.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Un sistema unificado de detección de intrusiones basado en deep learning que funciona en múltiples dominios de red.",
+        "problema": "La proliferación de sistemas de detección de intrusiones (IDS) específicos para cada dominio de red, protocolo y escala de datos dificulta la gestión y la detección centralizada de amenazas.",
+        "propuesta": "Se propone SGT-CD-IDS-FI_V2, un framework de deep learning escalable, generalizable y transferible que utiliza una red neuronal con Adam para la generalización y escalabilidad, y una Red Neuronal Adversarial de Dominio (DANN) para la transferencia de aprendizaje entre dominios.",
+        "resultados": "El modelo NN-Adam obtuvo alto rendimiento en 12 métricas en pruebas de generalizabilidad y escalabilidad. El modelo DANN_3 demostró transferencia significativa en 2 de los 6 pares de dominios probados.",
+        "por_que_importa": "Permite centralizar la detección de intrusiones, mejorar la generalización y transferir conocimiento entre diferentes entornos de red, reduciendo la complejidad y aumentando la eficacia de la ciberseguridad.",
+        "tags": [
+          "deep learning",
+          "ciberseguridad",
+          "detección de intrusiones",
+          "transfer learning",
+          "redes"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-11T06:01:53Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.17044v1",
+      "rank": 7,
+      "title": "An Autonomous AI Agent for Validating External Attack-Surface Exploitability",
+      "authors": [
+        "Ralph Elsaghbini",
+        "Omran Berjawi",
+        "Walid Fahs",
+        "Rida Khatoun"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17044v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17044v1",
+      "score": 50,
+      "topics": [
+        "vuln & threats",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: vuln & threats, AI agents"
+      ],
+      "abstract_en": "Knowing which of an organisations exposed services an unauthenticated attacker could actually turn into a foothold is a defensive question that vulnerability scanners answer poorly: a version within a CVEs range is often not exploitable on the build in front of it. We present an autonomous, retrieval-grounded service that validates external exploitability directly. Given a single authorized target address, a fixed seven-stage pipeline drives the target from scan to a verified foothold with no human in the loop; the language model only judges selecting and parametrising curated exploits from Metasploit, Exploit-DB, and public proofof-concept code while no model-authored code reaches the target, save one audited exception. Success is credited only on a real shell, session, or disclosure, hand-verified at zero false positives. The service lands 17 of 25 in-scope exploits on fixed lab baselines and 12 of 14 on published rooms; on a contamination-free custom target, coverage rises from 33% to 80% as general, shape-keyed fixes transfer to unseen services. An operator console, cache-backed reproducibility, and auditable per-run artifacts make the capability deployable as a service.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Agente IA autónomo valida la explotabilidad de la superficie de ataque externa, logrando un 80% de cobertura en objetivos personalizados.",
+        "problema": "Los escáneres de vulnerabilidades actuales no validan si los servicios expuestos de una organización son realmente explotables por atacantes no autenticados, generando falsos positivos.",
+        "propuesta": "Se propone un agente IA autónomo con un pipeline de siete etapas que valida directamente la explotabilidad externa. Utiliza un modelo de lenguaje para seleccionar y parametrizar exploits existentes (Metasploit, Exploit-DB, PoC) sin generar código propio, excepto una excepción auditada.",
+        "resultados": "El sistema logra 17 de 25 exploits en laboratorios y 12 de 14 en entornos publicados. En un objetivo personalizado, la cobertura aumenta del 33% al 80%. Se garantiza cero falsos positivos mediante verificación manual de un shell o sesión real.",
+        "por_que_importa": "Permite a las organizaciones identificar y priorizar vulnerabilidades críticas de manera más precisa, mejorando la postura de ciberseguridad al centrarse en amenazas reales y no solo en versiones de software vulnerables.",
+        "tags": [
+          "ciberseguridad",
+          "inteligencia artificial",
+          "explotabilidad",
+          "automatización",
+          "gestión de vulnerabilidades"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-11T06:02:02Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.17018v1",
+      "rank": 8,
+      "title": "Verifying Feedback Before Scheduling: Zero-Trust Link Adaptation under Adversarial CSI",
+      "authors": [
+        "Ryan Barker",
+        "Alireza Ebrahimi Dorcheh",
+        "Fatemeh Afghah",
+        "Clifton Paul Robinson"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17018v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17018v1",
+      "score": 50,
+      "topics": [
+        "cybersecurity",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: cybersecurity, adversarial ML"
+      ],
+      "abstract_en": "Modern cellular link adaptation uses channel state information (CSI) and retransmission feedback from user equipment to select transmission parameters. Falsified feedback can manipulate modulation, coding, spatial rank, precoding, and resource allocation without changing the channel, threatening reliability and latency. We present Zero-Trust Link Adaptation (ZT-LA), a base-station-side framework verifying reported state against base-station evidence before scheduling. ZT-LA separates detection from mitigation: a multi-evidence verifier estimates trustworthiness, while gated controllers bound modulation-and-coding and rank decisions without user-equipment or transmit-chain changes. We also release Wheatley-CSI, a benchmark of 28,695 paired scenarios spanning eight manipulation operators, multiple channels, and three controllers. Attacks produce controller-dependent failures in reliability, deadlines, efficiency, stability, and fairness. Using oracle-mediated evidence, full fusion achieves median false-accept rate 0.000 across Channel Quality Indicator (CQI) bias, oscillation, targeted-tail, and channel rank attacks, aggregate median false-reject rate 0.000, and no targeted-tail misses at median or worst. Across 978 configurations, a post-hoc envelope over five learned candidates Pareto-dominates unprotected link adaptation and the conservative guard in 505 (52%); offline adjudication assigns bounded residual control in 273 (28%) and guard in 705 (72%). Residual dominant cells improve first-attempt-delivered radio-resource utilization efficiency (RUE) by up to 0.209 over the guard, motivating resource-block-level mitigation under frequency-selective fading.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Adaptación de enlace 5G confiable: Verificación de información de canal para evitar ataques maliciosos.",
+        "problema": "La información de estado del canal (CSI) y el feedback de retransmisión reportados por los usuarios pueden ser falsificados para manipular los parámetros de transmisión, comprometiendo la fiabilidad y latencia de las redes celulares.",
+        "propuesta": "Se introduce Zero-Trust Link Adaptation (ZT-LA), un marco del lado de la estación base que verifica la información reportada contra la evidencia de la estación base antes de programar transmisiones. Separa la detección de la mitigación, utilizando un verificador de múltiples evidencias y controladores para limitar las decisiones de modulación, codificación y rango.",
+        "resultados": "El sistema ZT-LA, con evidencia mediada por oráculo, logra una tasa de falsa aceptación media de 0.000 y una tasa de falso rechazo agregada media de 0.000. Una mejora post-hoc sobre candidatos aprendidos domina la adaptación de enlace no protegida en el 52% de los casos, mejorando la eficiencia de utilización de recursos de radio (RUE) hasta en 0.209.",
+        "por_que_importa": "Garantiza la robustez y seguridad de las redes celulares contra ataques de manipulación de feedback, mejorando la fiabilidad, latencia y eficiencia de los recursos, crucial para servicios críticos y 5G.",
+        "tags": [
+          "ciberseguridad",
+          "5G",
+          "IA",
+          "adaptación de enlace",
+          "confiabilidad",
+          "verificación"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-11T06:02:12Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.16321",
+      "rank": 1,
+      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+      "authors": [
+        "Sule Bai",
+        "Ximan Liu",
+        "Shi-Yu Tian",
+        "Guoqing Yang"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16321",
+      "pdf_url": "https://arxiv.org/pdf/2612.16321",
+      "score": 65,
+      "topics": [
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+8)",
+        "🎯 temas: LLM"
+      ],
+      "abstract_en": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capabilities for noisy open-world scenes and deep domain expertise for shoppers, merchants, and platforms, yet strict latency and cost constraints make hundred-billion-parameter models impractical at scale. We introduce JoyAI-Retail-VL, a retail multimodal model family balancing domain mastery, general capability, and efficiency: a flagship 27B Dense, an efficient 35B-A3B MoE, and a compact 4B Dense model for low-latency, high-concurrency serving. We build JoyAI-Retail-VL across data, training, and infrastructure. For data, we cover heterogeneous scenarios via a three-level capability-to-task hierarchy, curated and validated proprietary e-commerce data, and realistic noise augmentation. For training, to tackle imbalanced task difficulty and cross-business consolidation conflicts, we design a progressive recipe of domain-adaptive mid-training, iterative supervised fine-tuning, reinforcement learning, and multi-business on-policy distillation to incorporate new capabilities while preserving existing ones. For infrastructure, we boost multimodal training throughput via asynchronous workload decoupling and dynamic sequence packing while adapting to domestic AI accelerators. On our in-house e-commerce benchmark, JoyAI-Retail-VLBench (11 categories, 59 test sets, 13,109 questions), JoyAI-Retail-VL-27B ranks first overall in both thinking and non-thinking modes. All three sizes outperform size-matched open-weight baselines on general benchmarks and downstream e-commerce fine-tuning tasks. JoyAI-Retail-VL is deployed across tens of business units and hundreds of teams, handling billions of requests on its shared serving platform.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Presentamos JoyAI-Retail-VL, modelos multimodales para e-commerce que equilibran conocimiento, capacidad y eficiencia.",
+        "problema": "Los modelos multimodales actuales para e-commerce son demasiado grandes y costosos para ser prácticos a escala, a pesar de la necesidad de capacidades generales y experticia de dominio.",
+        "propuesta": "Se introduce JoyAI-Retail-VL, una familia de modelos multimodales (27B Dense, 35B MoE, 4B Dense) entrenados con datos propietarios curados, una jerarquía de tareas y un método de entrenamiento progresivo (mid-training, fine-tuning, RL, destilación) para equilibrar dominio, capacidad general y eficiencia.",
+        "resultados": "En el benchmark JoyAI-Retail-VLBench, el modelo de 27B obtiene el primer lugar general. Los tres tamaños superan a modelos de peso abierto de tamaño similar en benchmarks generales y tareas de e-commerce. Ya se ha desplegado manejando miles de millones de solicitudes.",
+        "por_que_importa": "Permite implementar modelos multimodales potentes y eficientes en e-commerce a gran escala, mejorando la experiencia del cliente y la eficiencia operativa sin incurrir en costos prohibitivos.",
+        "tags": [
+          "e-commerce",
+          "modelos multimodales",
+          "eficiencia",
+          "IA",
+          "retail",
+          "grandes modelos de lenguaje"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-11T06:02:21Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.16310",
+      "rank": 2,
+      "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+      "authors": [
+        "Xinyang Zhou",
+        "Zigeng Chen",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16310",
+      "pdf_url": "https://arxiv.org/pdf/2612.16310",
+      "score": 59,
+      "topics": [
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+2)",
+        "🎯 temas: LLM"
+      ],
+      "abstract_en": "Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training. We present Semi-Continuous Diffusion Language Model (SC-dLLM), the first low-data conversion of pretrained autoregressive (AR) LLMs to blockwise continuous-state generation. Joint endpoint reconstruction and interior denoising adapt the same predictor to MASK inputs, continuous states, and clean-token context. SC-dLLM starts each block from discrete masks, refines unresolved predictions through stochastic continuous states, and commits confident predictions to discrete tokens. This semi-continuous process lets unresolved positions retain and revise partial denoising states while completed tokens provide context for further generation. The 7B conversion uses approximately 1.1B additional training tokens, about $1/41$ of ELF's OpenWebText training budget. Across seven benchmarks spanning code generation, mathematics, instruction following, and knowledge-intensive QA, our 1.5B and 7B models achieve overall scores of 46.8 and 63.89, outperforming their AR initializers, AR fine-tuning controls, Fast-dLLM v2, and Fast-dLLM v2-FT. On HumanEval Plus and MBPP Plus, the 7B model outperforms Fast-dLLM v2 by 1.83 and 8.47 points while achieving 1.27$\\times$ and 1.14$\\times$ throughput, respectively. Code: https://github.com/xyangzhou/SC-dLLM & Model: https://huggingface.co/xyangzhou/SC-dLLM",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Transforma modelos de lenguaje existentes en generadores de texto más eficientes y precisos con un entrenamiento mínimo.",
+        "problema": "Los modelos de lenguaje de difusión continua son potentes pero requieren mucho entrenamiento para aprender su mecanismo de generación. Convertir modelos autorregresivos (AR) existentes a este formato es ineficiente.",
+        "propuesta": "Presentamos SC-dLLM, un método para convertir LLMs AR preentrenados a generación de estado continuo por bloques. Utiliza reconstrucción de extremos y eliminación de ruido interior para adaptar un predictor a entradas enmascaradas, estados continuos y contexto de tokens limpios, refinando predicciones de forma estocástica.",
+        "resultados": "Los modelos de 1.5B y 7B logran puntuaciones generales de 46.8 y 63.89 en siete benchmarks, superando a sus inicializadores AR y otros modelos de difusión. El modelo de 7B supera a Fast-dLLM v2 en HumanEval Plus (1.83 puntos) y MBPP Plus (8.47 puntos) con mayor rendimiento (1.27x y 1.14x). La conversión requiere ~1.1B tokens adicionales, mucho menos que el entrenamiento original.",
+        "por_que_importa": "Permite adaptar eficientemente LLMs potentes a un formato de generación más avanzado y eficiente, mejorando el rendimiento en diversas tareas sin un coste computacional prohibitivo.",
+        "tags": [
+          "modelos de lenguaje",
+          "difusión continua",
+          "eficiencia",
+          "conversión de modelos",
+          "LLMs",
+          "IA"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-11T06:02:31Z"
+      }
+    }
+  ],
+  "generated_at": "2026-12-11T06:02:31Z"
+}
