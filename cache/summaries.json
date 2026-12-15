@@ -15461,5 +15461,189 @@
     ],
     "model": "gemini-2.5-flash-lite",
     "generated_at": "2026-12-11T06:02:31Z"
+  },
+  "arxiv:2612.22565v1": {
+    "tldr": "Atribuye técnicas de ciberataque con logs limitados usando grafos multimodales e inteligencia de amenazas.",
+    "problema": "Las políticas de privacidad restringen el acceso a logs cruciales para identificar técnicas de ataque en sistemas edge-cloud, dificultando la ciberseguridad.",
+    "propuesta": "Se propone SUSTAIN-ATT&CK, un framework que combina grafos temporales multimodales (logs, métricas, alertas) con inteligencia de amenazas (CTI) para atribuir técnicas de ATT&CK bajo acceso restringido a logs.",
+    "resultados": "SUSTAIN-ATT&CK logra un F1-score combinado del 54.88% en el dataset CAM-LDS y 56.94% en un testbed real, incluso con el 75% de los logs privados ocultos.",
+    "por_que_importa": "Permite una atribución de técnicas de ataque más precisa y eficiente en entornos con restricciones de privacidad, mejorando la defensa de redes futuras como 6G.",
+    "tags": [
+      "ciberseguridad",
+      "inteligencia artificial",
+      "att&ck",
+      "edge-cloud",
+      "privacidad",
+      "grafos"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-15T10:12:20Z"
+  },
+  "arxiv:2612.22543v1": {
+    "tldr": "Las defensas de aprendizaje federado del lado del cliente son vulnerables a ataques de reemplazo de modelos y no deben usarse solas.",
+    "problema": "Los ataques de puerta trasera en el aprendizaje federado (FL) son un problema creciente. Las defensas actuales del lado del servidor son efectivas, pero las defensas del lado del cliente, que endurecen el modelo localmente, son vulnerables a ataques de reemplazo de modelos.",
+    "propuesta": "Se analiza la efectividad de las defensas del lado del cliente en FL, demostrando que son insuficientes por sí solas. Se propone que las defensas del lado del cliente y del lado del servidor son complementarias y deben combinarse.",
+    "resultados": "Las defensas del lado del cliente son fácilmente superadas por ataques de reemplazo de modelos. La combinación de defensas del lado del cliente y del lado del servidor puede ser atacada con estrategias de puerta trasera mejoradas, aumentando la precisión del ataque hasta en 65.4 puntos porcentuales respecto a los ataques de última generación.",
+    "por_que_importa": "Es crucial entender las limitaciones de las defensas del lado del cliente para diseñar sistemas de FL más robustos. La combinación de defensas y el desarrollo de nuevos ataques son necesarios para proteger contra amenazas sofisticadas.",
+    "tags": [
+      "aprendizaje federado",
+      "ciberseguridad",
+      "ataques de puerta trasera",
+      "defensas",
+      "IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-15T10:12:30Z"
+  },
+  "arxiv:2612.21683v1": {
+    "tldr": "Evalúa sistemas de pruebas de penetración automatizadas impulsados por IA, revelando que aún no superan a los humanos en todo el ciclo de vida.",
+    "problema": "Falta de una evaluación integral y realista del rendimiento de los sistemas de pruebas de penetración automatizadas (AutoPT) impulsados por LLM a lo largo de todo el ciclo de vida de las pruebas, con benchmarks existentes limitados en cobertura, fidelidad y métricas de evaluación adecuadas.",
+    "propuesta": "Presentamos I2R-Bench, un benchmark que abarca escenarios In-Vitro y del Mundo Real, ocho etapas y 101 subtareas, utilizando métricas específicas para cada etapa (Tversky, NDCG, CVSS-Weighted Dynamic Normalization) para evaluar resultados heterogéneos y enfocarse en resultados válidos y relevantes.",
+    "resultados": "Se evaluaron 27 sujetos (incluyendo LLMs básicos y sistemas AutoPT) en 2,727 tareas. Los sistemas AutoPT no superan consistentemente a sus LLMs subyacentes. Persisten debilidades clave en la progresión de ataques multi-paso, robustez defensiva y descubrimiento de zero-day, con fallos comunes como éxito de explotación alucinado y bucles de recuperación ineficaces.",
+    "por_que_importa": "Los hallazgos indican que los sistemas AutoPT actuales no pueden reemplazar a los pentesters humanos, destacando la necesidad de verificación de resultados, razonamiento de recuperación y orquestación multi-etapa para mejorar la ciberseguridad práctica.",
+    "tags": [
+      "pruebas de penetración",
+      "inteligencia artificial",
+      "LLMs",
+      "ciberseguridad",
+      "benchmarking",
+      "automatización"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-15T10:12:40Z"
+  },
+  "arxiv:2612.22941v1": {
+    "tldr": "SPAR revoluciona el control robótico nativo con modelos fundacionales, logrando un rendimiento superior y despliegue en tiempo real.",
+    "problema": "Los modelos actuales de control robótico nativo (RUAs) carecen de generalización y son lentos, requiriendo razonamiento prolongado en cada paso.",
+    "propuesta": "SPAR introduce un paradigma de entrenamiento completo, desde pre-entrenamiento continuo y co-SFT multimodal hasta RL multi-turno y despliegue en edge sub-100ms, utilizando datos de robot físico y simulación.",
+    "resultados": "SPAR-9B supera a PEAR-27B en benchmarks como LIBERO (99.55% vs 99.15%) y RoboDojo (12.27% vs 4.13%), logrando inferencia sub-100ms. SPAR-27B mejora aún más el rendimiento general.",
+    "por_que_importa": "Permite el control robótico nativo más rápido y generalizable, haciendo posible la operación de robots en tiempo real con modelos de IA avanzados.",
+    "tags": [
+      "Robótica",
+      "IA",
+      "Modelos Fundacionales",
+      "Control Nativo",
+      "Despliegue en Edge",
+      "Aprendizaje Profundo"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-15T10:12:49Z"
+  },
+  "arxiv:2612.22690v1": {
+    "tldr": "Genera simulaciones de conducción autónoma realistas y verificadas a partir de datos reales usando agentes de IA.",
+    "problema": "La creación manual de escenarios para simular la conducción autónoma es lenta y limitada, no reflejando la complejidad del tráfico real.",
+    "propuesta": "Se propone MARCS, un sistema que utiliza múltiples agentes de IA (basados en GPT 6 Luna) para convertir escenas de conducción reales (del Waymo Open Motion Dataset) en programas de simulación para CARLA, especificando el entorno, vehículos y sus interacciones.",
+    "resultados": "Se ejecutaron simulaciones exitosas para escenarios reales. En 46 casos de intersecciones complejas, el 96% (25 de 26) de los casos que requerían ceder el paso mostraron el comportamiento correcto. MARCS supera a métodos de generación de código Scenic básicos.",
+    "por_que_importa": "Permite crear simulaciones más fiables y verificadas de escenarios de conducción autónoma complejos, acelerando las pruebas y el desarrollo de vehículos autónomos.",
+    "tags": [
+      "conducción autónoma",
+      "simulación",
+      "inteligencia artificial",
+      "agentes",
+      "ciberseguridad",
+      "CARLA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-15T10:12:58Z"
+  },
+  "arxiv:2612.22550v1": {
+    "tldr": "Ajusta controladores de IA automáticamente usando lenguaje natural y retroalimentación cuantitativa para un rendimiento óptimo.",
+    "problema": "Es difícil codificar comportamientos deseados complejos en funciones de coste numéricas para controladores de IA, limitando su ajuste fino para tareas específicas.",
+    "propuesta": "Se presenta ACTA, un agente que traduce retroalimentación humana en lenguaje natural y métricas cuantitativas en modificaciones de configuración del controlador, iterando hasta alcanzar el rendimiento deseado.",
+    "resultados": "En reorientación de cubos, ACTA superó a la búsqueda aleatoria y optimización bayesiana con un tercio de los datos. En simulación de conducción, logró estilos de conducción rápidos y cautelosos. En tareas de multi-cuadricóptero, gestionó compromisos entre rendimiento, seguridad y suavidad.",
+    "por_que_importa": "Permite a los expertos ajustar sistemas de IA complejos de manera más intuitiva y eficiente, adaptándolos a preferencias humanas y requisitos prácticos sin necesidad de reprogramación profunda.",
+    "tags": [
+      "IA",
+      "Controladores",
+      "Lenguaje Natural",
+      "Optimización",
+      "Ciberseguridad",
+      "Robótica"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-15T10:13:08Z"
+  },
+  "arxiv:2612.21970": {
+    "tldr": "ArtRL adapta dinámicamente las tareas de entrenamiento de IA para superar el estancamiento del aprendizaje y mejorar el rendimiento en tareas complejas.",
+    "problema": "El entrenamiento de agentes de IA (RL) en tareas de largo alcance se estanca porque las tareas fáciles se resuelven y las difíciles no, eliminando la señal de aprendizaje.",
+    "propuesta": "ArtRL, un nuevo paradigma, donde un agente de IA reescribe adaptativamente las instrucciones, el entorno, la solución de referencia y el verificador de las tareas de entrenamiento basándose en el rendimiento del agente, usando técnicas como la reescritura guiada por rastros y memoria de tareas de dos niveles.",
+    "resultados": "En Qwen3.5-9B, ArtRL mejoró el rendimiento del 22.2% al 40.2% en Terminal-Bench 2.1, superando significativamente al RL de tareas fijas. En modelos más grandes (35B-A3B y 122B-A10B), los aumentos fueron del 31.7% al 46.1% y del 42.9% al 56.0%, respectivamente.",
+    "por_que_importa": "Permite un entrenamiento de IA más eficiente y efectivo al mantener las tareas desafiantes y relevantes para el agente en evolución, lo que conduce a un mejor rendimiento general y transferencia de habilidades.",
+    "tags": [
+      "aprendizaje por refuerzo",
+      "IA adaptativa",
+      "entrenamiento de LLM",
+      "ciberseguridad",
+      "agentes de IA",
+      "mejora recursiva"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-15T10:13:34Z"
+  },
+  "arxiv:2612.16507": {
+    "tldr": "Modelos de decisión compartidos son fáciles de adaptar pero vulnerables a ataques adversarios que explotan sus similitudes.",
+    "problema": "Los modelos de decisión adaptados de puntos de control públicos compartidos son fáciles de construir pero vulnerables a ataques adversarios que explotan su código genético común.",
+    "propuesta": "Se propone el ataque 'sibling', que genera perturbaciones adversarias en un modelo público 'hermano' para atacar un modelo privado objetivo, y se exploran reglas de fusión basadas en alineación para mejorar la transferencia entre modelos públicos.",
+    "resultados": "El ataque 'sibling' voltea el 55.9% de las decisiones correctas, superando al ataque sobre el ancestro compartido (15.4%) y acercándose a los ataques de caja blanca (62.5%). La fusión de modelos mejora la tasa de ataque adversario (ASR) de un promedio de 12.9% a 27.3% en Hateful Memes, y de 20.1% a 48.7% en FinMME.",
+    "por_que_importa": "Demuestra que la práctica común de adaptar modelos públicos crea vulnerabilidades de seguridad significativas, requiriendo defensas conscientes del linaje para proteger modelos privados.",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "Ataques Adversarios",
+      "Modelos de Decisión",
+      "Seguridad de IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-15T10:13:44Z"
+  },
+  "arxiv:2612.21487": {
+    "tldr": "Mejora la búsqueda de respuestas en LLMs combinando intentos exitosos y fallidos para una mayor precisión y diversidad.",
+    "problema": "Los métodos actuales de muestreo para LLMs (independiente y secuencial) tienen fortalezas y debilidades opuestas. El muestreo independiente explora más, pero no aprende de errores, mientras que el secuencial se beneficia de fallos previos pero pierde diversidad y se atasca en razonamientos erróneos.",
+    "propuesta": "Se propone Failure Logit Extrapolation (FLEx), un algoritmo de decodificación contrastiva sin entrenamiento que extrapola la diferencia entre las predicciones de logits de muestreos independientes y secuenciales para mejorar la búsqueda de respuestas.",
+    "resultados": "FLEx mejora la tasa de éxito (solve@8) en un promedio de 3.3pp sobre el muestreo independiente y 11.5pp sobre el secuencial en seis benchmarks. Aumenta la diversidad de respuestas en un 5.9pp en problemas matemáticos, y hasta 7.3pp en problemas donde todos los métodos fallan. También mejora la precisión en pipelines de post-entrenamiento.",
+    "por_que_importa": "FLEx ofrece una mejora significativa y práctica en la evaluación y generación de texto de LLMs, especialmente en tareas complejas como matemáticas y codificación, al aprovechar de manera más efectiva los intentos fallidos para guiar la búsqueda de soluciones correctas y diversas.",
+    "tags": [
+      "LLMs",
+      "Generación de Texto",
+      "Decodificación",
+      "Evaluación de IA",
+      "Mejora de Modelos",
+      "Ciberseguridad"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-15T10:13:54Z"
+  },
+  "arxiv:2612.21234": {
+    "tldr": "PreMortem usa jueces LLM para predecir si cambios en código de agentes autónomos mejorarán su rendimiento, con resultados prometedores pero desafíos.",
+    "problema": "Los agentes de código autónomos proponen muchos cambios que no mejoran la métrica objetivo, lo que genera experimentación costosa e ineficiente.",
+    "propuesta": "Se introduce PREMORTEM, un marco que evalúa doce modelos de lenguaje como jueces para predecir el resultado de cambios de código propuestos por agentes, usando diferentes protocolos y acceso a información (ideas, planes, diffs).",
+    "resultados": "Once jueces superan el azar en predicción pointwise (AUROC 0.602-0.728) con planes. La predicción pairwise alcanza hasta 0.753 con diffs, pero cae con empates. Se observa un sesgo hacia cambios posteriores, mitigado parcialmente con historial. El esfuerzo de razonamiento, búsqueda web y ensembles no mejoran significativamente los resultados.",
+    "por_que_importa": "Permite a los agentes de IA predecir la efectividad de sus cambios de código antes de ejecutarlos, reduciendo costos y acelerando la optimización de programas y modelos.",
+    "tags": [
+      "IA",
+      "Agentes Autónomos",
+      "Optimización de Código",
+      "LLMs",
+      "Ciberseguridad",
+      "Predicción"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-15T10:14:24Z"
+  },
+  "arxiv:2612.18501": {
+    "tldr": "Evaluamos la capacidad de la IA para avanzar en la investigación física abierta, logrando avances en 30 de 41 problemas.",
+    "problema": "Medir el progreso científico en problemas de física abiertos donde la solución óptima es desconocida y evaluar la capacidad de los agentes de IA para realizar investigación autónoma.",
+    "propuesta": "Introducimos OpenPhysics-Bench, un benchmark con 50 tareas de investigación en física, incluyendo 41 problemas abiertos, y lo usamos para evaluar 20 configuraciones de modelos de IA en 1,200 ejecuciones autónomas.",
+    "resultados": "Los agentes de IA avanzaron en 30 de 41 problemas abiertos. Se obtuvieron 35 nuevos resultados científicos verificados, incluyendo la optimización de códigos de corrección de errores cuánticos y la prueba de órbitas de tres cuerpos.",
+    "por_que_importa": "Demuestra el potencial de la IA para contribuir a la investigación científica de vanguardia y resolver problemas complejos en física, abriendo nuevas vías para el descubrimiento científico asistido por IA.",
+    "tags": [
+      "IA autónoma",
+      "Investigación científica",
+      "Física",
+      "Benchmarks",
+      "Descubrimiento científico"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-15T10:14:33Z"
   }
 }

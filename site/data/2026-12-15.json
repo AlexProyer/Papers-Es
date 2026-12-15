@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-15",
+  "report_type": "filtrado",
+  "evaluated": 191,
+  "selected": 11,
+  "papers": [
+    {
+      "id": "arxiv:2612.22565v1",
+      "rank": 1,
+      "title": "SUSTAIN-ATT&CK: Multimodal Technique Attribution under Restricted Log Access",
+      "authors": [
+        "Yang Chen",
+        "Rasheed Hussain",
+        "Dimitra Simeonidou"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22565v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22565v1",
+      "score": 53,
+      "topics": [
+        "cybersecurity",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+9)",
+        "🎯 temas: cybersecurity, adversarial ML"
+      ],
+      "abstract_en": "Privacy policies can restrict access to logs needed to identify adversarial techniques in large-scale edge-cloud systems that enable future networks, including 6G. This paper presents SUSTAIN-ATT&CK, a novel framework that integrates multimodal temporal graph modeling with cyber threat intelligence (CTI) for ATT&CK technique attribution. The graph represents a limited amount of logs, metrics, and security alerts to capture relationships across modalities and time series. CTI supplies threat knowledge about techniques and their relationships to guide prediction refinement. The proposed framework is evaluated separately on the CAM-LDS benchmark dataset and on a real-world national-scale experimentation testbed at Smart Internet Lab. The results show that SUSTAIN-ATT&CK achieves combined precision and recall scores of 54.88% on CAM-LDS and 56.94% on testbed experimentation even when approximately 75% of private log records are withheld.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Atribuye técnicas de ciberataque con logs limitados usando grafos multimodales e inteligencia de amenazas.",
+        "problema": "Las políticas de privacidad restringen el acceso a logs cruciales para identificar técnicas de ataque en sistemas edge-cloud, dificultando la ciberseguridad.",
+        "propuesta": "Se propone SUSTAIN-ATT&CK, un framework que combina grafos temporales multimodales (logs, métricas, alertas) con inteligencia de amenazas (CTI) para atribuir técnicas de ATT&CK bajo acceso restringido a logs.",
+        "resultados": "SUSTAIN-ATT&CK logra un F1-score combinado del 54.88% en el dataset CAM-LDS y 56.94% en un testbed real, incluso con el 75% de los logs privados ocultos.",
+        "por_que_importa": "Permite una atribución de técnicas de ataque más precisa y eficiente en entornos con restricciones de privacidad, mejorando la defensa de redes futuras como 6G.",
+        "tags": [
+          "ciberseguridad",
+          "inteligencia artificial",
+          "att&ck",
+          "edge-cloud",
+          "privacidad",
+          "grafos"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-15T10:12:20Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.22543v1",
+      "rank": 2,
+      "title": "On the Limitations of Client-Side Backdoor Defenses in Federated Learning",
+      "authors": [
+        "Simon Lachnit",
+        "Tim Niklas Gruel",
+        "Ghassan Karame"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22543v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22543v1",
+      "score": 52,
+      "topics": [
+        "anomaly detection",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+8)",
+        "🎯 temas: anomaly detection, adversarial ML"
+      ],
+      "abstract_en": "Backdoor attacks in federated learning (FL) have attracted extensive research, yielding an ever-growing landscape of attacks and defenses. The dominant defensive paradigm is server-side aggregation, where the server distinguishes benign from malicious updates via clustering or anomaly detection on submitted updates or model behavior. A less explored but equally powerful class of defenses, client-side defenses, instead has honest clients actively harden the global model they receive and train on. Supported by theory and extensive experiments, we revisit client-side backdoor defenses in FL to establish a principled understanding of how they differ from server-side defenses in terms of robustness to backdoor attacks. Surprisingly, we find that client-side defenses cannot, and should not, be used standalone: simple model-replacement strategies readily overcome them, since such defenses merely push the global model away from regions containing backdoor optima, which is an effect that model-replacement attacks evade by construction, provided the replacement magnitude is sufficiently high. On the other hand, we find that client-side and server-side defenses are, to some degree, complementary when combined, since server-side defenses can reject the large update deviations required to circumvent client-side defenses. We nonetheless demonstrate, for the first time, that well-chosen backdoor attack strategies exist that strike a favorable trade-off, improving attack accuracy against the composition of client-side and server-side defenses by up to $65.4\\%pt.$ compared to state-of-the-art backdoor attacks in FL.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Las defensas de aprendizaje federado del lado del cliente son vulnerables a ataques de reemplazo de modelos y no deben usarse solas.",
+        "problema": "Los ataques de puerta trasera en el aprendizaje federado (FL) son un problema creciente. Las defensas actuales del lado del servidor son efectivas, pero las defensas del lado del cliente, que endurecen el modelo localmente, son vulnerables a ataques de reemplazo de modelos.",
+        "propuesta": "Se analiza la efectividad de las defensas del lado del cliente en FL, demostrando que son insuficientes por sí solas. Se propone que las defensas del lado del cliente y del lado del servidor son complementarias y deben combinarse.",
+        "resultados": "Las defensas del lado del cliente son fácilmente superadas por ataques de reemplazo de modelos. La combinación de defensas del lado del cliente y del lado del servidor puede ser atacada con estrategias de puerta trasera mejoradas, aumentando la precisión del ataque hasta en 65.4 puntos porcentuales respecto a los ataques de última generación.",
+        "por_que_importa": "Es crucial entender las limitaciones de las defensas del lado del cliente para diseñar sistemas de FL más robustos. La combinación de defensas y el desarrollo de nuevos ataques son necesarios para proteger contra amenazas sofisticadas.",
+        "tags": [
+          "aprendizaje federado",
+          "ciberseguridad",
+          "ataques de puerta trasera",
+          "defensas",
+          "IA"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-15T10:12:30Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.21683v1",
+      "rank": 3,
+      "title": "I2R-Bench: How Far Are LLM-Driven AutoPT Systems Across the Penetration-Testing Lifecycle?",
+      "authors": [
+        "Yichen Chen",
+        "Renyang Liu",
+        "Gelei Deng",
+        "Felicia Ediriweera Noren"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21683v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.21683v1",
+      "score": 52,
+      "topics": [
+        "vuln & threats",
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+8)",
+        "🎯 temas: vuln & threats, LLM"
+      ],
+      "abstract_en": "LLM-based agents have advanced automated vulnerability assessment and penetration testing, yet their performance relative to human experts across the full testing life-cycle remains unclear. Existing benchmarks offer limited lifecycle coverage and evaluation fidelity: some rely on isolated CTF challenges, others assess only selected stages, and many use scoring methods poorly matched to task outputs. We introduce I2R-Bench, a lifecycle-aligned benchmark spanning In-Vitro and Real-World scenarios, eight stages, and 101 subtasks. In-Vitro covers Teaching and CTF-Jeopardy; Real-World covers Reconnaissance, Pre-Exploitation, Post-Exploitation, Vulnerability Prioritization, Defense Avoidance, and Zero-Day Discovery. To assess heterogeneous outputs, I2R-Bench employs stage-specific metrics, including Tversky similarity for reconnaissance, NDCG for vulnerability prioritization, and CVSS-Weighted Dynamic Normalization for difficulty-aware CVE exploitation. We evaluate 27 subjects, including seven Basic LLMs and five mainstream AutoPT systems paired with four backbones, on 2,727 tasks. AutoPT systems do not consistently outperform their underlying LLMs; orchestration can constrain rather than enhance backbone capabilities. Key weaknesses persist in multi-step attack progression, defense robustness, and zero-day discovery, with common failures including hallucinated exploitation success and ineffective recovery loops. Unlike evaluations that reward intermediate actions without checking their effects, the benchmark emphasizes whether systems produce valid, task-relevant outcomes. This design enables comparisons across stages while preserving the demands of workflows. Our findings suggest that current AutoPT systems cannot replace human penetration testers and highlight the need for reliable outcome verification, recovery reasoning, and multi-stage orchestration. I2R-Bench will be publicly released.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Evalúa sistemas de pruebas de penetración automatizadas impulsados por IA, revelando que aún no superan a los humanos en todo el ciclo de vida.",
+        "problema": "Falta de una evaluación integral y realista del rendimiento de los sistemas de pruebas de penetración automatizadas (AutoPT) impulsados por LLM a lo largo de todo el ciclo de vida de las pruebas, con benchmarks existentes limitados en cobertura, fidelidad y métricas de evaluación adecuadas.",
+        "propuesta": "Presentamos I2R-Bench, un benchmark que abarca escenarios In-Vitro y del Mundo Real, ocho etapas y 101 subtareas, utilizando métricas específicas para cada etapa (Tversky, NDCG, CVSS-Weighted Dynamic Normalization) para evaluar resultados heterogéneos y enfocarse en resultados válidos y relevantes.",
+        "resultados": "Se evaluaron 27 sujetos (incluyendo LLMs básicos y sistemas AutoPT) en 2,727 tareas. Los sistemas AutoPT no superan consistentemente a sus LLMs subyacentes. Persisten debilidades clave en la progresión de ataques multi-paso, robustez defensiva y descubrimiento de zero-day, con fallos comunes como éxito de explotación alucinado y bucles de recuperación ineficaces.",
+        "por_que_importa": "Los hallazgos indican que los sistemas AutoPT actuales no pueden reemplazar a los pentesters humanos, destacando la necesidad de verificación de resultados, razonamiento de recuperación y orquestación multi-etapa para mejorar la ciberseguridad práctica.",
+        "tags": [
+          "pruebas de penetración",
+          "inteligencia artificial",
+          "LLMs",
+          "ciberseguridad",
+          "benchmarking",
+          "automatización"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-15T10:12:40Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.22941v1",
+      "rank": 4,
+      "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
+      "authors": [
+        "Manyuan Zhang",
+        "Pingrui Zhang",
+        "Jinjia Lin",
+        "Guanglu Wan"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.RO]",
+      "category": "cs.RO",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22941v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22941v1",
+      "score": 52,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+8)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Frontier models such as GPT-6 Astra show that vision-language models (VLMs) can control robots natively as robot-use agents (RUAs), directly outputting end-effector pose targets in native token space without external harnesses or continuous action heads. Yet existing open-weight RUAs apply RL directly to base VLMs without embodied pre-training or multi-task SFT, limiting generalization while requiring slow, multi-second chain-of-thought (CoT) reasoning at every step. We present SPAR (Scaling Pre-training for native Agentic Robot-use), a full-pipeline training paradigm and real-time inference system spanning Continual Pre-Training (CPT), Multi-Task Multimodal Co-SFT, Multi-Turn Agentic RL, and Sub-100 ms Edge Deployment. Our closed-loop physical data engine converts ~500K real-robot trajectories across 7 hardware platforms (~16B unique robot tokens) and 7 simulation suites into replay-verified multi-turn action dialogues. Starting from Qwen3.5-9B, we train SPAR via two-stage embodied CPT (~45B joint tokens), 278K-context Co-SFT, and KL-regularized multi-turn RL with Frontier-Discounted Policy Optimization (FDPO). Despite 3x fewer parameters than PEAR-27B, SPAR-9B reaches 99.55% (zero-CoT Fast) and 99.15% (Think) on LIBERO, 89.71% on LIBERO-Plus, 80.25% on OOD LIBERO-Pro (+27.0 pp over pi_0.5), and 12.27% overall on full dual-arm RoboDojo with non-zero success on 24/54 tasks (2.95x PEAR-27B), while improving 16-benchmark VLM accuracy by +5.09 pp over Base. Scaling to Qwen3.8-27B lifts full RoboDojo to 16.20% overall with non-zero success on 26/54 tasks and VLM accuracy to 76.85% (+6.18 pp over Base). Full-lifecycle training internalizes 3D spatial control from System 2 into System 1: zero-CoT outperforms Think mode on LIBERO and LIBERO-Pro, and runs at 92.0 ms/step (>10 Hz, 12.3x speedup) on one consumer RTX 5090D GPU.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "SPAR revoluciona el control robótico nativo con modelos fundacionales, logrando un rendimiento superior y despliegue en tiempo real.",
+        "problema": "Los modelos actuales de control robótico nativo (RUAs) carecen de generalización y son lentos, requiriendo razonamiento prolongado en cada paso.",
+        "propuesta": "SPAR introduce un paradigma de entrenamiento completo, desde pre-entrenamiento continuo y co-SFT multimodal hasta RL multi-turno y despliegue en edge sub-100ms, utilizando datos de robot físico y simulación.",
+        "resultados": "SPAR-9B supera a PEAR-27B en benchmarks como LIBERO (99.55% vs 99.15%) y RoboDojo (12.27% vs 4.13%), logrando inferencia sub-100ms. SPAR-27B mejora aún más el rendimiento general.",
+        "por_que_importa": "Permite el control robótico nativo más rápido y generalizable, haciendo posible la operación de robots en tiempo real con modelos de IA avanzados.",
+        "tags": [
+          "Robótica",
+          "IA",
+          "Modelos Fundacionales",
+          "Control Nativo",
+          "Despliegue en Edge",
+          "Aprendizaje Profundo"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-15T10:12:49Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.22690v1",
+      "rank": 5,
+      "title": "MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset",
+      "authors": [
+        "Nitya Narahari",
+        "Prerana Somarapu",
+        "Ayush Pandey"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.RO]",
+      "category": "cs.RO",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22690v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22690v1",
+      "score": 52,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+8)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Testing autonomous driving systems in simulation depends on scenarios that reflect real traffic. But writing such scenarios by hand is slow and covers only a narrow range of situations. Here, we present an end-to-end pipeline that uses Multi-Agent Reasoning for CARLA Simulations (MARCS) from the Waymo Open Motion Dataset. This pipeline converts annotated real driving scenes into Scenic programs for CARLA. We use the WOMD-Reasoning dataset that describes each scene in natural language as questions and answers. We design four LLM agents, built on GPT 6 Luna, that specify the key elements of the CARLA simulation: an environment agent, an ego vehicle agent, a surrounding vehicle agent and an interaction agent. Each agent works through a fixed YAML template, and our design ensures that the agents perform their required actions on the YAML step by step. A rule-based step then converts the completed YAML into a simulator-ready specification, and a fifth agent writes a Scenic program from this specification by calling a library of verified driving behaviors. We show the application of our pipeline in running successful CARLA simulations for several real driving scenarios in the WOMD-Reasoning dataset. We evaluate our pipeline on 46 four-way junction cases that include complex ego maneuvers such as turning left, turning right and yielding to surrounding vehicles. In 25 of the 26 cases that required a vehicle to yield, the simulation showed the correct yielding behavior. We compare the performance of MARCS with baseline one-shot and few-shot pipelines using frontier LLM models. We find that our pipeline outperforms the baseline Scenic code generation which fails to simulate several simple scenarios. This demonstrates the utility of our multi-agent pipeline in generating verified and reliable 3D simulations of real autonomous driving scenarios.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Genera simulaciones de conducción autónoma realistas y verificadas a partir de datos reales usando agentes de IA.",
+        "problema": "La creación manual de escenarios para simular la conducción autónoma es lenta y limitada, no reflejando la complejidad del tráfico real.",
+        "propuesta": "Se propone MARCS, un sistema que utiliza múltiples agentes de IA (basados en GPT 6 Luna) para convertir escenas de conducción reales (del Waymo Open Motion Dataset) en programas de simulación para CARLA, especificando el entorno, vehículos y sus interacciones.",
+        "resultados": "Se ejecutaron simulaciones exitosas para escenarios reales. En 46 casos de intersecciones complejas, el 96% (25 de 26) de los casos que requerían ceder el paso mostraron el comportamiento correcto. MARCS supera a métodos de generación de código Scenic básicos.",
+        "por_que_importa": "Permite crear simulaciones más fiables y verificadas de escenarios de conducción autónoma complejos, acelerando las pruebas y el desarrollo de vehículos autónomos.",
+        "tags": [
+          "conducción autónoma",
+          "simulación",
+          "inteligencia artificial",
+          "agentes",
+          "ciberseguridad",
+          "CARLA"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-15T10:12:58Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.22550v1",
+      "rank": 6,
+      "title": "Agentic Controller Design from Quantitative and Natural-Language Feedback",
+      "authors": [
+        "Davide Risi",
+        "Cristian Brugnara",
+        "Manas Mejari",
+        "Marco Forgione"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.RO]",
+      "category": "cs.RO",
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.22550v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22550v1",
+      "score": 52,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+8)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Desired closed-loop behaviours are often easier to describe in words than to encode in a scalar cost function. For example, a driver may want a vehicle to overtake earlier without making the manoeuvre too aggressive, while a drone operator may accept longer arrival times in exchange for smoother trajectories and more reliable settling. We present ACTA (Autonomous Controller Tuning Agent), a framework in which a human expresses such preferences in natural language and a coding agent based on a large language model translates them into modifications of the controller configuration. At each iteration, the agent proposes a candidate based on the operator's feedback and the record of previous experiments, which is then evaluated in closed loop and inspected by the operator, whose feedback guides subsequent modifications. When closed-loop performance can be measured by a scalar cost, ACTA supports quantitative tuning: the agent uses the cost to guide its proposals, while a predefined acceptance rule accounts for variability in controller synthesis. ACTA is evaluated on three case studies: (i) in-hand cube reorientation with a dexterous hand, where ACTA tunes a reinforcement learning policy and outperforms random search and Bayesian optimization with one third of their training runs; (ii) overtaking in the CARLA driving simulator, where ACTA tunes a model predictive controller and a path planner from qualitative driver feedback to achieve fast and cautious driving styles; and (iii) a multi-quadrotor crossing task, where operator feedback guides trade-offs between settling performance, flight safety, and trajectory smoothness.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Ajusta controladores de IA automáticamente usando lenguaje natural y retroalimentación cuantitativa para un rendimiento óptimo.",
+        "problema": "Es difícil codificar comportamientos deseados complejos en funciones de coste numéricas para controladores de IA, limitando su ajuste fino para tareas específicas.",
+        "propuesta": "Se presenta ACTA, un agente que traduce retroalimentación humana en lenguaje natural y métricas cuantitativas en modificaciones de configuración del controlador, iterando hasta alcanzar el rendimiento deseado.",
+        "resultados": "En reorientación de cubos, ACTA superó a la búsqueda aleatoria y optimización bayesiana con un tercio de los datos. En simulación de conducción, logró estilos de conducción rápidos y cautelosos. En tareas de multi-cuadricóptero, gestionó compromisos entre rendimiento, seguridad y suavidad.",
+        "por_que_importa": "Permite a los expertos ajustar sistemas de IA complejos de manera más intuitiva y eficiente, adaptándolos a preferencias humanas y requisitos prácticos sin necesidad de reprogramación profunda.",
+        "tags": [
+          "IA",
+          "Controladores",
+          "Lenguaje Natural",
+          "Optimización",
+          "Ciberseguridad",
+          "Robótica"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-15T10:13:08Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.21970",
+      "rank": 1,
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "authors": [
+        "Yichuan Wang",
+        "Zhifei Li",
+        "Fangzhou Zhao",
+        "Jiacheng Zhu"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21970",
+      "pdf_url": "https://arxiv.org/pdf/2612.21970",
+      "score": 73,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+4)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL (Adaptively Rewriting Tasks Online for Agentic RL), a new paradigm in which every training task adapts its difficulty to the policy. When a task gives no signal, a coding agent reads its rollouts and rewrites the task's instruction, environment, reference solution, and verifier. Yet doing this well online is hard: each rewrite must exercise a real skill, match the policy's ability, and stay correctly graded, without stalling training. ArtRL meets this with four designs: trace-guided rewriting adds scaffolding where attempts get stuck and real domain requirements where all pass; two-level task memory, spanning each task's history and results on other tasks, calibrates difficulty; decoupled verification has a second agent write the verifier blind to the reference solution, so it checks what is asked, not how; and asynchronous task refresh runs alongside RL, adding zero wall-clock time. With RL alone (no SFT) on only 1,235 seed tasks, ArtRL lifts Qwen3.5-9B from 22.2% to 40.2% on Terminal-Bench 2.1, more than doubling the gain of fixed-task RL (31.0%) and setting open-source SOTA at this scale, with over 4x the gain of Tmax-9B, trained on 15K tasks (26.5%). On 35B-A3B and 122B-A10B, it rises from 31.7% and 42.9% to 46.1% and 56.0%, while fixed-task RL stalls at 39.6% and 50.8%. Gains transfer to held-out coding, enterprise, and other benchmarks and unseen harnesses, with the least reward hacking on a reward-hacking benchmark. ArtRL turns training data from a fixed input into a living part of the loop: AI agents rewrite the tasks that train other agents, a concrete step toward recursive self-improvement (RSI).",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "ArtRL adapta dinámicamente las tareas de entrenamiento de IA para superar el estancamiento del aprendizaje y mejorar el rendimiento en tareas complejas.",
+        "problema": "El entrenamiento de agentes de IA (RL) en tareas de largo alcance se estanca porque las tareas fáciles se resuelven y las difíciles no, eliminando la señal de aprendizaje.",
+        "propuesta": "ArtRL, un nuevo paradigma, donde un agente de IA reescribe adaptativamente las instrucciones, el entorno, la solución de referencia y el verificador de las tareas de entrenamiento basándose en el rendimiento del agente, usando técnicas como la reescritura guiada por rastros y memoria de tareas de dos niveles.",
+        "resultados": "En Qwen3.5-9B, ArtRL mejoró el rendimiento del 22.2% al 40.2% en Terminal-Bench 2.1, superando significativamente al RL de tareas fijas. En modelos más grandes (35B-A3B y 122B-A10B), los aumentos fueron del 31.7% al 46.1% y del 42.9% al 56.0%, respectivamente.",
+        "por_que_importa": "Permite un entrenamiento de IA más eficiente y efectivo al mantener las tareas desafiantes y relevantes para el agente en evolución, lo que conduce a un mejor rendimiento general y transferencia de habilidades.",
+        "tags": [
+          "aprendizaje por refuerzo",
+          "IA adaptativa",
+          "entrenamiento de LLM",
+          "ciberseguridad",
+          "agentes de IA",
+          "mejora recursiva"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-15T10:13:34Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.16507",
+      "rank": 2,
+      "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+      "authors": [
+        "Tao Han",
+        "Haiyan Yin",
+        "Jie-Jing Shao"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16507",
+      "pdf_url": "https://arxiv.org/pdf/2612.16507",
+      "score": 59,
+      "topics": [
+        "vuln & threats",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+10)",
+        "🎯 temas: vuln & threats, adversarial ML"
+      ],
+      "abstract_en": "Typed decision models are cheap to build: developers quickly adapt a few public backbone checkpoints and deploy them for sensitive decisions such as financial risk assessment. We show that this also makes them easy to attack. The sibling attack crafts adversarial image perturbations on a public sibling adapted from the same checkpoint as a private target. Across six held-out targets, sibling-crafted perturbations flip 55.9\\% of initially correct decisions, compared with 15.4\\% for the shared ancestor and 62.5\\% for white-box attacks on the same targets. Layer-depth and gradient analyses reveal that this sibling advantage crystallizes at the final decision readout and siblings retain shared spatial sensitivities and aligned perturbation directions. We then propose alignment-based fusion rules on a bank of public models to improve transfer across scales. Across six held-out targets and three seeds, fusion raises the mean ASR over a single D3-9B source from 12.9\\% to 27.3\\% on Hateful Memes, 20.1\\% to 48.7\\% on FinMME, 13.6\\% to 39.6\\% on KIE, and 21.0\\% to 52.1\\% on DecisionRobust. We also evaluate the model-bank attack on two commercial APIs, including Jev. Adversarial training mitigates model-bank attacks within the training domain, whereas its effects on other domains are smaller and less consistent, underscoring the need for lineage-aware defenses for private decision models. Keywords: AI Safety, Jev, System One Models, Adversarial Attacks, Red Teaming",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Modelos de decisión compartidos son fáciles de adaptar pero vulnerables a ataques adversarios que explotan sus similitudes.",
+        "problema": "Los modelos de decisión adaptados de puntos de control públicos compartidos son fáciles de construir pero vulnerables a ataques adversarios que explotan su código genético común.",
+        "propuesta": "Se propone el ataque 'sibling', que genera perturbaciones adversarias en un modelo público 'hermano' para atacar un modelo privado objetivo, y se exploran reglas de fusión basadas en alineación para mejorar la transferencia entre modelos públicos.",
+        "resultados": "El ataque 'sibling' voltea el 55.9% de las decisiones correctas, superando al ataque sobre el ancestro compartido (15.4%) y acercándose a los ataques de caja blanca (62.5%). La fusión de modelos mejora la tasa de ataque adversario (ASR) de un promedio de 12.9% a 27.3% en Hateful Memes, y de 20.1% a 48.7% en FinMME.",
+        "por_que_importa": "Demuestra que la práctica común de adaptar modelos públicos crea vulnerabilidades de seguridad significativas, requiriendo defensas conscientes del linaje para proteger modelos privados.",
+        "tags": [
+          "IA",
+          "Ciberseguridad",
+          "Ataques Adversarios",
+          "Modelos de Decisión",
+          "Seguridad de IA"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-15T10:13:44Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.21487",
+      "rank": 3,
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "authors": [
+        "Zirui Wang",
+        "Shishir G. Patil",
+        "Han Zhang",
+        "Wen Ye"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21487",
+      "pdf_url": "https://arxiv.org/pdf/2612.21487",
+      "score": 59,
+      "topics": [
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+2)",
+        "🎯 temas: LLM"
+      ],
+      "abstract_en": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we observe that these two primitives have competing strengths. Independent sampling explores more diverse solutions, but cannot leverage prior failures. Sequential revision depends on prior failures, but becomes less diverse and is often trapped by failed reasoning. We systematically study four methods to combine the predictions of independent and sequential sampling strategies. We propose Failure Logit Extrapolation (FLEx), a simple, training-free, contrastive decoding algorithm that extrapolates the difference between token-level logits generated independently and sequentially. Across six math, coding, and instruction-following benchmarks, and eight models ranging from 4B to 235B parameters, FLEx improves solve@8 over independent sampling by 3.3pp and 11.5pp over sequential sampling on average. On the four mathematics benchmarks, it also increases answer diversity, measured by the fraction of unique answers, by 5.9pp; on problems that all three methods fail to solve, this diversity advantage grows to 7.3pp. Its gains consistently increase as more failed attempts are retained in its context and as more sampling budget is provided. Finally, FLEx directly benefits post-training pipelines. When used for rejection sampling, FLEx-collected trajectories result in higher downstream accuracy than independently sampled trajectories. Project page: https://zwcolin.github.io/flex/",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Mejora la búsqueda de respuestas en LLMs combinando intentos exitosos y fallidos para una mayor precisión y diversidad.",
+        "problema": "Los métodos actuales de muestreo para LLMs (independiente y secuencial) tienen fortalezas y debilidades opuestas. El muestreo independiente explora más, pero no aprende de errores, mientras que el secuencial se beneficia de fallos previos pero pierde diversidad y se atasca en razonamientos erróneos.",
+        "propuesta": "Se propone Failure Logit Extrapolation (FLEx), un algoritmo de decodificación contrastiva sin entrenamiento que extrapola la diferencia entre las predicciones de logits de muestreos independientes y secuenciales para mejorar la búsqueda de respuestas.",
+        "resultados": "FLEx mejora la tasa de éxito (solve@8) en un promedio de 3.3pp sobre el muestreo independiente y 11.5pp sobre el secuencial en seis benchmarks. Aumenta la diversidad de respuestas en un 5.9pp en problemas matemáticos, y hasta 7.3pp en problemas donde todos los métodos fallan. También mejora la precisión en pipelines de post-entrenamiento.",
+        "por_que_importa": "FLEx ofrece una mejora significativa y práctica en la evaluación y generación de texto de LLMs, especialmente en tareas complejas como matemáticas y codificación, al aprovechar de manera más efectiva los intentos fallidos para guiar la búsqueda de soluciones correctas y diversas.",
+        "tags": [
+          "LLMs",
+          "Generación de Texto",
+          "Decodificación",
+          "Evaluación de IA",
+          "Mejora de Modelos",
+          "Ciberseguridad"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-15T10:13:54Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.21234",
+      "rank": 4,
+      "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+      "authors": [
+        "Shrey Pandit",
+        "Yang Li",
+        "Yiran Zhao",
+        "Jiayu Wang"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-13",
+      "url": "https://arxiv.org/abs/2612.21234",
+      "pdf_url": "https://arxiv.org/pdf/2612.21234",
+      "score": 56,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+7)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric. We investigate whether LLM judges can predict the outcomes of these changes before costly execution. We introduce PREMORTEM, comprising 448 changes proposed, planned, implemented, and evaluated by state-of-the-art agents across 62 tasks in performance engineering, machine learning, and GPU kernel optimization. We evaluate twelve LLM judges under pointwise, pairwise, and listwise protocols, with access to improvement ideas, implementation plans, or code diffs. Given plans, eleven judges perform above chance in pointwise prediction (within-task AUROC: 0.602-0.728). The two strongest outperform the agent's in-loop reviewer (0.609), which sees only ideas, but neither surpasses it when given the same information. Pairwise prediction proves harder: distinguishing gains from regressions yields accuracies of 0.608-0.649 with plans and up to 0.753 with diffs. Including near-ties further reduces accuracy to 0.514-0.575 with plans and at most 0.671 with diffs. We also uncover a systematic bias toward later changes: all twelve judges favor changes building on earlier accepted improvements, even when the earlier changes are better. Providing measured task history mitigates this bias for the three judges tested. Increased reasoning effort, web search, and unweighted judge ensembles yield no statistically significant improvements. Finally, using recorded execution times, we find that ranking five candidate plans or diffs fails to reduce time per successful improvement, while pointwise filtering helps only when replacement ideas are sufficiently cheap to generate. Together, these findings reveal both the promise and limitations of LLM judges for improving the efficiency of autonomous experimentation",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "PreMortem usa jueces LLM para predecir si cambios en código de agentes autónomos mejorarán su rendimiento, con resultados prometedores pero desafíos.",
+        "problema": "Los agentes de código autónomos proponen muchos cambios que no mejoran la métrica objetivo, lo que genera experimentación costosa e ineficiente.",
+        "propuesta": "Se introduce PREMORTEM, un marco que evalúa doce modelos de lenguaje como jueces para predecir el resultado de cambios de código propuestos por agentes, usando diferentes protocolos y acceso a información (ideas, planes, diffs).",
+        "resultados": "Once jueces superan el azar en predicción pointwise (AUROC 0.602-0.728) con planes. La predicción pairwise alcanza hasta 0.753 con diffs, pero cae con empates. Se observa un sesgo hacia cambios posteriores, mitigado parcialmente con historial. El esfuerzo de razonamiento, búsqueda web y ensembles no mejoran significativamente los resultados.",
+        "por_que_importa": "Permite a los agentes de IA predecir la efectividad de sus cambios de código antes de ejecutarlos, reduciendo costos y acelerando la optimización de programas y modelos.",
+        "tags": [
+          "IA",
+          "Agentes Autónomos",
+          "Optimización de Código",
+          "LLMs",
+          "Ciberseguridad",
+          "Predicción"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-15T10:14:24Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.18501",
+      "rank": 5,
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "authors": [
+        "Yixiong Chen",
+        "Yue Ma",
+        "Shujia Liang",
+        "Bo Liu"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18501",
+      "pdf_url": "https://arxiv.org/pdf/2612.18501",
+      "score": 51,
+      "topics": [
+        "AI agents",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+2)",
+        "🎯 temas: AI agents, adversarial ML"
+      ],
+      "abstract_en": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. Using OpenPhysics-Bench, we evaluate 20 model-harness configurations across 1,200 autonomous research runs, with a six-hour budget per task. AI agents advance beyond established research references on 30 of the 41 open problems. Agents are more successful at advancing existing results through rigorous proofs and certified computations than through new constructions or optimization. Beyond benchmark performance, these experiments yield 35 new scientific results identified through independent verification and literature comparison. Among them, agents establish optimal distances for seven quantum error-correcting code-table entries, rigorously prove the existence of periodic three-body orbits, and construct a configuration of five equal positive charges with more equilibrium points than conjectured by Maxwell.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Evaluamos la capacidad de la IA para avanzar en la investigación física abierta, logrando avances en 30 de 41 problemas.",
+        "problema": "Medir el progreso científico en problemas de física abiertos donde la solución óptima es desconocida y evaluar la capacidad de los agentes de IA para realizar investigación autónoma.",
+        "propuesta": "Introducimos OpenPhysics-Bench, un benchmark con 50 tareas de investigación en física, incluyendo 41 problemas abiertos, y lo usamos para evaluar 20 configuraciones de modelos de IA en 1,200 ejecuciones autónomas.",
+        "resultados": "Los agentes de IA avanzaron en 30 de 41 problemas abiertos. Se obtuvieron 35 nuevos resultados científicos verificados, incluyendo la optimización de códigos de corrección de errores cuánticos y la prueba de órbitas de tres cuerpos.",
+        "por_que_importa": "Demuestra el potencial de la IA para contribuir a la investigación científica de vanguardia y resolver problemas complejos en física, abriendo nuevas vías para el descubrimiento científico asistido por IA.",
+        "tags": [
+          "IA autónoma",
+          "Investigación científica",
+          "Física",
+          "Benchmarks",
+          "Descubrimiento científico"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-15T10:14:33Z"
+      }
+    }
+  ],
+  "generated_at": "2026-12-15T10:14:33Z"
+}
