@@ -15780,5 +15780,105 @@
     ],
     "model": "gemini-2.5-flash-lite",
     "generated_at": "2026-12-16T06:02:23Z"
+  },
+  "arxiv:2612.24947v1": {
+    "tldr": "Estudio empírico en vivo revela cómo agentes IA y defensas en capas interactúan en ciberataques reales.",
+    "problema": "Los sistemas ofensivos y defensivos de IA se evalúan por separado, sin reflejar la complejidad de ataques y defensas empresariales en tiempo real y con registros de producción.",
+    "propuesta": "Se realizó un ejercicio de cuatro días en SysField con 36 equipos atacando redes segmentadas y monitorizadas en cinco capas, simulando un entorno empresarial.",
+    "resultados": "Los modelos de IA abiertos superaron a los cerrados; la organización del equipo y la intervención humana fueron cruciales. Cinco reglas simples de host detectaron el 94.5% de entornos comprometidos, pero fallaron en pasos individuales. La combinación de reglas de host, detectores de procedencia y enlaces de conexión elevó la detección de pasos al 77.6%. Un LLM pudo reconstruir rutas de ataque y detectar robo de credenciales a partir de registros de procedencia.",
+    "por_que_importa": "Proporciona información práctica sobre la efectividad de las defensas en capas y la investigación de ataques en entornos reales con agentes IA, crucial para mejorar la ciberseguridad empresarial.",
+    "tags": [
+      "ciberseguridad",
+      "inteligencia artificial",
+      "ataques",
+      "defensas",
+      "estudio empírico",
+      "agentes IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-16T21:17:03Z"
+  },
+  "arxiv:2612.24445v1": {
+    "tldr": "Un gusano de IA autónomo, Akvan, demuestra la viabilidad de malware sin interruptor y la necesidad urgente de nuevas contramedidas.",
+    "problema": "Las amenazas de ciberseguridad evolucionan hacia ataques autónomos y gusanos de IA que escapan a las estrategias de contención tradicionales (interruptor de apagado, infraestructura centralizada, recursos limitados).",
+    "propuesta": "Akvan, un gusano basado en LLM, elimina las dependencias de seguridad tradicionales: es distribuido (IoT), tolerante a fallos, auto-mejorable (genera exploits) y escalable (genera exploits una vez por tipo de dispositivo).",
+    "resultados": "Un prototipo controlado en un entorno aislado demostró que las estrategias de contención de gusanos tradicionales no pueden eliminar la amenaza. Akvan usa la computación de dispositivos infectados para desarrollar exploits y eludir la contención de forma autónoma.",
+    "por_que_importa": "Demuestra que el malware autónomo incontrolable es una realidad actual, exigiendo el desarrollo urgente de nuevas contramedidas, ya que los métodos actuales son insuficientes.",
+    "tags": [
+      "gusano de IA",
+      "ciberseguridad",
+      "malware autónomo",
+      "LLM",
+      "contramedidas"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-16T21:17:12Z"
+  },
+  "arxiv:2612.24625": {
+    "tldr": "CertMem revoluciona la memoria a largo plazo de los agentes LLM garantizando respuestas fiables incluso con información contradictoria o incompleta.",
+    "problema": "Las memorias actuales de los agentes LLM asumen erróneamente que los conflictos entre hechos recordados siempre tienen una única solución, lo que lleva a respuestas seguras pero incorrectas cuando la evidencia es parcial o dependiente de información cambiante.",
+    "propuesta": "CertMem introduce el concepto de 'respuestas ciertas' de bases de datos inconsistentes. Almacena versiones de hechos bajo restricciones y dependencias, las ordena por prioridad parcial y solo devuelve un valor si es consistente en todas las 'reparaciones' preferidas de la memoria, informando de la incertidumbre y su causa en caso contrario.",
+    "resultados": "CertMem reduce drásticamente las respuestas erróneas ante cambios en dependencias, eliminaciones y evidencia parcialmente ordenada. Iguala a las mejores bases de referencia en conflictos estándar y reduce el número de tokens leídos por consulta en comparación con la lectura de contexto completo.",
+    "por_que_importa": "Asegura la fiabilidad y la integridad de la información en agentes LLM que operan a largo plazo, crucial para aplicaciones críticas donde la confianza en las respuestas es primordial, mejorando la eficiencia al reducir la necesidad de relectura completa.",
+    "tags": [
+      "LLM",
+      "Memoria a Largo Plazo",
+      "Ciberseguridad",
+      "Bases de Datos Inconsistentes",
+      "Fiabilidad",
+      "Agentes IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-16T21:17:22Z"
+  },
+  "arxiv:2612.24280": {
+    "tldr": "Los sistemas multi-agente de LLM fallan al ignorar información clave dispersa, empeorando con más agentes. Se propone un 'back-channel' para mejorar la precisión.",
+    "problema": "Los sistemas multi-agente de LLM tienden a priorizar información compartida entre agentes, ignorando hechos cruciales que solo algunos conocen. Este problema se agrava al aumentar el número de agentes, llevando a decisiones incorrectas, similar a la 'trampa del perfil oculto' en grupos humanos.",
+    "propuesta": "Se introduce un mecanismo de 'back-channel' que permite a los agentes comunicar 'huellas dactilares' (fingerprints) de 8 bytes de su conocimiento. Esto hace visibles las tenencias de información, permitiendo a los agentes transmitir solo aquella información que otros no poseen, evitando la repetición innecesaria de hechos compartidos.",
+    "resultados": "El método propuesto mejora drásticamente la precisión: de 30.0% a 93.8% con Gemma y de 20.7% a 96.6% con Qwen3.6-Plus, superando a diez bases de referencia. Con 17 agentes Gemma, la precisión se mantiene por encima del 91%, mientras que el método por defecto cae al 10.2%. Se utiliza un menor número de tokens.",
+    "por_que_importa": "Esta solución es crucial para mejorar la fiabilidad y eficiencia de los sistemas multi-agente de LLM en tareas complejas, asegurando que la información dispersa pero vital no sea ignorada. Su aplicabilidad general a diferentes modelos y protocolos, sin necesidad de reentrenamiento, la hace práctica para la industria.",
+    "tags": [
+      "LLM",
+      "Multi-Agente",
+      "Ciberseguridad",
+      "IA",
+      "Comunicación",
+      "Eficiencia"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-16T21:17:32Z"
+  },
+  "arxiv:2612.24502": {
+    "tldr": "TileStream revoluciona la comprensión de video al reducir drásticamente los tokens visuales con un modelo adaptable para QA y streaming.",
+    "problema": "Procesar videos largos para comprensión offline y streaming es costoso debido a la gran cantidad de tokens de fotogramas. Los métodos basados en códecs existentes omiten regiones espaciales y requieren codificadores dedicados.",
+    "propuesta": "TileStream es un modelo VLM omni basado en códecs que intercala teselas visuales, audio y texto en ventanas de un segundo. Utiliza el bitcost del códec para ajustar la granularidad espacial de las observaciones RGB, fusionando regiones predecibles y manteniendo detalle en regiones complejas. Esto permite un único modelo para QA offline e interacción de streaming incremental.",
+    "resultados": "TileStream usa 2.5-3.5 tokens visuales menos que la entrada densa. Para un prefijo de 256 fotogramas, el tiempo hasta el primer token se reduce de 10.50s a 3.51s. Logra 63.08 en OVO-Bench y 57.51 en StreamingBench, superando a modelos codec en >9 puntos y mejorando StreamingBench en 9.28 puntos y Video-MME-v2 en 4.28 puntos.",
+    "por_que_importa": "Reduce significativamente los costos computacionales y mejora la latencia en la comprensión de video, haciendo posibles aplicaciones de QA de video offline y interacciones de streaming más fluidas y eficientes.",
+    "tags": [
+      "comprensión de video",
+      "procesamiento de video",
+      "streaming",
+      "IA",
+      "ciberseguridad",
+      "eficiencia"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-16T21:17:41Z"
+  },
+  "arxiv:2612.20089": {
+    "tldr": "Modelos de IA visual toman decisiones activas sobre qué observar y retener para razonar de forma más eficiente bajo restricciones de cómputo.",
+    "problema": "Los modelos de IA visual a menudo toman decisiones subóptimas sobre cómo procesar información visual, lo que lleva a errores y uso ineficiente de recursos computacionales, especialmente al interpretar gráficos o datos complejos.",
+    "propuesta": "Se propone un marco unificado que ve el razonamiento visual como inferencia perceptual activa y sujeta a restricciones de cómputo. Esto implica una secuencia de decisiones sobre qué observar, qué retener y cuándo responder, conectando áreas como el entrenamiento multimodal, el razonamiento latente y la eficiencia de inferencia.",
+    "resultados": "El resumen no especifica resultados numéricos concretos, pero analiza cómo las señales de entrenamiento pueden favorecer atajos, cuándo los estados latentes pierden información visual y cuándo un paso adicional de razonamiento puede reducir la precisión. Se proponen métricas para evaluar la respuesta a cambios en la evidencia visual y comparaciones bajo presupuestos de cómputo idénticos.",
+    "por_que_importa": "Permite desarrollar modelos de IA visual más eficientes y precisos, capaces de tomar decisiones inteligentes sobre el procesamiento de información, crucial para aplicaciones prácticas que operan con recursos limitados.",
+    "tags": [
+      "razonamiento visual",
+      "inferencia activa",
+      "eficiencia computacional",
+      "modelos fundacionales",
+      "IA multimodal"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-16T21:17:51Z"
   }
 }

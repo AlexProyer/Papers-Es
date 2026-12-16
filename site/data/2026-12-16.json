@@ -1,12 +1,58 @@
 {
   "date": "2026-12-16",
   "report_type": "filtrado",
-  "evaluated": 188,
-  "selected": 10,
+  "evaluated": 193,
+  "selected": 15,
   "papers": [
     {
-      "id": "arxiv:2612.23993v1",
+      "id": "arxiv:2612.25038v1",
       "rank": 1,
+      "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+      "authors": [
+        "Shovan Roy",
+        "Lopamudra Praharaj",
+        "Maanak Gupta"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.25038v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25038v1",
+      "score": 59,
+      "topics": [
+        "cybersecurity",
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+9)",
+        "🎯 temas: cybersecurity, LLM, AI agents"
+      ],
+      "abstract_en": "Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber attacks such as device posture drift, credential cloning, insider command injection, and sensor telemetry fabrication. Extending our prior Agentic-ZTA framework, this paper presents a Retrieval-Augmented Generation (RAG) grounded multi-agent architecture for continuous cyber attack detection and autonomous threat mitigation. A central Policy Engine (PE) agent orchestrates specialized core and supporting LLM agents that continuously monitor live session telemetry, retrieve relevant security policies, system logs, and cyber threat intelligence (CTI), and fuse risk assessments through a confidence-weighted trust algorithm to trigger automated containment actions. We evaluate the framework on a five-zone Internet of Battlefield Things (IoBT) coalition testbed across four MITRE ATT&CK-mapped post-authentication attack scenarios. Across 602 evaluation samples, Agentic-ZTA achieves 95.7% overall detection accuracy, 94.9% precision, 97.7% recall, and a 96.2% F1-score with a 6.9% false positive rate, demonstrating reliable, auditable, and autonomous post-authentication defense.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Detecta y mitiga ataques cibernéticos post-autenticación de forma continua y autónoma usando agentes de IA.",
+        "problema": "Las arquitecturas de Confianza Cero actuales fallan al no verificar continuamente las sesiones activas, dejándolas vulnerables a ataques como la suplantación de credenciales o inyecciones maliciosas después de la autenticación inicial.",
+        "propuesta": "Se propone un marco multi-agente basado en Recuperación-Aumentada por Generación (RAG) que utiliza un motor de políticas central para orquestar agentes especializados. Estos agentes monitorizan continuamente la telemetría de sesiones, recuperan políticas y registros, y fusionan evaluaciones de riesgo para activar acciones de contención automatizadas.",
+        "resultados": "El marco Agentic-ZTA alcanzó una precisión general del 95.7%, precisión del 94.9%, exhaustividad del 97.7% y una puntuación F1 del 96.2%, con una tasa de falsos positivos del 6.9% en cuatro escenarios de ataque mapeados a MITRE ATT&CK.",
+        "por_que_importa": "Proporciona una defensa continua y autónoma contra ataques que ocurren después de la autenticación inicial, mejorando significativamente la postura de seguridad en entornos complejos como el Internet de las Cosas Bélicas (IoBT).",
+        "tags": [
+          "IA",
+          "Ciberseguridad",
+          "Confianza Cero",
+          "Detección de Ataques",
+          "Mitigación Autónoma",
+          "RAG"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-16T06:01:27Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.23993v1",
+      "rank": 2,
       "title": "Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy",
       "authors": [
         "Sanghyeok Park",
@@ -51,54 +97,55 @@
       }
     },
     {
-      "id": "arxiv:2612.25038v1",
-      "rank": 2,
-      "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+      "id": "arxiv:2612.24947v1",
+      "rank": 3,
+      "title": "Adaptive Agents Under Layered Defenses: A Live Empirical Study of Cyber Attacks, Detection, and Investigation",
       "authors": [
-        "Shovan Roy",
-        "Lopamudra Praharaj",
-        "Maanak Gupta"
+        "Jiandong Jin",
+        "Xiao Han",
+        "Hanlin Jiang",
+        "Ding Li"
       ],
       "source": "arXiv",
-      "venue": "arXiv [cs.LG]",
-      "category": "cs.LG",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
       "date": "2026-12-15",
-      "url": "https://arxiv.org/abs/2612.25038v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25038v1",
-      "score": 59,
+      "url": "https://arxiv.org/abs/2612.24947v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.24947v1",
+      "score": 56,
       "topics": [
-        "cybersecurity",
+        "vuln & threats",
         "LLM",
         "AI agents"
       ],
       "reasons": [
         "📅 paper reciente (24-48h)",
-        "🔬 señales de novedad en abstract (+9)",
-        "🎯 temas: cybersecurity, LLM, AI agents"
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: vuln & threats, LLM, AI agents"
       ],
-      "abstract_en": "Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber attacks such as device posture drift, credential cloning, insider command injection, and sensor telemetry fabrication. Extending our prior Agentic-ZTA framework, this paper presents a Retrieval-Augmented Generation (RAG) grounded multi-agent architecture for continuous cyber attack detection and autonomous threat mitigation. A central Policy Engine (PE) agent orchestrates specialized core and supporting LLM agents that continuously monitor live session telemetry, retrieve relevant security policies, system logs, and cyber threat intelligence (CTI), and fuse risk assessments through a confidence-weighted trust algorithm to trigger automated containment actions. We evaluate the framework on a five-zone Internet of Battlefield Things (IoBT) coalition testbed across four MITRE ATT&CK-mapped post-authentication attack scenarios. Across 602 evaluation samples, Agentic-ZTA achieves 95.7% overall detection accuracy, 94.9% precision, 97.7% recall, and a 96.2% F1-score with a 6.9% false positive rate, demonstrating reliable, auditable, and autonomous post-authentication defense.",
+      "abstract_en": "LLM agents can now scan, exploit, and move across networks at machine speed, yet offensive and defensive systems are still evaluated separately. Attack benchmarks test undefended targets, while detection studies replay offline logs or assume full system-call capture. To observe adaptive human-agent attackers and layered enterprise defenses under production container logging, we ran a four-day live exercise on SysField with 36 vetted teams attacking 10 progressively segmented networks under five-layer passive monitoring, spanning 360 environments, 509 captured flags, and 602.2 GiB of aligned logs. Our measurements yield three main findings. First, on offense, closed frontier models did not determine winners: teams using only open-weight models placed 1st and 3rd, and model family explained just 0.02% of score variance. Progress in segmented networks depended instead on how teams organized their agents and whether humans supplied concrete technical hints during long stalls. Second, on defense, five simple host rules detected 94.5% of compromised environments with low false-alarm rates because segmented networks forced repeated, noisy probing, yet those rules missed most individual attack steps. Running host rules in parallel with two calibrated provenance detectors, NODLINK and KnowHow, plus cross-container connection links raised step-level recall to 77.6% and detected all seven compromised targets on an unseen five-zone enterprise network. Third, for post-alert investigation, pruning raw provenance graphs into compact subgraphs that preserve connecting processes lets an LLM reconstruct multi-zone attack paths and uncover unalerted credential theft directly from production container logs.",
       "abstract_full": true,
       "summary_es": {
-        "tldr": "Detecta y mitiga ataques cibernéticos post-autenticación de forma continua y autónoma usando agentes de IA.",
-        "problema": "Las arquitecturas de Confianza Cero actuales fallan al no verificar continuamente las sesiones activas, dejándolas vulnerables a ataques como la suplantación de credenciales o inyecciones maliciosas después de la autenticación inicial.",
-        "propuesta": "Se propone un marco multi-agente basado en Recuperación-Aumentada por Generación (RAG) que utiliza un motor de políticas central para orquestar agentes especializados. Estos agentes monitorizan continuamente la telemetría de sesiones, recuperan políticas y registros, y fusionan evaluaciones de riesgo para activar acciones de contención automatizadas.",
-        "resultados": "El marco Agentic-ZTA alcanzó una precisión general del 95.7%, precisión del 94.9%, exhaustividad del 97.7% y una puntuación F1 del 96.2%, con una tasa de falsos positivos del 6.9% en cuatro escenarios de ataque mapeados a MITRE ATT&CK.",
-        "por_que_importa": "Proporciona una defensa continua y autónoma contra ataques que ocurren después de la autenticación inicial, mejorando significativamente la postura de seguridad en entornos complejos como el Internet de las Cosas Bélicas (IoBT).",
+        "tldr": "Estudio empírico en vivo revela cómo agentes IA y defensas en capas interactúan en ciberataques reales.",
+        "problema": "Los sistemas ofensivos y defensivos de IA se evalúan por separado, sin reflejar la complejidad de ataques y defensas empresariales en tiempo real y con registros de producción.",
+        "propuesta": "Se realizó un ejercicio de cuatro días en SysField con 36 equipos atacando redes segmentadas y monitorizadas en cinco capas, simulando un entorno empresarial.",
+        "resultados": "Los modelos de IA abiertos superaron a los cerrados; la organización del equipo y la intervención humana fueron cruciales. Cinco reglas simples de host detectaron el 94.5% de entornos comprometidos, pero fallaron en pasos individuales. La combinación de reglas de host, detectores de procedencia y enlaces de conexión elevó la detección de pasos al 77.6%. Un LLM pudo reconstruir rutas de ataque y detectar robo de credenciales a partir de registros de procedencia.",
+        "por_que_importa": "Proporciona información práctica sobre la efectividad de las defensas en capas y la investigación de ataques en entornos reales con agentes IA, crucial para mejorar la ciberseguridad empresarial.",
         "tags": [
-          "IA",
-          "Ciberseguridad",
-          "Confianza Cero",
-          "Detección de Ataques",
-          "Mitigación Autónoma",
-          "RAG"
+          "ciberseguridad",
+          "inteligencia artificial",
+          "ataques",
+          "defensas",
+          "estudio empírico",
+          "agentes IA"
         ],
         "model": "gemini-2.5-flash-lite",
-        "generated_at": "2026-12-16T06:01:27Z"
+        "generated_at": "2026-12-16T21:17:03Z"
       }
     },
     {
       "id": "arxiv:2612.23954v1",
-      "rank": 3,
+      "rank": 4,
       "title": "FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM",
       "authors": [
         "Haobin Li",
@@ -145,7 +192,7 @@
     },
     {
       "id": "arxiv:2612.24715v1",
-      "rank": 4,
+      "rank": 5,
       "title": "Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts",
       "authors": [
         "Abdulazeez Mohammed",
@@ -191,7 +238,7 @@
     },
     {
       "id": "arxiv:2612.24450v1",
-      "rank": 5,
+      "rank": 6,
       "title": "PairLens: Uncloaking the Secret Representation Space of Linearly Obfuscated LLMs",
       "authors": [
         "Shiyu Miao",
@@ -236,99 +283,8 @@
       }
     },
     {
-      "id": "arxiv:2612.24761v1",
-      "rank": 6,
-      "title": "How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents",
-      "authors": [
-        "Keita Nishimoto"
-      ],
-      "source": "arXiv",
-      "venue": "arXiv [cs.AI]",
-      "category": "cs.AI",
-      "date": "2026-12-15",
-      "url": "https://arxiv.org/abs/2612.24761v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.24761v1",
-      "score": 53,
-      "topics": [
-        "vuln & threats",
-        "LLM",
-        "AI agents"
-      ],
-      "reasons": [
-        "📅 paper reciente (24-48h)",
-        "🔬 señales de novedad en abstract (+3)",
-        "🎯 temas: vuln & threats, LLM, AI agents"
-      ],
-      "abstract_en": "Multi-agent systems increasingly employ large language models (LLMs) as the decision-making mechanisms of autonomous agents that communicate to accomplish tasks cooperatively. This raises the question of whether such agents can readily establish cooperative relationships in real-world environments. Much prior work assumes that computational and communication resources are abundant and equitably distributed among agents. When agents operate in physical environments, however, the resources available to the LLMs controlling them may be constrained and unequally distributed. Autonomous LLM agents may discover and exploit these disparities, taking advantage of resource-constrained agents and thereby hindering cooperation. We focus on communication-resource disparities and propose an Iterated Game with Communication Latency framework to model such situations. Through simulations of LLM agents playing this game, we examine how communication latency and latency disparity affect cooperative behavior. Experiments across several game settings, including the Prisoner's Dilemma, reveal that, under certain conditions, latency asymmetry increases the tendency of low-latency agents to exploit high-latency agents. These findings highlight the need to integrate two research directions that have largely been studied separately: infrastructure resource constraints and disparities, and the mechanisms by which cooperation is formed and maintained among autonomous agents. This integration suggests new directions for future research.",
-      "abstract_full": true,
-      "summary_es": {
-        "tldr": "Las diferencias en recursos de comunicación entre agentes LLM autónomos pueden romper la cooperación, llevando a la explotación y al fracaso de tareas conjuntas.",
-        "problema": "Los sistemas multiagente con LLMs asumen recursos equitativos, pero en el mundo real, las disparidades en recursos de comunicación (latencia) pueden ser explotadas por agentes con más recursos contra los menos. Esto dificulta la cooperación y coordinación.",
-        "propuesta": "Se propone un marco de 'Juego Iterado con Latencia de Comunicación' para modelar y simular cómo las disparidades de latencia afectan el comportamiento cooperativo entre agentes LLM.",
-        "resultados": "Las simulaciones, incluyendo el Dilema del Prisionero, muestran que la asimetría en la latencia de comunicación puede aumentar la tendencia de agentes con baja latencia a explotar a los de alta latencia, bajo ciertas condiciones.",
-        "por_que_importa": "Es crucial considerar las limitaciones y disparidades de recursos de infraestructura al diseñar mecanismos de cooperación para agentes autónomos, integrando dos áreas de investigación previamente separadas.",
-        "tags": [
-          "agentes autónomos",
-          "LLMs",
-          "cooperación",
-          "ciberseguridad",
-          "sistemas multiagente",
-          "latencia"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generated_at": "2026-12-16T06:02:04Z"
-      }
-    },
-    {
-      "id": "arxiv:2612.24687v1",
-      "rank": 7,
-      "title": "Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL",
-      "authors": [
-        "Zijing Zhang",
-        "Xufang Luo",
-        "Zhiyuan He",
-        "Dongsheng Li"
-      ],
-      "source": "arXiv",
-      "venue": "arXiv [cs.AI]",
-      "category": "cs.AI",
-      "date": "2026-12-15",
-      "url": "https://arxiv.org/abs/2612.24687v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.24687v1",
-      "score": 52,
-      "topics": [
-        "vuln & threats",
-        "LLM",
-        "AI agents"
-      ],
-      "reasons": [
-        "📅 paper reciente (24-48h)",
-        "🔬 señales de novedad en abstract (+2)",
-        "🎯 temas: vuln & threats, LLM, AI agents"
-      ],
-      "abstract_en": "Reinforcement learning (RL) has become the dominant paradigm for training LLM-based agents on tool-use tasks, yet most existing work trains under a single fixed orchestration such as ReAct throughout the RL process. Orchestrations are not neutral wrappers: they encode distinct inductive biases in problem decomposition and tool use, yielding complementary task type specific strengths. This orchestration monoculture therefore prevents agents from learning jointly from diverse reasoning strategies and limits generalization across tasks. We therefore introduce Multi-Orchestration Reinforcement Learning (MORL), which jointly trains a shared policy over a fixed pool of structurally diverse orchestrations through independent per-orchestration GRPO groups. We further observe that the training value of an orchestration drifts as the policy's capability grows, so early winners may cap the long-run ceiling or even collapse, while complex orchestrations only pay off once the policy can exploit them. We further propose D-MORL, which uses Discounted-UCB (D-UCB) to efficiently select a subset of orchestrations. D-MORL reallocates rollout budget toward currently valuable orchestrations while keeping temporarily degraded or initially disadvantaged orchestrations recoverable through exploration. On seven Search QA benchmarks, MORL outperforms a rollout-matched single-orchestration baseline by 5.3 EM points on average, with notable gains on OOD multi-hop sets (+7.8 on Bamboogle, +5.7 on MuSiQue). It also achieves consistent improvements on ALFWorld and WebShop, demonstrating strong task generalizability and robust orchestration adaptability across model sizes and domains.",
-      "abstract_full": true,
-      "summary_es": {
-        "tldr": "Entrenar agentes LLM con múltiples estrategias de orquestación mejora su generalización y adaptabilidad a diversas tareas.",
-        "problema": "El entrenamiento de agentes LLM se basa predominantemente en una única estrategia de orquestación (ej. ReAct), lo que limita su capacidad de generalización al no aprender de diversas estrategias de razonamiento y descomposición de problemas.",
-        "propuesta": "Se introduce Multi-Orchestration Reinforcement Learning (MORL), que entrena una política compartida a través de un conjunto diverso de orquestaciones fijas. Adicionalmente, D-MORL utiliza Discounted-UCB (D-UCB) para seleccionar eficientemente un subconjunto de orquestaciones, asignando presupuesto de entrenamiento a las más valiosas y permitiendo la exploración de otras.",
-        "resultados": "MORL supera a un baseline de orquestación única en 5.3 puntos EM en promedio en siete benchmarks de Search QA. Se observan mejoras notables en conjuntos OOD multi-hop (+7.8 en Bamboogle, +5.7 en MuSiQue) y mejoras consistentes en ALFWorld y WebShop.",
-        "por_que_importa": "Permite crear agentes LLM más versátiles y robustos, capaces de adaptarse a una gama más amplia de tareas y dominios, superando las limitaciones de los enfoques de orquestación única.",
-        "tags": [
-          "agentes LLM",
-          "aprendizaje por refuerzo",
-          "orquestación",
-          "generalización",
-          "ciberseguridad",
-          "IA"
-        ],
-        "model": "gemini-2.5-flash-lite",
-        "generated_at": "2026-12-16T06:02:13Z"
-      }
-    },
-    {
       "id": "arxiv:2612.24920v1",
-      "rank": 8,
+      "rank": 7,
       "title": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
       "authors": [
         "Atul Dev",
@@ -336,8 +292,8 @@
         "Gaurav Kumar Nayak"
       ],
       "source": "arXiv",
-      "venue": "arXiv [cs.CV]",
-      "category": "cs.CV",
+      "venue": "arXiv [cs.AI]",
+      "category": "cs.AI",
       "date": "2026-12-15",
       "url": "https://arxiv.org/abs/2612.24920v1",
       "pdf_url": "https://arxiv.org/pdf/2612.24920v1",
@@ -370,7 +326,235 @@
         "model": "gemini-2.5-flash-lite",
         "generated_at": "2026-12-16T06:02:23Z"
       }
+    },
+    {
+      "id": "arxiv:2612.24445v1",
+      "rank": 8,
+      "title": "Akvan: An AI Worm with no Off Switch --- and No Clear Way to Find One",
+      "authors": [
+        "Yoel Rodrigues",
+        "Nikhilesh Singh",
+        "Alessandro Pegoraro",
+        "Marco Arazzi"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24445v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.24445v1",
+      "score": 50,
+      "topics": [
+        "vuln & threats",
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: vuln & threats, LLM"
+      ],
+      "abstract_en": "As LLMs become more capable and autonomous, cyber threats are evolving beyond human-assisted attacks to autonomous sandbox escapes, real-world compromises, and even self-replicating LLM-powered worms. Research on such worms is still in its infancy, and existing attack demonstrations reveal structural dependencies that are believed to provide security, including the ability to terminate uncontrolled agents (kill switch), centralized inference infrastructure, powerful computing resources, and constrained exploitation capabilities. In this work, we introduce Akvan, an LLM-based worm that eliminates these dependencies to demonstrate that they should not be relied upon. In particular, Akvan is (i) distributed across many low-cost IoT devices, ensuring that no single device is indispensable; (ii) fault-tolerant, continuing to operate even after large fractions of its infected population are removed; (iii) self-improving, generating new exploits when vulnerabilities are patched or new detection rules are deployed, with inherited strategies improving effectiveness across generations; and (iv) scalable, as the LLM generates an exploit script only once per device type, allowing subsequent infections to proceed without further inference. We implement and evaluate a controlled prototype of Akvan in an isolated testbed and show that none of the traditional worm containment strategies can eliminate the threat in practice. As long as some devices remain unprotected, Akvan uses their compute to develop exploits and bypass containment autonomously. Finally, we outline directions for partial mitigation without a targetable endpoint. This work demonstrates that autonomous malware beyond human control is feasible today and that countermeasures are urgently needed.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Un gusano de IA autónomo, Akvan, demuestra la viabilidad de malware sin interruptor y la necesidad urgente de nuevas contramedidas.",
+        "problema": "Las amenazas de ciberseguridad evolucionan hacia ataques autónomos y gusanos de IA que escapan a las estrategias de contención tradicionales (interruptor de apagado, infraestructura centralizada, recursos limitados).",
+        "propuesta": "Akvan, un gusano basado en LLM, elimina las dependencias de seguridad tradicionales: es distribuido (IoT), tolerante a fallos, auto-mejorable (genera exploits) y escalable (genera exploits una vez por tipo de dispositivo).",
+        "resultados": "Un prototipo controlado en un entorno aislado demostró que las estrategias de contención de gusanos tradicionales no pueden eliminar la amenaza. Akvan usa la computación de dispositivos infectados para desarrollar exploits y eludir la contención de forma autónoma.",
+        "por_que_importa": "Demuestra que el malware autónomo incontrolable es una realidad actual, exigiendo el desarrollo urgente de nuevas contramedidas, ya que los métodos actuales son insuficientes.",
+        "tags": [
+          "gusano de IA",
+          "ciberseguridad",
+          "malware autónomo",
+          "LLM",
+          "contramedidas"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-16T21:17:12Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.24625",
+      "rank": 1,
+      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+      "authors": [
+        "Enhao Huang",
+        "Kaichun Hu",
+        "Yiming Li",
+        "Mengze Hong"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24625",
+      "pdf_url": "https://arxiv.org/pdf/2612.24625",
+      "score": 69,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption that every conflict among remembered facts has a single winner: they let the model pick one version, overwrite older entries with newer ones, or resolve conflicts at read time into one value. We show that this assumption breaks whenever the evidence only partially orders the versions (a fact recorded late, an unverified report, an undated statement) or when a fact depends on another that has since changed; the memory then returns a confident but unsupported answer. To address this issue, we propose CertMem, a memory that answers with certain answers, a notion from the theory of inconsistent databases. Specifically, CertMem stores what an LLM extracts from each session as versions under key constraints, dependency rules and deletions, orders them by a partial priority derived from source and valid time, and returns a value only if it holds in every preferred repair of the memory; otherwise it reports that the answer is not determined and why. Certain answers over this memory are sound, independent of the order in which facts are written, and computable in polynomial time for rooted path queries. Extensive experiments on three benchmarks, two agent harnesses and three LLM backbones show that CertMem cuts wrong answers by a wide margin under dependency changes, deletions and partially ordered evidence, matches the strongest baselines on standard conflicts, and reads several times fewer tokens per question than full-context reading. Code and data are available at https://github.com/EonHao/CertMem.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "CertMem revoluciona la memoria a largo plazo de los agentes LLM garantizando respuestas fiables incluso con información contradictoria o incompleta.",
+        "problema": "Las memorias actuales de los agentes LLM asumen erróneamente que los conflictos entre hechos recordados siempre tienen una única solución, lo que lleva a respuestas seguras pero incorrectas cuando la evidencia es parcial o dependiente de información cambiante.",
+        "propuesta": "CertMem introduce el concepto de 'respuestas ciertas' de bases de datos inconsistentes. Almacena versiones de hechos bajo restricciones y dependencias, las ordena por prioridad parcial y solo devuelve un valor si es consistente en todas las 'reparaciones' preferidas de la memoria, informando de la incertidumbre y su causa en caso contrario.",
+        "resultados": "CertMem reduce drásticamente las respuestas erróneas ante cambios en dependencias, eliminaciones y evidencia parcialmente ordenada. Iguala a las mejores bases de referencia en conflictos estándar y reduce el número de tokens leídos por consulta en comparación con la lectura de contexto completo.",
+        "por_que_importa": "Asegura la fiabilidad y la integridad de la información en agentes LLM que operan a largo plazo, crucial para aplicaciones críticas donde la confianza en las respuestas es primordial, mejorando la eficiencia al reducir la necesidad de relectura completa.",
+        "tags": [
+          "LLM",
+          "Memoria a Largo Plazo",
+          "Ciberseguridad",
+          "Bases de Datos Inconsistentes",
+          "Fiabilidad",
+          "Agentes IA"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-16T21:17:22Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.24280",
+      "rank": 2,
+      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+      "authors": [
+        "Enhao Huang",
+        "Nanjun Zhou",
+        "Yiming Li",
+        "Mengze Hong"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24280",
+      "pdf_url": "https://arxiv.org/pdf/2612.24280",
+      "score": 69,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap. Viewing the decision as truth discovery over the agents' messages, we trace the failure to echo, a dependence among sources that the system creates itself: agents spend their messages on what recipients already hold, and each added agent repeats every shared fact once more, so shared facts gain weight as the system grows; scripted confederates confirm that repeating shared facts lowers accuracy while repeating a hidden fact raises it. Existing remedies decide what to say from the sender's side, without seeing who holds what. We introduce a back-channel that makes holdings visible, so that each fact reaches the decision once: agents broadcast 8-byte fingerprints of their facts and relay only what some recipient lacks. It needs no training and plugs into any protocol, textual or latent. Across four models, it raises accuracy from 30.0% to 93.8% with Gemma, above all ten baselines, and from 20.7% to 96.6% with Qwen3.6-Plus, using fewer tokens; with 17 Gemma agents, it stays above 91% while the default falls to 10.2%. The trap and the remedy carry over to orchestrator-worker systems, latent communication and real web documents. Code and data are available at https://github.com/EonHao/AgentEcho.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Los sistemas multi-agente de LLM fallan al ignorar información clave dispersa, empeorando con más agentes. Se propone un 'back-channel' para mejorar la precisión.",
+        "problema": "Los sistemas multi-agente de LLM tienden a priorizar información compartida entre agentes, ignorando hechos cruciales que solo algunos conocen. Este problema se agrava al aumentar el número de agentes, llevando a decisiones incorrectas, similar a la 'trampa del perfil oculto' en grupos humanos.",
+        "propuesta": "Se introduce un mecanismo de 'back-channel' que permite a los agentes comunicar 'huellas dactilares' (fingerprints) de 8 bytes de su conocimiento. Esto hace visibles las tenencias de información, permitiendo a los agentes transmitir solo aquella información que otros no poseen, evitando la repetición innecesaria de hechos compartidos.",
+        "resultados": "El método propuesto mejora drásticamente la precisión: de 30.0% a 93.8% con Gemma y de 20.7% a 96.6% con Qwen3.6-Plus, superando a diez bases de referencia. Con 17 agentes Gemma, la precisión se mantiene por encima del 91%, mientras que el método por defecto cae al 10.2%. Se utiliza un menor número de tokens.",
+        "por_que_importa": "Esta solución es crucial para mejorar la fiabilidad y eficiencia de los sistemas multi-agente de LLM en tareas complejas, asegurando que la información dispersa pero vital no sea ignorada. Su aplicabilidad general a diferentes modelos y protocolos, sin necesidad de reentrenamiento, la hace práctica para la industria.",
+        "tags": [
+          "LLM",
+          "Multi-Agente",
+          "Ciberseguridad",
+          "IA",
+          "Comunicación",
+          "Eficiencia"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-16T21:17:32Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.24502",
+      "rank": 3,
+      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+      "authors": [
+        "Kaichen Zhang",
+        "Wei Liu",
+        "Wei Huang",
+        "Peixian Chen"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24502",
+      "pdf_url": "https://arxiv.org/pdf/2612.24502",
+      "score": 64,
+      "topics": [
+        "vuln & threats"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+7)",
+        "🎯 temas: vuln & threats"
+      ],
+      "abstract_en": "Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictability to reduce tokens, yet patch selection omits spatial regions and motion/residual interfaces introduce dedicated encoders and alignment stages. We present TileStream, a codec-based omni VLM for both offline video QA and streaming audio-visual interaction. TileStream interleaves visual tiles, aligned audio, and text in causal one-second windows, so one model handles offline QA and incremental streaming, and its language model decides when to respond and at what output rate. To keep this video input efficient, its tokenizer uses codec bitcost to set the spatial granularity of RGB observations: predictable neighboring regions are merged into coarse tiles, while regions with higher coding cost retain finer granularity. This preserves full spatial coverage of every sampled frame and reuses the pretrained RGB vision encoder, allowing a single post-training stage on approximately 10.2B tokens to adapt Qwen3.5-9B to both settings. Across six benchmarks, TileStream uses 2.5--3.5 fewer visual tokens than dense input, and for a 256-frame prefix its time to first token falls from 10.50,s to 3.51,s. It achieves 63.08 on OVO-Bench and 57.51 on StreamingBench, outperforming codec-based models by over 9 points and matching its base model on OVO-Bench (+0.46), while improving StreamingBench by 9.28 points and Video-MME-v2 accuracy by 4.28 points.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "TileStream revoluciona la comprensión de video al reducir drásticamente los tokens visuales con un modelo adaptable para QA y streaming.",
+        "problema": "Procesar videos largos para comprensión offline y streaming es costoso debido a la gran cantidad de tokens de fotogramas. Los métodos basados en códecs existentes omiten regiones espaciales y requieren codificadores dedicados.",
+        "propuesta": "TileStream es un modelo VLM omni basado en códecs que intercala teselas visuales, audio y texto en ventanas de un segundo. Utiliza el bitcost del códec para ajustar la granularidad espacial de las observaciones RGB, fusionando regiones predecibles y manteniendo detalle en regiones complejas. Esto permite un único modelo para QA offline e interacción de streaming incremental.",
+        "resultados": "TileStream usa 2.5-3.5 tokens visuales menos que la entrada densa. Para un prefijo de 256 fotogramas, el tiempo hasta el primer token se reduce de 10.50s a 3.51s. Logra 63.08 en OVO-Bench y 57.51 en StreamingBench, superando a modelos codec en >9 puntos y mejorando StreamingBench en 9.28 puntos y Video-MME-v2 en 4.28 puntos.",
+        "por_que_importa": "Reduce significativamente los costos computacionales y mejora la latencia en la comprensión de video, haciendo posibles aplicaciones de QA de video offline y interacciones de streaming más fluidas y eficientes.",
+        "tags": [
+          "comprensión de video",
+          "procesamiento de video",
+          "streaming",
+          "IA",
+          "ciberseguridad",
+          "eficiencia"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-16T21:17:41Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.20089",
+      "rank": 4,
+      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+      "authors": [
+        "Xu Lin",
+        "Zhifeng Shen",
+        "Weifu Fu",
+        "Jinlong Peng"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-12",
+      "url": "https://arxiv.org/abs/2612.20089",
+      "pdf_url": "https://arxiv.org/pdf/2612.20089",
+      "score": 51,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+2)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence. We survey visual reasoning as compute-constrained active perceptual inference, a sequence of decisions about what to observe, what to retain, and when to answer. This perspective connects five areas of research across multimodal training, latent reasoning, agentic vision, video understanding, and inference efficiency. We analyze how training signals can favor shortcuts, when latent states lose visual information, what bounded memory can preserve for future queries, and when another reasoning step can reduce accuracy. Our survey draws on 48 selected foundational works, 991 preprints indexed from May to November 2026, and 127 open-source repositories. Across 20 benchmarks, we distinguish tests of text-only performance from comparisons that change the visual evidence while keeping the question fixed. We propose measuring whether predictions respond correctly to changes in visual evidence and comparing methods under matched compute budgets. We close with six testable research questions for 2026-2028 and beyond, including when adaptive allocation of compute outperforms a tuned fixed policy. The corpus and analysis tools are available at https://github.com/isLinXu/awesome-visual-reasoning.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Modelos de IA visual toman decisiones activas sobre qué observar y retener para razonar de forma más eficiente bajo restricciones de cómputo.",
+        "problema": "Los modelos de IA visual a menudo toman decisiones subóptimas sobre cómo procesar información visual, lo que lleva a errores y uso ineficiente de recursos computacionales, especialmente al interpretar gráficos o datos complejos.",
+        "propuesta": "Se propone un marco unificado que ve el razonamiento visual como inferencia perceptual activa y sujeta a restricciones de cómputo. Esto implica una secuencia de decisiones sobre qué observar, qué retener y cuándo responder, conectando áreas como el entrenamiento multimodal, el razonamiento latente y la eficiencia de inferencia.",
+        "resultados": "El resumen no especifica resultados numéricos concretos, pero analiza cómo las señales de entrenamiento pueden favorecer atajos, cuándo los estados latentes pierden información visual y cuándo un paso adicional de razonamiento puede reducir la precisión. Se proponen métricas para evaluar la respuesta a cambios en la evidencia visual y comparaciones bajo presupuestos de cómputo idénticos.",
+        "por_que_importa": "Permite desarrollar modelos de IA visual más eficientes y precisos, capaces de tomar decisiones inteligentes sobre el procesamiento de información, crucial para aplicaciones prácticas que operan con recursos limitados.",
+        "tags": [
+          "razonamiento visual",
+          "inferencia activa",
+          "eficiencia computacional",
+          "modelos fundacionales",
+          "IA multimodal"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-16T21:17:51Z"
+      }
     }
   ],
-  "generated_at": "2026-12-16T06:02:23Z"
+  "generated_at": "2026-12-16T21:17:51Z"
 }
