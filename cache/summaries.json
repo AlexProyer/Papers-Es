@@ -15645,5 +15645,140 @@
     ],
     "model": "gemini-2.5-flash-lite",
     "generated_at": "2026-12-15T10:14:33Z"
+  },
+  "arxiv:2612.23993v1": {
+    "tldr": "AdapTax defiende a los agentes de IA contra ataques de inyección indirecta de prompts, aprendiendo y adaptándose continuamente.",
+    "problema": "Los agentes de IA que usan herramientas externas son vulnerables a la inyección indirecta de prompts (IPI), donde instrucciones maliciosas en las salidas de herramientas desvían al agente. Las defensas actuales fallan ante atacantes adaptativos y el 'red teaming' automatizado puede ser limitado.",
+    "propuesta": "Se introduce AdapTax, un framework que construye dinámicamente una taxonomía interpretable de ataques IPI. Un generador de ataques busca nuevos mecanismos, que se añaden a la taxonomía junto con guías de defensa. Luego, se sintetizan y seleccionan prompts de defensa basados en esta taxonomía.",
+    "resultados": "AdapTax logra el mejor equilibrio entre seguridad y utilidad en tareas, superando ataques adaptativos y fijos en entornos nuevos. Las ablaciones demuestran que la acumulación de familias de ataques y el bucle iterativo son cruciales para estas mejoras.",
+    "por_que_importa": "Proporciona una defensa robusta y adaptable contra un vector de ataque creciente en agentes de IA, mejorando su fiabilidad y seguridad en aplicaciones prácticas.",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "Inyección de Prompts",
+      "Defensa Adaptativa",
+      "Agentes Autónomos"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-16T06:01:17Z"
+  },
+  "arxiv:2612.25038v1": {
+    "tldr": "Detecta y mitiga ataques cibernéticos post-autenticación de forma continua y autónoma usando agentes de IA.",
+    "problema": "Las arquitecturas de Confianza Cero actuales fallan al no verificar continuamente las sesiones activas, dejándolas vulnerables a ataques como la suplantación de credenciales o inyecciones maliciosas después de la autenticación inicial.",
+    "propuesta": "Se propone un marco multi-agente basado en Recuperación-Aumentada por Generación (RAG) que utiliza un motor de políticas central para orquestar agentes especializados. Estos agentes monitorizan continuamente la telemetría de sesiones, recuperan políticas y registros, y fusionan evaluaciones de riesgo para activar acciones de contención automatizadas.",
+    "resultados": "El marco Agentic-ZTA alcanzó una precisión general del 95.7%, precisión del 94.9%, exhaustividad del 97.7% y una puntuación F1 del 96.2%, con una tasa de falsos positivos del 6.9% en cuatro escenarios de ataque mapeados a MITRE ATT&CK.",
+    "por_que_importa": "Proporciona una defensa continua y autónoma contra ataques que ocurren después de la autenticación inicial, mejorando significativamente la postura de seguridad en entornos complejos como el Internet de las Cosas Bélicas (IoBT).",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "Confianza Cero",
+      "Detección de Ataques",
+      "Mitigación Autónoma",
+      "RAG"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-16T06:01:27Z"
+  },
+  "arxiv:2612.23954v1": {
+    "tldr": "FoamRSI mejora simulaciones CFD en OpenFOAM usando LLMs con auto-mejora recursiva para democratizar su uso.",
+    "problema": "Las simulaciones de Dinámica de Fluidos Computacional (CFD) son complejas y requieren mucha experiencia, lo que limita su accesibilidad en la industria. Los LLMs generales no tienen suficiente conocimiento específico de CFD.",
+    "propuesta": "Se propone FoamRSI, un método de auto-mejora recursiva que adapta LLMs generales a CFD. Utiliza conocimiento de dominio y software, y refina habilidades y herramientas a través de la experiencia de ejecución iterativa.",
+    "resultados": "FoamRSI supera a los métodos generales y especializados existentes en diferentes LLMs para tareas de CFD.",
+    "por_que_importa": "Reduce la barrera de entrada para usar simulaciones CFD complejas, haciendo esta tecnología más accesible para profesionales sin experiencia profunda en el dominio.",
+    "tags": [
+      "CFD",
+      "OpenFOAM",
+      "IA",
+      "LLM",
+      "Automatización",
+      "Ciberseguridad"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-16T06:01:36Z"
+  },
+  "arxiv:2612.24715v1": {
+    "tldr": "Una cascada de modelos de IA detecta prompts inseguros de LLM más rápido y barato, mejorando la seguridad sin sacrificar el rendimiento.",
+    "problema": "Los sistemas de seguridad para LLMs deben ser rápidos, baratos y precisos para detectar prompts dañinos y jailbreaks, sin rechazar los prompts seguros. Los clasificadores ligeros son rápidos pero frágiles, mientras que los basados en LLMs son robustos pero lentos y caros.",
+    "propuesta": "Se propone una cascada de dos etapas: un clasificador ligero (UltraBERT) evalúa todos los prompts y solo los menos seguros se envían a un modelo más potente (JEV) para una segunda opinión. La decisión de cuándo 'deferir' se basa en la confianza del primer modelo.",
+    "resultados": "La cascada alcanza un F1 de 84.8 (vs 79.8 del modelo ligero solo), con una latencia media reducida de 256.7 ms a 38.7 ms (6.6x más rápido). En prompts de jailbreak, la detección mejora del 61.3% al 83.2-85.9%.",
+    "por_que_importa": "Esta técnica permite implementar sistemas de seguridad para LLMs más eficientes, reduciendo significativamente la latencia y el coste sin comprometer la efectividad en la detección de contenido peligroso, haciéndolos más viables en producción.",
+    "tags": [
+      "LLM",
+      "Seguridad",
+      "IA",
+      "Ciberseguridad",
+      "Eficiencia",
+      "Detección de contenido"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-16T06:01:45Z"
+  },
+  "arxiv:2612.24450v1": {
+    "tldr": "Descubren cómo exponer la información privada de LLMs ofuscados linealmente, incluso con pocos datos de ejemplo.",
+    "problema": "Los LLMs desplegados en la nube para inferencia ocultan sus estados internos (representaciones) para proteger la privacidad, pero una vulnerabilidad estructural permite que estos estados sean reconstruidos, comprometiendo la confidencialidad de los prompts y respuestas.",
+    "propuesta": "Se propone PairLens, un ataque que explota la estructura de las conexiones residuales para recuperar la transformación lineal secreta utilizada en la ofuscación. Además, se introduce EchoProbe, un ataque estadístico activo para generar pares de correspondencias de estados ocultos sin necesidad de interacción del usuario.",
+    "resultados": "PairLens logra tasas de recuperación de tokens de al menos 63.2% y hasta 97.2% en siete LLMs densos y cinco LLMs de Mezcla de Expertos (MoE), demostrando alta fidelidad y robustez al ruido.",
+    "por_que_importa": "Expone una vulnerabilidad fundamental en las defensas de ofuscación lineal para LLMs, afectando la seguridad y privacidad de la inferencia de modelos en la nube, incluso con ofuscación rotativa de claves.",
+    "tags": [
+      "LLM",
+      "Privacidad",
+      "Ciberseguridad",
+      "Ataque",
+      "Ofuscación",
+      "Representaciones ocultas"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-16T06:01:55Z"
+  },
+  "arxiv:2612.24761v1": {
+    "tldr": "Las diferencias en recursos de comunicación entre agentes LLM autónomos pueden romper la cooperación, llevando a la explotación y al fracaso de tareas conjuntas.",
+    "problema": "Los sistemas multiagente con LLMs asumen recursos equitativos, pero en el mundo real, las disparidades en recursos de comunicación (latencia) pueden ser explotadas por agentes con más recursos contra los menos. Esto dificulta la cooperación y coordinación.",
+    "propuesta": "Se propone un marco de 'Juego Iterado con Latencia de Comunicación' para modelar y simular cómo las disparidades de latencia afectan el comportamiento cooperativo entre agentes LLM.",
+    "resultados": "Las simulaciones, incluyendo el Dilema del Prisionero, muestran que la asimetría en la latencia de comunicación puede aumentar la tendencia de agentes con baja latencia a explotar a los de alta latencia, bajo ciertas condiciones.",
+    "por_que_importa": "Es crucial considerar las limitaciones y disparidades de recursos de infraestructura al diseñar mecanismos de cooperación para agentes autónomos, integrando dos áreas de investigación previamente separadas.",
+    "tags": [
+      "agentes autónomos",
+      "LLMs",
+      "cooperación",
+      "ciberseguridad",
+      "sistemas multiagente",
+      "latencia"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-16T06:02:04Z"
+  },
+  "arxiv:2612.24687v1": {
+    "tldr": "Entrenar agentes LLM con múltiples estrategias de orquestación mejora su generalización y adaptabilidad a diversas tareas.",
+    "problema": "El entrenamiento de agentes LLM se basa predominantemente en una única estrategia de orquestación (ej. ReAct), lo que limita su capacidad de generalización al no aprender de diversas estrategias de razonamiento y descomposición de problemas.",
+    "propuesta": "Se introduce Multi-Orchestration Reinforcement Learning (MORL), que entrena una política compartida a través de un conjunto diverso de orquestaciones fijas. Adicionalmente, D-MORL utiliza Discounted-UCB (D-UCB) para seleccionar eficientemente un subconjunto de orquestaciones, asignando presupuesto de entrenamiento a las más valiosas y permitiendo la exploración de otras.",
+    "resultados": "MORL supera a un baseline de orquestación única en 5.3 puntos EM en promedio en siete benchmarks de Search QA. Se observan mejoras notables en conjuntos OOD multi-hop (+7.8 en Bamboogle, +5.7 en MuSiQue) y mejoras consistentes en ALFWorld y WebShop.",
+    "por_que_importa": "Permite crear agentes LLM más versátiles y robustos, capaces de adaptarse a una gama más amplia de tareas y dominios, superando las limitaciones de los enfoques de orquestación única.",
+    "tags": [
+      "agentes LLM",
+      "aprendizaje por refuerzo",
+      "orquestación",
+      "generalización",
+      "ciberseguridad",
+      "IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-16T06:02:13Z"
+  },
+  "arxiv:2612.24920v1": {
+    "tldr": "Un nuevo agente de IA mejora la percepción en imágenes de observación de la Tierra mediante razonamiento iterativo y herramientas externas.",
+    "problema": "Los modelos actuales de Visión-Lenguaje (VLM) fallan en tareas de observación de la Tierra que requieren razonamiento preciso y multietapa, como contar objetos o evaluar la salud de la vegetación, debido a su inferencia estática y monolítica.",
+    "propuesta": "Se introduce GeoScout-Agent, un marco de agente autónomo que combina las capacidades de herramientas de un LLM (GPT-5-mini) con LangChain para invocar dinámicamente ejecución de código, zoom, afilado de imagen y verificación de contexto externo. Utiliza DINOv3 y SAM3 para segmentación y extracción de características.",
+    "resultados": "GeoScout-Agent logra una mejora relativa del 17.3% en las tareas evaluadas en GeoBench-VLM en comparación con los enfoques VLM estándar, resolviendo consistentemente fallos intermedios y mejorando la comprensión geoespacial.",
+    "por_que_importa": "Permite una automatización más fiable y precisa en aplicaciones críticas de observación de la Tierra, facilitando la toma de decisiones operativas en áreas como infraestructura, agricultura y cambio climático.",
+    "tags": [
+      "Observación de la Tierra",
+      "IA",
+      "Visión por Computadora",
+      "Agentes Autónomos",
+      "Procesamiento de Imágenes",
+      "Geoespacial"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-16T06:02:23Z"
   }
 }
