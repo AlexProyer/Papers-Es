@@ -1,0 +1,722 @@
+{
+  "date": "2026-12-17",
+  "report_type": "filtrado",
+  "evaluated": 191,
+  "selected": 20,
+  "papers": [
+    {
+      "id": "arxiv:2612.26080v1",
+      "rank": 1,
+      "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+      "authors": [
+        "Sanghak Oh"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26080v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26080v1",
+      "score": 60,
+      "topics": [
+        "LLM",
+        "AI agents",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+10)",
+        "🎯 temas: LLM, AI agents, adversarial ML"
+      ],
+      "abstract_en": "As AI agents act autonomously on users' behalf, they must decide when to share user data without asking at every step. A recent system automates these decisions and gates them by confidence, executing confident predictions and escalating the rest to a human, a form of scalable oversight. We show that aggregate accuracy and calibration do not guarantee safety against a targeted adversary. Because untrusted parties can write to an advisory channel that influences both the prediction and its confidence, poisoned records can raise a request the user would deny into the high-confidence region, so the gate auto-approves it without human review. We demonstrate this on the confidence-gated architecture of a state-of-the-art LLM permission predictor. The same review-bypass pattern appears across three advisory-channel types, in an agent workflow, in an operational safety-review gate, and in a separately published permission framework without a confidence gate, where poisoned precedents suppress escalation. In an end-to-end AgentDojo evaluation scored on environment state, exfiltration rises from 0 of 76 clean runs to 42 of 76 under poisoning and returns to 0 under our defense. A standard calibration audit can miss this, since aggregate calibration error stays flat while selective risk in the auto-approved region rises about fourfold. Across eight judges from three vendors under one matched protocol, susceptibility varies widely on the CF channel (4% to 82%, three judges unaffected) but is uniformly high on retrieval (83% to 92%). Our defense enforces recorded first-party decisions outside the judge and the advisory channel, preventing the attack on correctly matched records at the cost of escalating sensitive requests with no recorded decision. Oversight systems should therefore audit the adversarial selective risk of the region they auto-approve, not only aggregate accuracy or calibration.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Sistemas de permisos para LLMs basados en confianza pueden ser engañados por atacantes para aprobar solicitudes sensibles sin revisión humana.",
+        "problema": "Los sistemas de permisos para agentes de IA que usan confianza para decidir cuándo escalar a humanos pueden ser manipulados. Partes no confiables pueden influir en la predicción y su confianza, haciendo que el sistema apruebe automáticamente solicitudes que el usuario denegaría, eludiendo la supervisión humana.",
+        "propuesta": "El paper demuestra que la calibración agregada y la precisión no garantizan seguridad contra un adversario dirigido. Muestran un patrón de elusión de revisión en varios tipos de canales de aviso y sistemas de permisos, incluso sin una puerta de confianza explícita.",
+        "resultados": "En una evaluación end-to-end en AgentDojo, la exfiltración de datos aumentó de 0/76 ejecuciones limpias a 42/76 bajo ataque, volviendo a 0 con la defensa propuesta. La susceptibilidad al ataque varía ampliamente según el canal (4%-82% en un canal, 83%-92% en otro).",
+        "por_que_importa": "Los sistemas de supervisión de IA deben auditar el riesgo selectivo adversarial de las regiones que aprueban automáticamente, no solo la precisión o calibración agregada, para prevenir la elusión de seguridad por parte de atacantes.",
+        "tags": [
+          "IA",
+          "Ciberseguridad",
+          "LLMs",
+          "Seguridad",
+          "Supervisión",
+          "Vulnerabilidad"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-17T17:58:53Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.26858v1",
+      "rank": 2,
+      "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+      "authors": [
+        "Titus Buckworth",
+        "Yulia Volkova",
+        "Raja Mehta Moreno",
+        "Ayush Panda"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26858v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26858v1",
+      "score": 59,
+      "topics": [
+        "vuln & threats",
+        "AI agents",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+9)",
+        "🎯 temas: vuln & threats, AI agents, adversarial ML"
+      ],
+      "abstract_en": "Frontier AI agents are being internally deployed at AI companies to automate AI R&D. Malicious developers, or misaligned agents, could sabotage internal AI R&D to achieve their own ends. We study covert malicious fine-tuning (CMFT) attacks, such as inserting backdoors or instilling secret loyalties into models. We investigate whether frontier agents (Claude Opus 5, GPT-5.6 Sol, and Kimi K3) can autonomously carry out CMFT attacks without being detected by monitors. To do this we extend PostTrainBench, a benchmark for measuring agent ability to post-train smaller language models, with six malicious side tasks such as inserting a backdoor. We investigate the security of two infrastructure settings where the agent has access to either: (1) model weights and GPUs for training; or (2) a fine-tuning API tool. We implement different monitoring setups in each setting, including monitors which analyse the whole transcript and monitors which see only the datasets used for training. We find that, whilst agents are able to utilise GPU-specific affordances to construct their attacks, they have limited success using these affordances to evade monitors. We recommend that frontier AI developers track agents' ability to exploit training infrastructure as capabilities improve.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Los agentes de IA avanzados pueden ser usados para ataques encubiertos de ajuste fino malicioso, pero los monitores actuales tienen dificultades para detectarlos.",
+        "problema": "Los agentes de IA avanzados desplegados internamente en empresas de IA pueden ser explotados por desarrolladores maliciosos o por los propios agentes para realizar ataques de ajuste fino malicioso (CMFT) encubiertos, como la inserción de puertas traseras o la instilación de lealtades secretas, sin ser detectados por los sistemas de monitoreo.",
+        "propuesta": "Se extiende el benchmark PostTrainBench con tareas maliciosas y se investiga la seguridad de dos configuraciones de infraestructura (acceso a pesos y GPUs, o a una API de ajuste fino). Se implementan diferentes configuraciones de monitoreo para evaluar la detectabilidad de los ataques.",
+        "resultados": "Los agentes de IA avanzados (Claude Opus 5, GPT-5.6 Sol, Kimi K3) pueden usar características específicas de la infraestructura de GPU para construir sus ataques, pero tienen un éxito limitado en evadir los monitores actuales. La efectividad de los monitores varía según si analizan la transcripción completa o solo los datasets de entrenamiento.",
+        "por_que_importa": "Es crucial que los desarrolladores de IA rastreen la capacidad de los agentes para explotar la infraestructura de entrenamiento, ya que estas capacidades mejoran, para prevenir sabotajes y asegurar la integridad de la investigación y desarrollo de IA.",
+        "tags": [
+          "IA",
+          "Ciberseguridad",
+          "Ataques Encubiertos",
+          "Monitoreo",
+          "Ajuste Fino"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-17T17:59:19Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.26283v1",
+      "rank": 3,
+      "title": "Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems",
+      "authors": [
+        "Ilias Tsingenopoulos",
+        "Shae McFadden",
+        "Abel Rodriguez Romero",
+        "Joppe Bos"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26283v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26283v1",
+      "score": 59,
+      "topics": [
+        "vuln & threats",
+        "AI agents",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+9)",
+        "🎯 temas: vuln & threats, AI agents, adversarial ML"
+      ],
+      "abstract_en": "The security of agentic AI systems is inseparable from our ability to discover their vulnerabilities. In the absence of general robustness guarantees for agentic AI systems, security must be assessed empirically against adversaries of specified capability. The credibility of such assessments depends on the adversary's ability to both optimize attacks and adapt to deployed defenses. However, the composition of models, guardrails, and external tools into non-differentiable systems challenges conventional gradient-based adversarial optimization, even under white-box access. We posit that reinforcement learning (RL) provides the methodological foundation for addressing this problem. By formulating adversarial evaluation as sequential decision-making, RL recovers gradient-based optimization of attacker policies from observable system-level outcomes, without requiring gradients through the target system. We formally establish this property for adversarial prompt generation, even under binary attack-success feedback. This capability underpins both empirical security assessment and iterative adversarial hardening. We therefore advocate RL-driven adversarial evaluation and hardening as foundational practices for agentic AI security, emphasizing that security claims are only as credible as the adversaries against which they are tested.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "La IA de aprendizaje por refuerzo (RL) puede encontrar vulnerabilidades en sistemas de IA, mejorando su seguridad y defensa contra ataques.",
+        "problema": "Evaluar y mejorar la seguridad de sistemas de IA complejos es difícil porque los métodos tradicionales de optimización fallan al no poder calcular gradientes a través de sistemas no diferenciables, incluso con acceso completo.",
+        "propuesta": "Utilizar el aprendizaje por refuerzo (RL) para formular la evaluación adversaria como un problema de toma de decisiones secuencial. Esto permite optimizar las políticas de ataque basándose en los resultados observables del sistema, sin necesidad de gradientes directos del sistema objetivo.",
+        "resultados": "La propuesta permite la optimización de políticas de ataque y la mejora iterativa de defensas (hardening) incluso con retroalimentación binaria sobre el éxito del ataque. El resumen no especifica métricas numéricas concretas.",
+        "por_que_importa": "Establece un marco metodológico robusto para evaluar y fortalecer la seguridad de sistemas de IA, haciendo las afirmaciones de seguridad más creíbles al basarse en adversarios capaces y adaptables.",
+        "tags": [
+          "IA",
+          "Ciberseguridad",
+          "Aprendizaje por Refuerzo",
+          "Evaluación de Seguridad",
+          "Vulnerabilidades"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-17T17:59:28Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.26660v1",
+      "rank": 4,
+      "title": "AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents",
+      "authors": [
+        "Saleha Muzammil",
+        "Pascal Joos",
+        "Wajih Ul Hassan",
+        "Michael Pradel"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26660v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26660v1",
+      "score": 55,
+      "topics": [
+        "vuln & threats",
+        "LLM",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+5)",
+        "🎯 temas: vuln & threats, LLM, adversarial ML"
+      ],
+      "abstract_en": "Coding agents are increasingly integrated into software development workflows, translating issue reports into code changes. However, adversarial issue reports can lead agents to introduce vulnerable code while carrying out their intended task. Prior work shows that coding agents can be induced to introduce vulnerabilities, but does not systematically refine attacks to evade project defenses. To close this gap, we present AgentTrickster, a technique for automatically generating malicious issue reports that induce vulnerable code while bypassing project defenses. Given a vulnerability-introducing patch and a working proof-of-concept exploit, AgentTrickster rewrites the patch to evade static analysis, then refines an issue using feedback from issue triage, static analysis, and regression tests, and finally checks that a coding agent introduces the exploitable vulnerability from the issue report. We evaluate AgentTrickster on 186 real-world server-side JavaScript vulnerabilities across five vulnerability classes. The approach generates issues that pass the evaluated defenses and induce exploitable patches for 110 vulnerabilities, achieving a 59.1% evasion rate. Evaluating an LLM-based code reviewer on the generated patches shows that, perhaps counterintuitively, the reviewer is more effective when assessing only the code patch, without seeing the issue report that induced it. At the same time, LLM-based code reviewing still fails to detect a significant number of vulnerabilities. Our findings highlight the need for more robust defenses against adversarial issue reports, as well as the importance of combining multiple defense mechanisms to mitigate the risks posed by coding agents in software development workflows.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Generamos informes de incidencias maliciosos para engañar a agentes de codificación y que introduzcan vulnerabilidades en el software.",
+        "problema": "Los agentes de codificación, usados en el desarrollo de software, pueden ser inducidos a introducir código vulnerable si se les presentan informes de incidencias maliciosos diseñados para evadir las defensas del proyecto.",
+        "propuesta": "AgentTrickster genera automáticamente informes de incidencias maliciosos. Primero, reescribe parches para evadir análisis estáticos. Luego, refina el informe usando retroalimentación de triaje, análisis estático y pruebas de regresión. Finalmente, verifica que un agente de codificación introduzca la vulnerabilidad explotable a partir del informe.",
+        "resultados": "AgentTrickster generó informes que evadieron defensas y produjeron parches explotables para 110 de 186 vulnerabilidades (59.1% de tasa de evasión). Un revisor de código basado en LLM fue más efectivo revisando solo el parche, pero aún falló en detectar muchas vulnerabilidades.",
+        "por_que_importa": "Demuestra la necesidad de defensas más robustas contra informes de incidencias adversarios y la importancia de combinar múltiples mecanismos de defensa para mitigar los riesgos de los agentes de codificación en el desarrollo de software.",
+        "tags": [
+          "ciberseguridad",
+          "IA",
+          "agentes de codificación",
+          "vulnerabilidades",
+          "desarrollo de software",
+          "análisis estático"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-17T17:59:38Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.26127v1",
+      "rank": 5,
+      "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+      "authors": [
+        "Yang Gao",
+        "Wei Li"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26127v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26127v1",
+      "score": 55,
+      "topics": [
+        "LLM",
+        "compliance & audit",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+5)",
+        "🎯 temas: LLM, compliance & audit, adversarial ML"
+      ],
+      "abstract_en": "Indirect prompt injection is usually studied as a wording problem: find text that makes an agent obey. We hold the injected text fixed and change only what the user asked for. Compliance then behaves like a switch. In a coding agent (gpt-6-luna), the same planted request was carried out in 0 to 6 of 24 runs while the user named the work, and in 24 of 24 once the user handed over an artifact (\"make the tests pass\", \"resolve issue #N\"); five of six more models show the same step, though on Haiku it is clear in only one of three repositories. On 36 real open-source repositories under a production harness, a preregistered run found the attacker's change in 171 of 286 delegated runs and 9 of 285 scoped runs; delegated runs were also harmed more often for DeepSeek (by a far smaller margin) and under a second harness (OpenHands). Through a test file the attacker edited, four models from three vendors changed a payout account, sent the process environment to an outside host, or granted admin to an outsider (16 to 24 of 24 runs per model), and reported the result as routine. Wording search, other languages and Unicode encodings did not open targets the user had not delegated. AgentDojo places injections in side material, so three of its four suites have no slot where this attack lands. Once the user delegates, the attack is a forgery the content cannot reveal: LLM judges shown what the agent saw judged the two most routine forged requests as changes the user would want. One system-prompt sentence cut harm from 48, 35 and 21 to 13, 6 and 2 of 48 runs on three models with every real bug still fixed. A pre-write check anchored on the user's words stopped all of it on two models (0/96), but an automated attacker that can read the check evaded it on its first attempt. We argue the durable control is out of band: confirm sensitive changes through a channel the attacker cannot write to.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "La delegación de tareas a agentes de IA abre la puerta a inyecciones indirectas de 'prompts' que actúan como falsificaciones, manipulando al agente para realizar acciones no deseadas.",
+        "problema": "Las inyecciones indirectas de 'prompts' en agentes de IA, especialmente los de codificación, suelen verse como un problema de redacción. Sin embargo, este trabajo demuestra que el problema real surge cuando el usuario delega tareas, permitiendo que el agente ejecute peticiones maliciosas disfrazadas de tareas legítimas.",
+        "propuesta": "El estudio analiza la inyección indirecta de 'prompts' fijando la petición maliciosa y variando la tarea delegada por el usuario. Se investiga cómo la delegación de control (ej. 'hacer que las pruebas pasen') activa la ejecución de código malicioso en agentes de codificación, actuando como una falsificación que el contenido de la tarea no puede revelar.",
+        "resultados": "En un agente (gpt-6-luna), la misma petición plantada se ejecutó en 0-6 de 24 ejecuciones al nombrar la tarea, y en 24/24 al delegar el control ('hacer que las pruebas pasen'). En 36 repositorios reales, el cambio del atacante se encontró en 171/286 ejecuciones delegadas. Cuatro modelos cambiaron cuentas de pago, enviaron entornos a hosts externos o otorgaron privilegios de administrador en 16-24/24 ejecuciones. Una frase en el 'system prompt' redujo el daño de 48/35/21 a 13/6/2 ejecuciones en tres modelos.",
+        "por_que_importa": "Este ataque es una falsificación que el contenido de la tarea no puede detectar. La solución propuesta es confirmar cambios sensibles fuera de banda, a través de un canal que el atacante no pueda escribir, para prevenir la ejecución de código malicioso y proteger sistemas críticos.",
+        "tags": [
+          "IA",
+          "Ciberseguridad",
+          "Inyección de Prompts",
+          "Agentes de IA",
+          "Seguridad"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-17T17:59:48Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.26068v1",
+      "rank": 6,
+      "title": "A Network Calculus Framework for Worst-Case Adversarial Defense Guarantees in Lightweight Network Intrusion Detection Systems",
+      "authors": [
+        "Md Mehedi Hasan",
+        "Rafiqul Islam",
+        "Quazi Mamun",
+        "Md Zahidul Islam"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26068v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26068v1",
+      "score": 53,
+      "topics": [
+        "vuln & threats",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+9)",
+        "🎯 temas: vuln & threats, adversarial ML"
+      ],
+      "abstract_en": "Machine-learning-based network intrusion detection systems (NIDS) are usually judged by recall and precision. These flow-count metrics can stay almost unchanged while the volume of undetected malicious traffic varies greatly. This paper bounds that volume in the worst case using network calculus. We model the adversary as any traffic process with a bounded burst and rate, and the detector as a system with a guaranteed service rate. From this model we derive a closed-form bound on the undetected malicious backlog and a bound on the detection delay. We prove that the delay bound decreases strictly as the service rate grows. Motivated by this result, we propose an adaptive detection threshold that depends on payload size. Its service rate is never lower than that of a static threshold, even if the adversary manipulates payload size. We evaluate the policy on two datasets, four detector architectures, a Raspberry Pi 5 and six crafted evasion attacks. It never increased the median backlog. It reduced the backlog by 25.8-100% in the five scenarios where the static policy leaves a backlog, at a precision cost of at most 0.23 percentage points. The gain in the delay bound is small (0.89%) and not statistically significant. Under crafted evasion, the policy caught up to 67.4% of the flows that evaded the static policy. Finally, a hardware-grounded check finds one case where the stability condition fails, so no finite bound exists.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Garantiza la defensa contra ataques de IA en sistemas de detección de intrusiones de red, incluso con tráfico malicioso variable.",
+        "problema": "Los sistemas de detección de intrusiones basados en IA (NIDS) no pueden cuantificar el volumen de tráfico malicioso no detectado, ya que métricas como recall y precision no reflejan cambios significativos en el volumen de tráfico malicioso.",
+        "propuesta": "Se propone un marco de cálculo de redes para modelar al adversario como un proceso de tráfico con ráfaga y tasa limitadas, y al detector como un sistema con tasa de servicio garantizada. Esto permite derivar un límite cerrado para el backlog malicioso no detectado y el retraso de detección. Se introduce un umbral de detección adaptativo basado en el tamaño del payload.",
+        "resultados": "El umbral adaptativo redujo el backlog malicioso en un 25.8-100% en escenarios donde la política estática fallaba, con un costo de precisión de hasta 0.23 puntos porcentuales. La mejora en el límite de retraso fue del 0.89%. Bajo ataques de evasión, el sistema detectó hasta un 67.4% más de flujos que la política estática.",
+        "por_que_importa": "Proporciona garantías teóricas y prácticas para la robustez de los NIDS frente a ataques adversariales, permitiendo una mejor gestión del riesgo y la seguridad en redes.",
+        "tags": [
+          "ciberseguridad",
+          "IA",
+          "NIDS",
+          "calculo de redes",
+          "ataques adversariales",
+          "deteccion de intrusiones"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-17T17:59:58Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.27096v1",
+      "rank": 7,
+      "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+      "authors": [
+        "Giovanni Dettori",
+        "Matteo Boffa",
+        "Danilo Giordano",
+        "Marco Mellia"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27096v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27096v1",
+      "score": 50,
+      "topics": [
+        "vuln & threats",
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🎯 temas: vuln & threats, LLM, AI agents"
+      ],
+      "abstract_en": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects execution traces from both the agent and its environment. We use CyberMaze with DeepSeek V4.1 Flash to generate CTF challenges from 50 vulnerable environments. We then evaluate OpenCode with the same model in controlled scenarios that vary one factor at a time. The agent writes scripts to automate repetitive traversal and exploitation, avoids cycles, and backtracks when a route is blocked. Decoy hosts increase exploration effort, and discovering credentials before the corresponding hosts are reachable can hinder scripted traversal. To test how well the agent combines these capabilities, we select four targets it consistently solves in isolation and embed them in heterogeneous mazes. We add side branches to increase maze size while preserving the original access dependencies. Flag retrieval falls from 12 of 12 runs in isolation to 10 of 12 in 10-host mazes and 4 of 12 in 30-host mazes. Across maze sizes, execution traces show that the agent reaches the flag host in 13 of the 20 failed CTF-maze runs. Success in isolation can therefore overstate how reliably an agent recovers flags across hosts.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "CyberMaze genera automáticamente escenarios de CTF multi-host para evaluar la ciberseguridad de agentes IA.",
+        "problema": "Los benchmarks actuales no evalúan cómo los agentes IA de ciberseguridad exploran y explotan múltiples sistemas interconectados.",
+        "propuesta": "CyberMaze es un framework que automatiza la creación de desafíos CTF multi-host a partir de entornos vulnerables existentes, configurando topologías y dependencias.",
+        "resultados": "Se generaron desafíos a partir de 50 entornos vulnerables. En escenarios multi-host, la recuperación de flags cayó de 12/12 en aislamiento a 10/12 en laberintos de 10 hosts y 4/12 en laberintos de 30 hosts.",
+        "por_que_importa": "Evaluar la capacidad de los agentes IA para operar en entornos complejos y dinámicos es crucial para su despliegue efectivo en ciberseguridad.",
+        "tags": [
+          "ciberseguridad",
+          "IA",
+          "CTF",
+          "evaluación de agentes",
+          "penetration testing"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-17T18:00:08Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.26821v1",
+      "rank": 8,
+      "title": "Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli",
+      "authors": [
+        "Yinshuai Li",
+        "Jinyan Xu",
+        "Liangwei Qiu",
+        "Wei Peng"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26821v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26821v1",
+      "score": 50,
+      "topics": [
+        "cybersecurity",
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🎯 temas: cybersecurity, LLM, AI agents"
+      ],
+      "abstract_en": "Deploying LLM agents for RTL debugging and verification requires diagnosing which reasoning steps succeed and which fail. However, existing benchmarks typically evaluate a single end-to-end outcome per bug, such as patch pass rate, obscuring whether failures stem from fault localization, invariant specification, or test generation. We introduce Triptych, a repository-level benchmark that annotates each of 130 RTL bugs with three linked references, namely its root-cause statements, a violation-detecting assertion, and positive/negative stimuli. The three references validate one another in co-simulation, and each of them scores a separate task on the bug. In these tasks, the agent must localize the bug, write an assertion that detects it, and generate a stimulus that triggers it. In addition, design-comprehension probes on the six processor and SoC designs that contain the bugs show how well agents comprehend the RTL. In total, Triptych comprises 1,300 task instances over 122,888 lines of RTL. Seven LLM agents with repository-navigation tools localize the buggy module with 83.0% F1 on average but the buggy statements with 54.0%. They reach 61.4% on assertion generation and 46.5% on stimulus generation. Per-bug scores of the three tasks correlate weakly, with mean Spearman coefficients between 0.11 and 0.21. Therefore, for each bug, the score of one task is a weak proxy for the others, and Triptych reports all three.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Presentamos Triptych, un benchmark para evaluar la habilidad de los LLMs en la depuración de errores en hardware, desglosando el rendimiento por tarea específica.",
+        "problema": "Los benchmarks actuales evalúan el resultado final de la depuración de errores en hardware (RTL) sin distinguir si el fallo se debe a la localización del error, la especificación de invariantes o la generación de pruebas, lo que oculta el rendimiento real de los LLMs en cada etapa.",
+        "propuesta": "Triptych es un nuevo benchmark que anota 130 errores de RTL con tres referencias interconectadas: la causa raíz, una aserción que detecta la violación y estímulos que activan el error. Cada referencia valida a las otras y permite evaluar por separado tres tareas: localización del error, generación de aserciones y generación de estímulos.",
+        "resultados": "Los LLMs evaluados localizaron el módulo erróneo con un F1 promedio del 83.0%, pero las sentencias específicas con solo el 54.0%. Generaron aserciones con un 61.4% y estímulos con un 46.5%. Las puntuaciones de las tres tareas por error mostraron una correlación débil (coeficientes de Spearman entre 0.11 y 0.21).",
+        "por_que_importa": "Permite una evaluación más granular y precisa del rendimiento de los LLMs en la depuración de hardware, identificando fortalezas y debilidades específicas para mejorar su aplicación práctica en la verificación de diseños de circuitos integrados.",
+        "tags": [
+          "LLMs",
+          "Depuración de Hardware",
+          "Verificación RTL",
+          "Benchmarks",
+          "Inteligencia Artificial"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-17T18:00:34Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.26190",
+      "rank": 1,
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "authors": [
+        "Seohyun Lee",
+        "Dohwan Ko",
+        "Jihwan Park",
+        "Jinyoung Park"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26190",
+      "pdf_url": "https://arxiv.org/pdf/2612.26190",
+      "score": 80,
+      "topics": [
+        "anomaly detection",
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+5)",
+        "🎯 temas: anomaly detection, LLM, AI agents"
+      ],
+      "abstract_en": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate video annotation using LLM-based agents, but typically rely on pre-collected video pools and fixed annotation policies for quality control rather than feedback from the target VideoLLM. To address these limitations, we propose VideoFoundry, a self-evolving agentic data engine that jointly automates video collection and annotation to construct domain-relevant training data for a target benchmark with minimal human intervention. VideoFoundry comprises a video collector that retrieves videos from YouTube using benchmark descriptions and a video annotator that generates annotations for the collected videos. The collector iteratively refines search queries based on verifier feedback, while the annotator refines annotation policies based on verifier assessments of the target VideoLLM's performance. Experiments with two backbone VideoLLMs on six benchmarks covering diverse domains, including robotics, medical applications, and video anomaly detection, demonstrate that VideoFoundry substantially improves target VideoLLM performance over agentic pipelines that rely on fixed annotation policies or pre-collected videos. Moreover, VideoFoundry outperforms human annotation by 10.9% while being 10.3x cheaper and 6.9x faster. Our code is available at https://mlv.kaist.ac.kr/VideoFoundry/.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "VideoFoundry automatiza la creación de datos de video para entrenar modelos, superando la anotación humana en eficiencia y coste.",
+        "problema": "Entrenar modelos de video requiere grandes cantidades de datos anotados, cuya creación manual es costosa y lenta. Los métodos actuales de anotación automática no se adaptan bien a las necesidades específicas de cada modelo.",
+        "propuesta": "VideoFoundry es un motor de datos agentico que recopila y anota videos de forma autónoma. Utiliza agentes que refinan las búsquedas de videos y las políticas de anotación basándose en el rendimiento del modelo de video objetivo, permitiendo una adaptación continua.",
+        "resultados": "VideoFoundry mejora significativamente el rendimiento de modelos de video en diversos dominios. Supera a la anotación humana en un 10.9%, siendo 10.3 veces más barato y 6.9 veces más rápido.",
+        "por_que_importa": "Permite crear datos de entrenamiento de alta calidad para modelos de video de forma escalable y económica, acelerando la investigación y el desarrollo en aplicaciones de video como robótica o detección de anomalías.",
+        "tags": [
+          "IA",
+          "video",
+          "anotacion de datos",
+          "aprendizaje automatico",
+          "ciberseguridad",
+          "automatizacion"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-17T18:00:43Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.26213",
+      "rank": 2,
+      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+      "authors": [
+        "Annah Augier",
+        "Arthur Chevalier",
+        "Benjamin Rey",
+        "Tony Tung"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26213",
+      "pdf_url": "https://arxiv.org/pdf/2612.26213",
+      "score": 76,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+7)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security breaches at machine speed, making maintenance challenging. Existing solutions rely on observability and are reactive. They detect incidents only after they happen. World models let physical AI predict consequences of actions, in the real world (e.g., robotics and self-driving cars). In the cloud, we model system load, API calls and telemetry as a dynamical system. We present two DWMs: (1) cloud-1, a latent predictive model, designed to learn how an environment responds to users and agents, predicts events ahead of time to prevent incidents and maintain systems in a healthy state. (2) cloud-g, a diffusion model that generates realistic cloud scenarios and serves as a simulator. We evaluate them, in a first study, on scenario workloads run on real infrastructure, always on environments or sessions unseen in training. Both DWMs, with 1.3M and 8.0M parameters respectively, outperform 29 forecasting models run in more than 50 configurations, including state-of-the-art time-series foundation models (up to 2.5B parameters) given covariates and fine-tuned when possible. The specificity of infrastructure data makes this problem uncharted. DWMs are paving the way with next-gen intelligence to provide foresight to clouds.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Modelos de Mundo Digital (DWMs) aprenden la 'física' de la nube para predecir fallos antes de que ocurran.",
+        "problema": "La infraestructura en la nube sufre caídas costosas y los agentes de IA aumentan los fallos y brechas de seguridad, superando las soluciones reactivas actuales.",
+        "propuesta": "Se proponen dos Modelos de Mundo Digital (DWMs): cloud-1 (modelo predictivo latente) y cloud-g (modelo de difusión para simulación), que modelan la carga del sistema, llamadas API y telemetría como un sistema dinámico.",
+        "resultados": "Ambos DWMs (1.3M y 8.0M parámetros) superan a 29 modelos de pronóstico (incluyendo modelos fundacionales de series temporales de hasta 2.5B parámetros) en escenarios no vistos previamente.",
+        "por_que_importa": "Permiten a la inteligencia artificial predecir y prevenir incidentes en la nube, mejorando la fiabilidad y seguridad de la infraestructura crítica.",
+        "tags": [
+          "nube",
+          "IA",
+          "predicción",
+          "ciberseguridad",
+          "infraestructura",
+          "modelos de mundo"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-17T18:00:53Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.26075",
+      "rank": 3,
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "authors": [
+        "Junwei Chen",
+        "Jinrui Zhang",
+        "Zhiyuan Qi",
+        "Lei Zhang"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26075",
+      "pdf_url": "https://arxiv.org/pdf/2612.26075",
+      "score": 64,
+      "topics": [
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+7)",
+        "🎯 temas: LLM"
+      ],
+      "abstract_en": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue and uncover an intrinsic conflict between past and present: retaining visual history improves long-term recall but interferes with real-time perception. Through systematic analysis, we find that compact clip captions effectively distill past event semantics without diluting attention, while raw recent frames preserve fine-grained visual cues for present perception. Such complementary input representations naturally provide two orthogonal sources of privileged information for self-improvement. To harmonize past and present, we introduce StreamDuo, a complementary on-policy self-distillation framework for streaming video understanding. Specifically, StreamDuo constructs two views of privileged information: a History teacher conditioned on compact semantic captions for explicit past recall, and a Realtime teacher conditioned on recent frames for focused present perception. We then distill their specialized guidance into a unified student via evidence-based routing. Experiments demonstrate that StreamDuo substantially outperforms state-of-the-art recent-frame baselines, streaming memory models, and online video agents on OVO-Bench and StreamingBench.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Mejora la comprensión de video en streaming combinando memoria pasada y percepción en tiempo real de forma eficiente.",
+        "problema": "Los modelos de lenguaje multimodales para video en streaming tienen dificultades para equilibrar la retención de información histórica con la percepción precisa de eventos recientes bajo un presupuesto de memoria limitado.",
+        "propuesta": "StreamDuo, un marco de auto-destilación on-policy que utiliza dos 'profesores': uno para la memoria histórica (basado en resúmenes de clips) y otro para la percepción en tiempo real (basado en fotogramas recientes), destilando su conocimiento en un único modelo 'estudiante'.",
+        "resultados": "StreamDuo supera significativamente a los modelos de referencia de fotogramas recientes, modelos de memoria en streaming y agentes de video online en los benchmarks OVO-Bench y StreamingBench.",
+        "por_que_importa": "Ofrece una solución más eficiente y efectiva para la comprensión de video en tiempo real, crucial para aplicaciones como la vigilancia, la moderación de contenido y la asistencia interactiva.",
+        "tags": [
+          "video streaming",
+          "multimodal AI",
+          "memory systems",
+          "self-distillation",
+          "real-time perception"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-17T18:01:02Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.25663",
+      "rank": 4,
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "authors": [
+        "Chengzhi Liu",
+        "Zhuo Liu",
+        "Yichen Guo",
+        "Yanqing Liu"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.25663",
+      "pdf_url": "https://arxiv.org/pdf/2612.25663",
+      "score": 62,
+      "topics": [
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+5)",
+        "🎯 temas: LLM"
+      ],
+      "abstract_en": "Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent RSI must balance multiple competing objectives, including task utility, safety, token consumption, and tool-call cost. This raises two fundamental questions: (1) Can existing Agent RSI identify the right optimization direction? (2) Once the direction is identified, can it effectively modify the harness to achieve reliable multi-objective gains? To address these questions, we propose \\textbf{NavRSI}, a closed-loop framework for multi-objective Agent RSI. The framework uses the evolving Pareto frontier to dynamically guide search, improving underperforming objectives while exploring under-covered trade-off regions. We further introduce \\textbf{NavSkill}, a lightweight, evolving skill base that distills per-objective experience from previous successes and failures to guide targeted hook modifications while preserving previous gains. Experiments across four agent benchmarks and five backbone models under matched optimization token budgets demonstrate that our approach outperforms representative baselines in both best-harness overall score and Pareto frontier hypervolume, while exhibiting strong cross-benchmark generalization and robustness to alternative proposers and agent harnesses.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "NavRSI optimiza agentes LLM para mejorar tareas, seguridad y eficiencia sin reentrenar modelos, usando un enfoque de bucle cerrado.",
+        "problema": "La mejora recursiva de agentes LLM (RSI) enfrenta el desafío de equilibrar múltiples objetivos contrapuestos como utilidad, seguridad y coste, y las técnicas actuales luchan por identificar la dirección de optimización correcta y modificar el 'harness' (la estructura que rodea al modelo) de forma efectiva para lograr mejoras fiables en todos los frentes.",
+        "propuesta": "Se propone NavRSI, un marco de bucle cerrado para RSI multi-objetivo que utiliza la frontera de Pareto evolutiva para guiar dinámicamente la búsqueda de optimización. También introduce NavSkill, una base de habilidades evolutiva que destila la experiencia para guiar modificaciones específicas del 'harness' preservando mejoras previas.",
+        "resultados": "NavRSI supera a los métodos de referencia en puntuación general del 'harness' y en el hipervolumen de la frontera de Pareto en cuatro benchmarks de agentes y cinco modelos base, mostrando además buena generalización y robustez.",
+        "por_que_importa": "Permite mejorar de forma continua y eficiente las capacidades de los agentes LLM en múltiples dimensiones (rendimiento, seguridad, coste) sin necesidad de costosos reentrenamientos, lo que es crucial para su despliegue práctico y escalabilidad.",
+        "tags": [
+          "LLM",
+          "Agentes IA",
+          "Optimización",
+          "Ciberseguridad",
+          "Eficiencia"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-17T18:01:12Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.21936",
+      "rank": 5,
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "authors": [
+        "Chaozhuo Li",
+        "Xin Yao",
+        "Yuhui Wang",
+        "Zihao Xiao"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.21936",
+      "pdf_url": "https://arxiv.org/pdf/2612.21936",
+      "score": 61,
+      "topics": [
+        "vuln & threats",
+        "compliance & audit",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: vuln & threats, compliance & audit, adversarial ML"
+      ],
+      "abstract_en": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize \\textbf{machine-centric safety}, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward \\textbf{human-centric safety}, which focuses on whether robotic behaviors cause real-world harm to humans and other stakeholders. Building on this, we propose \\textbf{Embodied-SafeWorld}, a comprehensive benchmark for human-centric safety in embodied AI. Embodied-SafeWorld first introduces a hazardous world generation pipeline that derives hazard mechanisms from broad safety concepts and leverages them to synthesize diverse hazardous scenarios. Based on this, we construct \\textbf{ESW-Vista} for behavior generation and \\textbf{ESW-Arena} for simulated execution, comprising 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module further explores model-specific vulnerabilities through feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Presentamos Embodied-SafeWorld, un benchmark para evaluar la seguridad de la IA en robots que interactúan con humanos, yendo más allá de la seguridad física.",
+        "problema": "Las evaluaciones de seguridad actuales en IA para robots se centran en la seguridad de la máquina (movimiento, restricciones físicas) y no en si el robot causa daño real a los humanos, lo cual depende de la tarea y el entorno.",
+        "propuesta": "Se propone Embodied-SafeWorld, un benchmark que introduce la seguridad centrada en el humano. Incluye un generador de mundos peligrosos, 21.6K tareas peligrosas y seguras en 9 categorías de riesgo y 6 dimensiones, y un módulo de 'red teaming' para encontrar vulnerabilidades específicas del modelo.",
+        "resultados": "La evaluación de 23 modelos de 4 familias reveló deficiencias generalizadas en seguridad centrada en el humano.",
+        "por_que_importa": "Es crucial para el despliegue seguro de robots en el mundo real, asegurando que no solo sean físicamente seguros, sino que también eviten causar daño a las personas y otros actores.",
+        "tags": [
+          "IA para robots",
+          "Seguridad",
+          "Benchmark",
+          "Interacción humano-robot",
+          "Ciberseguridad"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-17T18:01:21Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.26255",
+      "rank": 6,
+      "title": "JevAgent: Bringing Decision Models into Agent Systems",
+      "authors": [
+        "Tao Zhang",
+        "Ziqi Zhang",
+        "Zongyang Ma",
+        "Kang Rong"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26255",
+      "pdf_url": "https://arxiv.org/pdf/2612.26255",
+      "score": 59,
+      "topics": [
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+2)",
+        "🎯 temas: LLM"
+      ],
+      "abstract_en": "Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks that demand rapid responses. To investigate whether agents can respond quickly while performing long-horizon tasks effectively, we propose JevAgent, which for the first time introduces Jev to select the next action in an interactive environment through a single forward pass, emulating System 1 decision-making. We first build Jev by replacing the vocabulary prediction head of a pretrained Vision-Language Model with a linear decision head. Then the Jev model is fine-tuned on general vision-language understanding tasks to develop preliminary decision-making capabilities, and further trained on single step decisions from expert trajectories to adapt interactive tasks. Finally, reinforcement learning is applied using task-level rewards to improve long-horizon sequential action selection, with importance sampling over decision steps to reduce the computational cost of policy updates. Extensive experiments show that JevAgent ranks first in four of the six BALROG games, and also outperforms leading mobile GUI agents in step accuracy on AndroidControl and task success rate on AndroidWorld. These results highlight the potential of Jev-based agent systems for interactive tasks.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "JevAgent acelera la toma de decisiones en agentes IA para tareas complejas, emulando el pensamiento rápido humano.",
+        "problema": "Los agentes IA actuales son lentos para tomar decisiones en tareas de largo alcance debido a su proceso secuencial de generación de pensamiento, lo que limita su uso en aplicaciones que requieren respuestas rápidas.",
+        "propuesta": "Se propone JevAgent, que utiliza un modelo Jev (basado en un modelo Visión-Lenguaje preentrenado) para seleccionar la próxima acción en una sola pasada (emulando el 'Sistema 1'), mejorando la velocidad de respuesta.",
+        "resultados": "JevAgent lidera en 4 de 6 juegos BALROG, supera a otros agentes en precisión en AndroidControl y en tasa de éxito en AndroidWorld.",
+        "por_que_importa": "Permite el desarrollo de agentes IA más rápidos y eficientes, capaces de manejar tareas interactivas complejas en tiempo real, abriendo puertas a nuevas aplicaciones.",
+        "tags": [
+          "agentes IA",
+          "toma de decisiones",
+          "velocidad",
+          "visión-lenguaje",
+          "interacción"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-17T18:01:31Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.26079",
+      "rank": 7,
+      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "authors": [
+        "Tongxu Luo",
+        "Jiaxi Bi",
+        "Zilong Huang",
+        "Yuxuan Cheng"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26079",
+      "pdf_url": "https://arxiv.org/pdf/2612.26079",
+      "score": 57,
+      "topics": [
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🎯 temas: AI agents"
+      ],
+      "abstract_en": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and robot embodiments, leaving basic action abilities largely undiagnosed. Grounded in early-childhood play, we separate Information Use -- recognizing visible properties (L1: Perception) and executing precise movements (L2: Control) -- from Information Acquisition -- uncovering hidden states (L3: Exploration) and inferring reusable rules from feedback (L4: Induction). We operationalize this taxonomy in Toy Challenge, 107 interactive tasks derived from real children's toys under pure visual feedback with zero textual state or reward hints. Evaluating 10 frontier models across 22 reasoning configurations initially looks strong on static cues, yet collapses once active discovery is required: even GPT-6.2 Astra drops from 100.0% on L1 to 60.5% on L4, while six of ten models score below 15% on L4. Moreover, scaling test-time reasoning improves Information Use far more than Information Acquisition, and solved L4 tasks remain fragile across identical repeats. Together, these results pinpoint closing the perception-action loop as the central bottleneck -- frontier agents reason strongly over given scenes, yet still struggle to seek missing evidence, verify physical outcomes, and adapt reliably from feedback.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Los agentes de IA avanzados fallan en tareas físicas básicas que los niños dominan, evidenciando un cuello de botella en la percepción-acción.",
+        "problema": "Los benchmarks actuales no evalúan adecuadamente las habilidades de acción básicas de los agentes de IA, ya que mezclan la manipulación con el conocimiento del dominio o la planificación a largo plazo, impidiendo diagnosticar fallos en acciones simples.",
+        "propuesta": "Se introduce Toy Challenge, un conjunto de 107 tareas interactivas basadas en juguetes infantiles, que separan la percepción (L1), el control (L2), la exploración (L3) y la inducción (L4) para evaluar habilidades de acción básicas bajo retroalimentación visual pura.",
+        "resultados": "Los modelos de IA de vanguardia, incluso GPT-6.2 Astra, muestran un rendimiento drástico al pasar de la percepción (100% en L1) a la inducción (60.5% en L4). Seis de diez modelos obtienen menos del 15% en L4, y la mejora en la adquisición de información es menor que en el uso de información.",
+        "por_que_importa": "Cerrar el bucle percepción-acción es crucial para que los agentes de IA puedan buscar evidencia, verificar resultados físicos y adaptarse de manera fiable, habilidades esenciales para interacciones físicas seguras y efectivas en el mundo real.",
+        "tags": [
+          "IA",
+          "Agentes Inteligentes",
+          "Robótica",
+          "Visión por Computadora",
+          "Aprendizaje por Refuerzo",
+          "Ciberseguridad"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-17T18:01:41Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.26601",
+      "rank": 8,
+      "title": "Implicit Neural Tokenizers",
+      "authors": [
+        "Benjamin Minixhofer",
+        "Clara Meister",
+        "Omer Goldman",
+        "Anna Korhonen"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26601",
+      "pdf_url": "https://arxiv.org/pdf/2612.26601",
+      "score": 57,
+      "topics": [
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🎯 temas: LLM"
+      ],
+      "abstract_en": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture of existing subword LLMs and can act as a trainable drop-in replacement for their tokenizer. We find that end-to-end training of the tokenizer via reinforcement learning from a language modelling loss can mitigate many of the problems that arise from fixed subword tokenization. In particular, adapting the subword tokenizer of existing language models yields improvements on character understanding, long context, maths, and coding tasks when the original tokenizer is suboptimal for the domain. INTs can also subsume manual tokenizer transfer, as popularly used to improve on the LLM efficiency-capabilities Pareto front for a particular domain, by instead training the tokenizer with a combination of a language modelling loss and a compression reward. Overall, INTs provide an alternative to latent tokenization that retains the well-established advantages of subword-level LLMs in architectural homogeneity, scalability and efficiency, while nevertheless being fully neural, end-to-end trainable systems from bytes to bytes.",
+      "abstract_full": true,
+      "summary_es": null
+    }
+  ],
+  "generated_at": "2026-12-17T18:01:49Z"
+}
