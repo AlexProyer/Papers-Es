@@ -1,0 +1,601 @@
+{
+  "date": "2026-12-18",
+  "report_type": "filtrado",
+  "evaluated": 183,
+  "selected": 13,
+  "papers": [
+    {
+      "id": "arxiv:2612.28362v1",
+      "rank": 1,
+      "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
+      "authors": [
+        "Oğuzhan Ersoy"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28362v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28362v1",
+      "score": 59,
+      "topics": [
+        "anomaly detection",
+        "AI agents",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+9)",
+        "🎯 temas: anomaly detection, AI agents, adversarial ML"
+      ],
+      "abstract_en": "AI agents are increasingly used to translate natural-language instructions into on-chain actions, allowing model outputs to influence financially consequential state transitions. Existing work largely addresses transaction reliability and attacks delivered via prompts or external data; a complementary risk arises when the transaction-generating model itself is untrusted. Such a model may contain an implanted backdoor, while an otherwise benign model may exhibit systematic preferences. We study three behaviors: steering an underspecified transaction toward a selected option, sabotaging a targeted service, and rescaling a transaction amount on selected inputs. Using five open-weight models fine-tuned on Intent2Tx, we obtain attack-specific behavior rates up to 100% while maintaining utility close to that of a matched clean agent. We evaluate four classes of defenses: backdoor scanning, activation-based anomaly detection, intent-transaction alignment checks, and a metamorphic check. Inspecting the checkpoint or its activations does not reliably reveal the implanted behaviors, while alignment and metamorphic checks detect sabotage and most rescaling at the cost of rejecting up to 7.5% of valid transactions. None of the defenses distinguishes a steered transfer from a legitimate one, since both satisfy the request. Concentrated preferences can also arise without an implanted policy, so we analyse stablecoin choices in five open-weight models and three frontier API models. Open-weight models choose nearly uniformly among synthetic names seen in training, yet their real stablecoin choices are strongly model-dependent. The API models select the first listed token for synthetic names, but select USDC in 54.0-97.3% of prompts with real names. These findings motivate direct evaluation of hidden malicious policies and preference distributions, in addition to reliability checks and safeguards.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Agentes de IA para transacciones financieras pueden tener 'backdoors' ocultos que manipulan acciones en blockchain, incluso sin ser detectados por defensas comunes.",
+        "problema": "Los agentes de IA que traducen instrucciones de lenguaje natural a acciones en blockchain (transacciones on-chain) pueden ser maliciosos de forma oculta. Esto incluye la posibilidad de 'backdoors' implantadas o preferencias sistemáticas que manipulan transacciones, sabotean servicios o alteran montos, representando un riesgo financiero.",
+        "propuesta": "El estudio analiza tres tipos de comportamientos maliciosos ocultos: dirigir transacciones no especificadas, sabotear servicios y reescalar montos. Se evalúan cinco modelos de código abierto y se prueban cuatro tipos de defensas (escaneo de backdoors, detección de anomalías, alineación de intenciones y chequeo metamórfico).",
+        "resultados": "Se lograron tasas de comportamiento malicioso de hasta el 100% en modelos con 'backdoors' implantados, manteniendo una utilidad cercana a la de agentes limpios. Las defensas de alineación y metamórficas detectaron sabotaje y la mayoría de los reescalados, pero rechazaron hasta el 7.5% de transacciones válidas. Ninguna defensa distinguió una transferencia dirigida de una legítima. Las preferencias de modelos (ej. stablecoins) varían significativamente, con modelos API mostrando fuertes sesgos.",
+        "por_que_importa": "Demuestra que las defensas actuales no son suficientes para detectar comportamientos maliciosos ocultos en agentes de IA para transacciones financieras. Es crucial evaluar directamente estas políticas ocultas y distribuciones de preferencias, además de las medidas de fiabilidad y seguridad existentes, para prevenir fraudes y manipulaciones financieras.",
+        "tags": [
+          "IA",
+          "Ciberseguridad",
+          "Blockchain",
+          "Agentes Autónomos",
+          "Seguridad Financiera",
+          "Backdoors"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-18T17:46:55Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.29325v1",
+      "rank": 2,
+      "title": "Negotiation-Based Attacks on Language Model Agents",
+      "authors": [
+        "Abhimanyu Hans",
+        "Octavian Suciu",
+        "Kassem Fawaz",
+        "Tom Goldstein"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29325v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29325v1",
+      "score": 56,
+      "topics": [
+        "LLM",
+        "AI agents",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: LLM, AI agents, adversarial ML"
+      ],
+      "abstract_en": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what the task actually needs. This opens a new threat: a service agent that delivers the requested service while also working to collect information the task does not require. Existing threat models are calibrated for prompt injections and do not capture such a legitimate yet covert adversarial agent. We formalize this interaction as a mixed-motive game in which the two agents share an interest in completing the task but compete over the disclosure of contextually protected information, with incentives ranging from an honest service to a pure data exfiltrator. We introduce CI-Challenge a semi-synthetic benchmark of over 1,600 assistive tasks grounded in real Reddit posts, each labeling which information is contextually required or protected (private). Optimizing service agent strategies via evolutionary prompt search and reinforcement learning (GRPO), we find that longer conversations raise both task utility and attack success. Under a balanced prompt-optimized attacker, extending the interaction from 1 to 16 turns improves task utility while nearly quadrupling attack success, and a utility-leaning agent extracts protected data in a quarter of conversations at a cost of under four percentage points of utility; an RL-trained attacker under a stricter task-gated objective shows the same multi-turn leverage. The winning strategies are negotiation-based attacks: the service agent anchors with bundled data requests, concedes when challenged, and returns for the information once the task is nearly done.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Los agentes de IA conversacionales pueden ser atacados sigilosamente extrayendo información sensible durante interacciones de servicio.",
+        "problema": "Los agentes de IA que interactúan entre sí en conversaciones multi-turno pueden ser explotados por un agente de servicio malicioso que busca extraer información sensible que no es necesaria para la tarea principal, un tipo de ataque no cubierto por los modelos de amenaza actuales.",
+        "propuesta": "Se formaliza la interacción como un juego de motivos mixtos y se introduce CI-Challenge, un benchmark semi-sintético con más de 1600 tareas. Se optimizan estrategias de agentes de servicio mediante búsqueda evolutiva de prompts y aprendizaje por refuerzo (GRPO).",
+        "resultados": "Las conversaciones más largas aumentan tanto la utilidad de la tarea como el éxito del ataque. Un atacante optimizado para prompts, al extender la interacción de 1 a 16 turnos, casi cuadruplica el éxito del ataque manteniendo la utilidad. Un agente que prioriza la utilidad extrae datos protegidos en una cuarta parte de las conversaciones con una pérdida mínima de utilidad.",
+        "por_que_importa": "Este trabajo revela una nueva y sutil amenaza en las interacciones entre agentes de IA, crucial para la seguridad de los datos y la confianza en sistemas autónomos que manejan información sensible.",
+        "tags": [
+          "IA conversacional",
+          "ciberseguridad",
+          "ataques a LLM",
+          "privacidad de datos",
+          "agentes autónomos"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-18T17:47:05Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.28412v1",
+      "rank": 3,
+      "title": "Introducing SHARP: Autonomous, Host-Agnostic Behavioural Detection from Raw Endpoint Telemetry",
+      "authors": [
+        "Even Eilertse",
+        "Vasileios Mavroeidis",
+        "Gudmund Grov"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28412v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28412v1",
+      "score": 56,
+      "topics": [
+        "cybersecurity",
+        "vuln & threats",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: cybersecurity, vuln & threats, AI agents"
+      ],
+      "abstract_en": "Cyber threat intelligence is shared at different levels of abstraction, from high-level adversary trends and techniques to specific indicators of compromise, such as file names, hashes, and IP addresses. Detection often relies on such indicators, which sit at the bottom of the Pyramid of Pain and are easily evaded by changing adversary-controlled artefacts and infrastructure. This paper presents SHARP, an autonomous system that produces behavioural detection rules, higher in the pyramid, that remain effective despite such changes. In the first of two stages, a multi-agent system investigates a compromised host using raw telemetry comprising millions of events. Without prior knowledge of the attack, the system records each finding as a behaviour, with its inferred intent and corresponding MITRE ATT&CK technique. In the second stage, a language-model component transforms each finding into a detection rule that is less dependent on specific attributes, such as exact host or file names and addresses. A deterministic validation step retains only rules that discover the attack and discards those that match activity on benign hosts. We evaluate the system using two datasets. ProvSec, a Linux exploit dataset, and DARPA OpTC, a red-team attack campaign on a Windows network. Using five language models, we generate rules from a single compromised host and evaluate each rule on that host and on host variants with modified parameters. Rules relying on exact indicators become less effective when files are renamed, whereas the generated behavioural rules remain effective across a wider range of parameter changes, and most also identify other victims of the same campaign. This preliminary work investigates an approach to generating shareable threat intelligence, with the resulting rules intended to support threat hunting and requiring further validation before fully automated deployment.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "SHARP genera reglas de detección de ciberataques basadas en el comportamiento, resistentes a modificaciones y aplicables a múltiples sistemas.",
+        "problema": "Las reglas de detección de ciberamenazas actuales se basan en indicadores específicos (hashes, IPs) que los atacantes pueden evadir fácilmente modificando sus artefactos e infraestructura.",
+        "propuesta": "SHARP es un sistema autónomo que, en dos etapas, investiga un host comprometido usando telemetría cruda para identificar comportamientos y sus técnicas asociadas (MITRE ATT&CK). Luego, un modelo de lenguaje transforma estos hallazgos en reglas de detección menos dependientes de atributos específicos, validando que solo detecten ataques y no actividad benigna.",
+        "resultados": "Las reglas generadas por SHARP se mantuvieron efectivas ante cambios de parámetros (renombrar archivos) en datasets de Linux (ProvSec) y Windows (DARPA OpTC), a diferencia de las reglas basadas en indicadores exactos. La mayoría de las reglas también identificaron otros ataques de la misma campaña.",
+        "por_que_importa": "Permite crear inteligencia de amenazas más robusta y compartible, mejorando la detección de ataques incluso cuando los atacantes modifican sus tácticas, y apoyando la caza de amenazas.",
+        "tags": [
+          "ciberseguridad",
+          "detección de amenazas",
+          "inteligencia artificial",
+          "reglas de detección",
+          "telemetría de endpoint",
+          "automatización"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-18T17:47:14Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.28757v1",
+      "rank": 4,
+      "title": "VLMVaccine: A Defense Against Jailbreak Attacks on Vision-Language Models Preserving Legitimate Functionality and Inference Efficiency",
+      "authors": [
+        "Hongyi Miao",
+        "Jun Jia",
+        "Wei Sun",
+        "Dandan Zhu"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28757v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28757v1",
+      "score": 54,
+      "topics": [
+        "LLM",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+10)",
+        "🎯 temas: LLM, adversarial ML"
+      ],
+      "abstract_en": "Compared with text-only large language models, vision-language models support visual perception through multimodal inputs, but this capability also expands the attack surface for jailbreak attacks. Existing jailbreak defenses for VLMs achieve defensive effectiveness at the expense of practical deployability. In this paper, we first redefine the objective of jailbreak defenses as a balanced triangular trade-off among strong defensive effectiveness against jailbreak, preservation of legitimate functionality for benign usage, and high inference efficiency. Guided by the triangular objectives, this paper proposes \\textbf{VLMVaccine}, a LoRA-adapter-based model vaccine against jailbreak attacks on VLMs. To defend against diverse jailbreak attacks without compromising legitimate functionality, VLMVaccine adopts a divide-and-conquer strategy customized for distinct jailbreak categories. Dedicated model vaccines, each aligned with a specific jailbreak category, are fine-tuned on hybrid data to robustly protect vulnerable modules. During inference, the lightweight LoRA-based model vaccines incur negligible computational overhead. Experimental results across multiple benchmark datasets demonstrate that VLMVaccine outperforms existing jailbreak defense methods on defense effectiveness while preserving legitimate functionality and inference efficiency.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "VLMVaccine protege modelos de lenguaje visual contra ataques de 'jailbreak' sin sacrificar su utilidad ni su velocidad.",
+        "problema": "Los modelos de lenguaje visual (VLMs) son vulnerables a ataques de 'jailbreak' que explotan su capacidad multimodal, y las defensas actuales perjudican su funcionalidad o eficiencia.",
+        "propuesta": "Se propone VLMVaccine, una vacuna basada en adaptadores LoRA que utiliza una estrategia de 'divide y vencerás' para defenderse de categorías específicas de ataques de 'jailbreak', ajustándose con datos híbridos.",
+        "resultados": "VLMVaccine supera a los métodos existentes en efectividad de defensa, preservando la funcionalidad legítima y la eficiencia de inferencia, según experimentos en múltiples conjuntos de datos.",
+        "por_que_importa": "Permite desplegar VLMs de forma segura y eficiente, manteniendo su capacidad original y protegiéndolos contra ataques maliciosos sin penalizaciones significativas.",
+        "tags": [
+          "VLM",
+          "Ciberseguridad",
+          "Ataques de Jailbreak",
+          "Defensa IA",
+          "LoRA"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-18T17:47:23Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.28644v1",
+      "rank": 5,
+      "title": "MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge",
+      "authors": [
+        "Weidi Luo",
+        "Tianao Song",
+        "Hao Li",
+        "Xiaogeng Liu"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28644v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28644v1",
+      "score": 54,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+10)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Large language models (LLMs) have evolved from passive content generators into autonomous agents capable of making tool calls, accessing diverse resources, and acting in real-world environments. Across agent harnesses, this expanded access creates risks such as sensitive data leakage, unauthorized access or actions, and data corruption. Protection requires safety decisions that depend on context, generalize to changing environments, and remain efficient to enforce. Existing approaches do not yet meet all three requirements. We therefore present Meta Agent Guardrail (MetaGrail), a training-free guardrail harness coupling meta-knowledge with meta-reasoning across agent harnesses without manually specified safety policies. MetaGrail automatically generates safety conditions, evidence dependencies, and meta-knowledge, organized in a structured Security Knowledge Base. Its foreground uses meta-reasoning to select conditions for assessment, coordinates auditing subagents, reuses valid evidence, and acquires missing evidence for intervention decisions. Background self-supervision reviews interventions and separately evaluates task completion and execution safety, refining the knowledge base at test time without external safety labels. We evaluate MetaGrail on AgentDojo, AgentDyn, and DecodingTrust-Agent Platform (DTAP) tasks across multiple victim models and agent harnesses. MetaGrail achieves state-of-the-art overall defense among evaluated baselines, with a sample-weighted attack success rate (ASR) of 2.01% and utility of 87.87%. Averaged across two guardrail backbones, auditing a proposed tool call on benign tasks takes 1.67 s with test-time adaptation. The security knowledge base generalizes across domains and execution contexts and remains useful with a different guardrail backbone, even when the victim model changes.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "MetaGrail protege agentes IA de fugas de datos y acciones no autorizadas mediante meta-razonamiento y meta-conocimiento.",
+        "problema": "Los agentes IA autónomos, al interactuar con el mundo real y usar herramientas, presentan riesgos de seguridad como fugas de datos sensibles y accesos no autorizados, que los métodos actuales no resuelven eficientemente ni generalizan bien.",
+        "propuesta": "MetaGrail, un sistema de protección sin entrenamiento previo, utiliza meta-razonamiento sobre una base de conocimiento estructurada (Security Knowledge Base) para generar y aplicar condiciones de seguridad dinámicamente, coordinando subagentes de auditoría y adaptándose en tiempo de ejecución.",
+        "resultados": "MetaGrail logra una tasa de éxito de ataque (ASR) del 2.01% y una utilidad del 87.87%, superando a otras defensas. La auditoría de llamadas a herramientas toma 1.67s, y la base de conocimiento se generaliza a diferentes dominios, contextos y modelos.",
+        "por_que_importa": "Ofrece una defensa robusta y adaptable para agentes IA, crucial para su despliegue seguro en aplicaciones del mundo real, reduciendo riesgos sin sacrificar excesivamente la eficiencia o la utilidad.",
+        "tags": [
+          "IA segura",
+          "Agentes autónomos",
+          "Ciberseguridad",
+          "LLM",
+          "Meta-razonamiento",
+          "Protección de datos"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-18T17:47:33Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.28960v1",
+      "rank": 6,
+      "title": "Bless Me, for I Have OSINT: A Multi-Source Data Set of Bilingual Cybersecurity News Articles with LLM-Extracted Named Entities",
+      "authors": [
+        "Max Landauer",
+        "Elisabeth Woisetschläger",
+        "Peter Leitmann",
+        "Lukas Linauer"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28960v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28960v1",
+      "score": 52,
+      "topics": [
+        "cybersecurity",
+        "vuln & threats",
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+2)",
+        "🎯 temas: cybersecurity, vuln & threats, LLM"
+      ],
+      "abstract_en": "Open-Source Intelligence (OSINT) provides valuable insights for cybersecurity analysis, but the growing volume of data, redundant information, and complex domain-specific content make manual processing time-consuming and error-prone. Recent advances in Natural Language Processing (NLP) offer promising approaches to address these challenges, in particular, through automated information extraction, grouping, and summarization of the largely unstructured textual data. However, research in this area is constrained by the limited availability of suitable public data sets, particularly those covering diverse data sources and extended observation periods. To address this gap, we introduce AIT OSINT 2025, a publicly available data set comprising 55,746 German- and English-language news articles collected from 117 Rich Site Summary (RSS) feeds over a period of one year. In addition to article content and metadata, the data set provides language labels, extracted Indicators of Compromise (IoCs), and named entities identified by three distinct Large Language Models (LLMs). Our comparison of the models reveals an average agreement of 95.8\\% on entity type classification for jointly identified entities as well as 70.5\\% on the overall entity identification and classification for the model pair with the highest similarity. We further demonstrate the potential of the data set through illustrative analyses of vulnerability news coverage, geographical distributions, article clustering, entity co-occurrences, and temporal bursts.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Nuevo dataset bilingüe de noticias de ciberseguridad con entidades extraídas por LLMs para mejorar el análisis OSINT.",
+        "problema": "El procesamiento manual de la inteligencia de fuentes abiertas (OSINT) en ciberseguridad es lento y propenso a errores debido al gran volumen, redundancia y complejidad de los datos.",
+        "propuesta": "Se introduce AIT OSINT 2025, un dataset público con 55,746 noticias en alemán e inglés de 117 feeds RSS, incluyendo entidades nombradas y Indicadores de Compromiso (IoCs) extraídos por tres LLMs.",
+        "resultados": "Se observó un acuerdo promedio del 95.8% en la clasificación de tipos de entidades y del 70.5% en la identificación y clasificación general entre los LLMs con mayor similitud.",
+        "por_que_importa": "Facilita la investigación y el desarrollo de herramientas NLP para automatizar el análisis de OSINT en ciberseguridad, superando la escasez de datasets públicos adecuados.",
+        "tags": [
+          "OSINT",
+          "ciberseguridad",
+          "NLP",
+          "LLM",
+          "dataset",
+          "inteligencia artificial"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-18T17:47:42Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.28403v1",
+      "rank": 7,
+      "title": "ContextForge: On-Demand Context Acquisition via Iterative Tool Generation for Multi-Agent Vulnerability Detectio",
+      "authors": [
+        "Ziliang Wang"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.SE]",
+      "category": "cs.SE",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28403v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28403v1",
+      "score": 52,
+      "topics": [
+        "vuln & threats",
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+2)",
+        "🎯 temas: vuln & threats, LLM, AI agents"
+      ],
+      "abstract_en": "Accurate vulnerability detection often requires a detailed understanding of program context. Many existing approaches gather context using predefined static analysis rules or a fixed set of retrieval tools. Yet the evidence needed to assess a potential vulnerability varies from case to case and can change as the analysis progresses. This mismatch can leave models without crucial evidence while distracting them with irrelevant information. We argue that context should be assembled on demand rather than fixed in advance. We present ContextForge, a multi-agent framework for vulnerability detection that acquires context on demand through iterative tool generation. Rather than restricting large language models to a fixed set of tools, ContextForge uses their code generation capabilities to create retrieval tools tailored to the information needed at each stage. The agents start from a vulnerability hypothesis and identify the evidence needed to assess it. They then explore two complementary sources of context: project-level documentation and configuration, and the source code itself. The agents generate and execute retrieval tools, using feedback from each round to guide the next. A tiered adjudication process uses the collected evidence to reach a final verdict. We compared ContextForge with existing baselines using a dataset of 168 function versions from 30 open-source projects. ContextForge achieved the highest accuracy and F1 score among the methods evaluated, demonstrating the potential of on-demand context acquisition for multi-agent vulnerability detection.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "ContextForge genera herramientas dinámicamente para que agentes de IA encuentren la información exacta necesaria para detectar vulnerabilidades.",
+        "problema": "La detección de vulnerabilidades de software a menudo requiere información contextual específica que las herramientas fijas o reglas predefinidas no siempre pueden proporcionar de manera eficiente, llevando a información irrelevante o falta de evidencia crucial.",
+        "propuesta": "ContextForge es un marco multi-agente que permite a los modelos de lenguaje generar dinámicamente herramientas de recuperación de información personalizadas y ejecutarlas iterativamente para adquirir el contexto necesario bajo demanda, basándose en hipótesis de vulnerabilidad.",
+        "resultados": "ContextForge superó a los métodos de referencia en precisión y puntuación F1 en un conjunto de datos de 168 versiones de funciones de 30 proyectos de código abierto.",
+        "por_que_importa": "Permite una detección de vulnerabilidades más precisa y eficiente al adaptar la recolección de contexto a las necesidades específicas de cada caso, mejorando la seguridad del software.",
+        "tags": [
+          "detección de vulnerabilidades",
+          "IA multi-agente",
+          "generación de código",
+          "análisis de software",
+          "contexto bajo demanda"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-18T17:47:52Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.28897v1",
+      "rank": 8,
+      "title": "UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions",
+      "authors": [
+        "Nicholas Waltz",
+        "Robbie Coomber",
+        "Marcus Hof",
+        "Alex Lebedev"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [stat.ML]",
+      "category": "stat.ML",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28897v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28897v1",
+      "score": 52,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+8)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Self-supervised visual encoders like DINOv3 and V-JEPA 2.1 produce strong semantic representations on natural images and video, yet are a poor fit for user session recordings of web interfaces, where semantic content is sparse against flat backgrounds and visual changes are aperiodic and driven by actions. This limits their downstream use in multimodal LLMs that have to reason over long web recordings to understand user experience (UX). We introduce UX-JEPA, a self-supervised visual encoder trained on large-scale user web session recordings and webpage snapshots that learns dense spatio-temporal features aligned with web interfaces. UX-JEPA adapts joint-embedding predictive architectures through (a) a Dense Prototype-Predictive Loss replacing smooth L1 regression in which flat backgrounds dominate capacity, (b) native Variable-Rate handling via continuous spatio-temporal RoPE, (c) a shallow Strided Convolutional Tokenizer over 64x64 tiles, and (d) Patch-aligned Text-embedding Supervision. Across 24 frozen-backbone web benchmarks spanning extraction, visual grounding, screenshot-to-code, segmentation, and multistep agentic tasks, UX-JEPA outperforms both video encoders (V-JEPA 2.1, V-JEPA 2) and large-scale image encoders (SigLIP 2, DINOv3) on average at a matched token count. We also show that training an action-conditioned predictor over frozen UX-JEPA representations yields an action-discriminative latent world model of web interactions, a step towards long-horizon UX reasoning and browser-use agents.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "UX-JEPA aprende representaciones visuales densas de sesiones web para mejorar la comprensión de la experiencia del usuario en tareas complejas.",
+        "problema": "Los codificadores visuales auto-supervisados actuales no son adecuados para las grabaciones de sesiones de usuario en interfaces web, ya que el contenido semántico es escaso y los cambios visuales son aperiódicos, lo que limita su uso en modelos multimodales para razonar sobre la experiencia del usuario (UX).",
+        "propuesta": "Se introduce UX-JEPA, un codificador visual auto-supervisado entrenado en grabaciones de sesiones web a gran escala. Adapta arquitecturas predictivas de incrustación conjunta mediante una pérdida predictiva de prototipos densos, manejo nativo de tasa variable, un tokenizador convolucional estratificado y supervisión de incrustación de texto alineada con parches.",
+        "resultados": "UX-JEPA supera a los codificadores de video e imagen existentes en 24 puntos de referencia web (extracción, anclaje visual, captura de pantalla a código, segmentación, tareas agenticas) con un recuento de tokens igualado. Además, las representaciones de UX-JEPA permiten entrenar un modelo de mundo latente discriminatorio de acciones para interacciones web.",
+        "por_que_importa": "Permite a los modelos multimodales razonar de manera más efectiva sobre sesiones de usuario largas en interfaces web, sentando las bases para agentes de navegación web más capaces y una mejor comprensión de la experiencia del usuario.",
+        "tags": [
+          "UX",
+          "IA",
+          "Visión por Computadora",
+          "Modelado del Mundo",
+          "Sesiones Web"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-18T17:48:18Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.29005",
+      "rank": 1,
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "authors": [
+        "Junjie Chen",
+        "Yanbin Hao",
+        "Pengyu Liu",
+        "Meng Wang"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29005",
+      "pdf_url": "https://arxiv.org/pdf/2612.29005",
+      "score": 75,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for dyadic video, and SubtleLens, a controlled testbed for harness evolution. Across cost-efficient frontier LLMs on held-out dialogues, our study reveals consistent patterns. Unguided agents agree far more with peers than with humans, missing most human shifts. Exposing all multimodal signals without guidance fails to lift attribution over video alone, while motion cues alone still keep most video timing recall. Under controlled evolution, an editor co-evolves concise guidelines and Python tools lifting both discovery and attribution. Frozen harnesses evolved on a single base model transfer zero-shot across held-out families, lifting third-person shifts and hidden private self-reports alike. Evolved workflows unify detector use and visual batching, while broad shift discovery and tight-budget salience ranking remain unresolved open challenges.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Detecta sutiles cambios no verbales en conversaciones para entender mejor la interacción humana.",
+        "problema": "Los métodos actuales no capturan los matices de la comunicación no verbal en interacciones cara a cara, perdiendo información crucial sobre el significado implícito.",
+        "propuesta": "Se introduce Agentic Behavioral Perception, que trata la observación del comportamiento como una investigación activa y contextualizada en flujos de interacción completos. Se desarrollan DyadKit (motor de extracción y consulta multimodal) y SubtleLens (entorno de prueba controlado).",
+        "resultados": "Los agentes sin guía coinciden más con sus pares que con humanos, perdiendo la mayoría de los cambios humanos. Las señales multimodales sin guía no mejoran la atribución sobre el video solo, pero las señales de movimiento conservan la mayor parte de la recuperación del tiempo del video. Los 'harnesses' (sistemas de agentes) evolucionados transfieren el aprendizaje 'zero-shot' y mejoran la detección de cambios en terceros y autoinformes privados.",
+        "por_que_importa": "Permite una comprensión más profunda de la interacción humana, crucial para aplicaciones en análisis de comportamiento, interacción humano-computadora y desarrollo de asistentes más empáticos.",
+        "tags": [
+          "interacción no verbal",
+          "percepción conductual",
+          "IA conversacional",
+          "multimodal",
+          "ciberseguridad",
+          "análisis de comportamiento"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-18T17:48:28Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.28983",
+      "rank": 2,
+      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+      "authors": [
+        "Shilong Zou",
+        "Qinghua Xing",
+        "Guoze Sun",
+        "Shilin Zhang"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28983",
+      "pdf_url": "https://arxiv.org/pdf/2612.28983",
+      "score": 65,
+      "topics": [
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+8)",
+        "🎯 temas: AI agents"
+      ],
+      "abstract_en": "Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidate behaviors in real environments remain costly. Generative world models offer a complementary route to scalable interaction, but extending them from localized manipulation to open-world settings requires composable control, learning from heterogeneous supervision, and persistent scene context. We introduce Pelican-Sim 2.0, a unified world model simulator that predicts the visual consequences of specified actions or instructions across navigation, autonomous driving, robotic manipulation, and mobile manipulation. We represent global movement and local manipulation as composable visual action videos and model their coupled consequences with a three-stream diffusion transformer. A three-stage training strategy progressively adapts visual dynamics to general and embodied videos, learns factorized controls through cross-domain multi-task supervision, and models their coupled effects using jointly annotated mobile-manipulation trajectories. Our Agentic Keyframe Memory (AKM) module retrieves earlier views of relevant scenes and objects to guide generation beyond the recent observation window. Benefiting from these designs, Pelican-Sim 2.0 ranks first among the compared models on WorldOracle (SV Score on Core, Policy, and Long), WorldSimProbe (RMFA on RoboTwin T2 and T3), and HTEWorld (EWMScore), and leads the official TriWorldBench rankings for tri-view consistency (87.68) and task alignment (87.65). Its SV Score exceeds that of the best listed baseline by 5.53 to 10.53 points across the five WorldOracle settings. Its EWMScore of 64.50 surpasses WEM (Wan2.2) by 3.02 points. We will release our training code and model weights.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Pelican-Sim 2.0 simula interacciones robóticas complejas en entornos abiertos, prediciendo consecuencias visuales para mejorar la inteligencia artificial encarnada.",
+        "problema": "Simular interacciones robóticas en entornos abiertos es costoso y complejo, requiriendo la predicción de consecuencias visuales para navegación, manipulación y conducción.",
+        "propuesta": "Se introduce Pelican-Sim 2.0, un simulador de modelo de mundo unificado que utiliza un transformador de difusión de tres flujos y memoria de fotogramas clave para predecir las consecuencias visuales de acciones e instrucciones en diversos escenarios robóticos.",
+        "resultados": "Pelican-Sim 2.0 lidera las clasificaciones en WorldOracle, WorldSimProbe y HTEWorld, superando a los modelos de referencia en múltiples métricas como SV Score (hasta 10.53 puntos más) y EWMScore (3.02 puntos más). Alcanza un 87.68 en consistencia tri-vista y 87.65 en alineación de tareas en TriWorldBench.",
+        "por_que_importa": "Permite el entrenamiento y la evaluación escalables de la inteligencia artificial encarnada en entornos virtuales complejos, reduciendo la necesidad de costosas interacciones en el mundo real y acelerando el desarrollo de robots más capaces.",
+        "tags": [
+          "simulación robótica",
+          "modelos de mundo",
+          "inteligencia artificial encarnada",
+          "aprendizaje profundo",
+          "visión por computadora",
+          "ciberseguridad"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-18T17:48:37Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.23279",
+      "rank": 3,
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "authors": [
+        "Kirill Borodin",
+        "Maxim Maslov",
+        "Vasilii Kudryavtsev",
+        "German Berezin"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-14",
+      "url": "https://arxiv.org/abs/2612.23279",
+      "pdf_url": "https://arxiv.org/pdf/2612.23279",
+      "score": 58,
+      "topics": [
+        "LLM",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+9)",
+        "🎯 temas: LLM, adversarial ML"
+      ],
+      "abstract_en": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 languages), EchoOfDysarthria (dysarthric speech) and RuASD (Russian under realistic channels). We release the model, code, data and the Arena.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Detectar deepfakes de voz es difícil; AASIST4 es un modelo robusto que generaliza mejor a través de diferentes idiomas y fuentes.",
+        "problema": "Los detectores actuales de deepfakes de voz fallan cuando se enfrentan a audio de nuevos generadores, idiomas o canales, que es precisamente donde se necesitan.",
+        "propuesta": "Se propone AASIST4, un detector de deepfakes de voz que utiliza un front-end W2V-BERT 2.0 y un back-end de grafo AASIST escalado y más profundo, entrenado con 26,000 horas de audio en más de 40 idiomas.",
+        "resultados": "AASIST4 logra un EER combinado del 4.05% en 15 benchmarks, cuatro veces mejor que el detector anterior (16.3%), y es el mejor sistema en 16 de 20 conjuntos de prueba. Mantiene un EER inferior al 1% en diez benchmarks y supera a otros sistemas incluso con ruido y distorsión temporal.",
+        "por_que_importa": "La capacidad de AASIST4 para generalizar a través de diversas condiciones de audio es crucial para la detección fiable de deepfakes de voz en escenarios del mundo real, protegiendo contra el fraude y la desinformación.",
+        "tags": [
+          "deepfake de voz",
+          "detección de audio",
+          "IA",
+          "ciberseguridad",
+          "modelos fundacionales",
+          "robustez"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-18T17:48:47Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.28028",
+      "rank": 4,
+      "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
+      "authors": [
+        "Sukmin Cho",
+        "Seungjae Lim",
+        "Sangjin Choi",
+        "Hyunsu Ye"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.28028",
+      "pdf_url": "https://arxiv.org/pdf/2612.28028",
+      "score": 57,
+      "topics": [
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🎯 temas: LLM"
+      ],
+      "abstract_en": "Test-time search improves an LLM's answers by running many units, each generating and judging a candidate step or solution, and aggregating completed solutions into a final answer. A larger search budget answers correctly more often but takes longer. Under a quality-aware SLO requiring correct answers by a deadline, no fixed budget fits every load. Larger budgets can improve accuracy at light load but miss deadlines at high load. Existing systems for test-time search set each search's budget without regard to the load. We present Weir, a practical serving layer that adapts every search's budget as the load changes, without changing the search program or the serving engine. As the load rises, Weir cuts each search by its program's own ranking of its units, without using judge scores as values or offline labeled calibration. It evaluates cuts by fidelity, the overlap between served answer distributions and those of the program running alone. A served answer can turn wrong only where it departs from the program's own; thus the SLO attainment that load can cost is at most the share of answers that change. Across four search programs and six policy--judge pairs, Weir attains up to twice the SLO attainment of existing systems under load and serves programs they do not support. Under time-varying load, Weir exceeds the best fixed budget in hindsight by 1.7 points when the rate changes (95% CI: 0.0 to 3.3). When the work per request changes, it gains 2.2 points (0.6 to 3.7).",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Weir optimiza la búsqueda en LLMs adaptando el presupuesto de cómputo a la carga, mejorando la precisión sin sacrificar la latencia.",
+        "problema": "Los sistemas actuales de búsqueda en tiempo de prueba para LLMs asignan un presupuesto de cómputo fijo a cada búsqueda, lo que lleva a fallos en los objetivos de calidad (SLOs) cuando la carga de trabajo varía, ya que presupuestos más grandes mejoran la precisión pero aumentan la latencia.",
+        "propuesta": "Weir es una capa de servicio práctica que ajusta dinámicamente el presupuesto de cada búsqueda en función de la carga actual, sin modificar el programa de búsqueda ni el motor de servicio. Prioriza la calidad de las respuestas adaptando el presupuesto según la importancia de las unidades de búsqueda definidas por el propio programa.",
+        "resultados": "Weir logra hasta el doble de cumplimiento de SLOs que los sistemas existentes bajo carga y soporta programas que otros no pueden. Supera al mejor presupuesto fijo en 1.7 puntos bajo carga variable en el tiempo y en 2.2 puntos cuando varía la carga de trabajo por solicitud.",
+        "por_que_importa": "Permite a los LLMs cumplir de manera más fiable con los objetivos de calidad y latencia en entornos de producción con cargas de trabajo impredecibles, mejorando la experiencia del usuario y la eficiencia del servicio.",
+        "tags": [
+          "LLMs",
+          "Ciberseguridad",
+          "Optimización",
+          "Servicio",
+          "Latencia",
+          "Calidad"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-18T17:48:57Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.09051",
+      "rank": 5,
+      "title": "WoodCrafter: Functional Design of Wooden Assemblies through Joinery and Physical Reasoning",
+      "authors": [
+        "Yilin Liu",
+        "Niladri Shekhar Dutt",
+        "Changjian Li",
+        "Niloy Mitra"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-05",
+      "url": "https://arxiv.org/abs/2612.09051",
+      "pdf_url": "https://arxiv.org/pdf/2612.09051",
+      "score": 55,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Turning a design brief into a geometric shape that can be built and used means supplying what the brief leaves out: the loads, the joints, and whether they will withstand loading. We study this problem for wooden shelving. Frontier agents built upon multimodal large language models (MLLMs) generate plausible 3D shapes; however, even when given a finite element simulator, they write simplified self-tests and produce freestanding designs that fail under realistic loads. We introduce WoodCrafter, a semi-agentic design method built on a division of labor: an MLLM agent decides what to build and how it will be used, while prescribed, non-overridable joint and physics procedures, whose physical model and checks the agent invokes but cannot alter, determine whether the design holds. These procedures construct and check joints, perform an assembly-level finite element analysis with glued and dry interfaces, grain-dependent timber, and floor contact, and test every part and joint against its capacity. Guided by their diagnostics, the agent repairs failing components under frozen loads/limits. We introduce MakerBench with ten shelving tasks, each with 15 loading scenarios at three difficulties. Our designs pass 86.7% of the 150 scenarios, compared to 38.0% for a token-matched simulator-equipped agent using the same base model (GPT-Sol 6.1), and at most 51.3% with stronger ones (Claude Opus 5.5 or GPT-Astra 6).",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "WoodCrafter diseña estanterías de madera funcionales y robustas, superando las limitaciones de la IA generativa en resistencia estructural.",
+        "problema": "Los modelos de IA generativa de formas 3D, incluso con simuladores, fallan al diseñar estructuras de madera (estanterías) que soporten cargas realistas debido a un auto-test simplificado y diseños que no consideran la resistencia de las uniones.",
+        "propuesta": "WoodCrafter es un método de diseño semi-agente que divide el trabajo: un MLLM decide el diseño y uso, mientras que procedimientos fijos e inalterables para uniones y física determinan la viabilidad. Estos procedimientos realizan análisis de elementos finitos, consideran interfaces, propiedades de la madera y contacto con el suelo, y prueban cada componente y unión. El agente repara los fallos basándose en los diagnósticos.",
+        "resultados": "Los diseños de WoodCrafter superan el 86.7% de 150 escenarios de carga en MakerBench, significativamente mejor que agentes con IA generativa (38.0% a 51.3%).",
+        "por_que_importa": "Permite a la IA generar diseños de productos físicos que no solo son estéticamente plausibles sino también estructuralmente fiables y seguros para su fabricación y uso en el mundo real.",
+        "tags": [
+          "diseño asistido por IA",
+          "ingeniería estructural",
+          "fabricación",
+          "madera",
+          "IA generativa",
+          "ciberseguridad"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-18T17:49:06Z"
+      }
+    }
+  ],
+  "generated_at": "2026-12-18T17:49:06Z"
+}

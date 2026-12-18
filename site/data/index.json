@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-17T18:01:49Z",
-  "latest": "2026-12-17",
+  "generated_at": "2026-12-18T17:49:06Z",
+  "latest": "2026-12-18",
   "days": [
+    {
+      "date": "2026-12-18",
+      "paper_count": 13,
+      "sources": [
+        "HuggingFace Daily Papers",
+        "arXiv"
+      ],
+      "file": "2026-12-18.json"
+    },
     {
       "date": "2026-12-17",
       "paper_count": 16,
