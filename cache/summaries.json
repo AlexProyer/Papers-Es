@@ -16343,5 +16343,38 @@
     ],
     "model": "gemini-2.5-flash-lite",
     "generated_at": "2026-12-18T17:49:06Z"
+  },
+  "arxiv:2612.29781": {
+    "tldr": "Descubrimiento matemático con IA: orquestación amnésica para superar limitaciones de contexto y mejorar la eficiencia.",
+    "problema": "Los sistemas de investigación autónoma de IA actuales sufren de 'Frame Lock' en sesiones largas, donde la repetición de información y la ineficiencia limitan el progreso, especialmente al manejar grandes cantidades de contexto.",
+    "propuesta": "Se presenta la 'Orquestación Amnésica', un método que descarta el texto superfluo del asistente en los límites de los episodios y modelos, utilizando 'Context Shedding' y otros mecanismos para mantener el enfoque y la eficiencia en el razonamiento multi-modelo.",
+    "resultados": "Se demostraron 2,032 teoremas en Lean 4 (<58s de repetición), incluyendo un resultado para curvas elípticas que redujo las tablas de testigos de 817 a 219 columnas (un factor de 3.73x).",
+    "por_que_importa": "Este enfoque mejora drásticamente la eficiencia y la capacidad de descubrimiento de la IA en tareas complejas y con presupuestos de tokens limitados, con aplicaciones directas en optimización criptográfica y matemáticas.",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "Descubrimiento Matemático",
+      "Orquestación Amnésica",
+      "Eficiencia de Modelos"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-21T21:12:23Z"
+  },
+  "arxiv:2612.20556": {
+    "tldr": "vHarness verifica formalmente la seguridad de los 'harnesses' de IA, aislando la lógica crítica en un microkernel seguro.",
+    "problema": "Los 'harnesses' de IA, que controlan las interacciones de los LLMs, son propensos a errores de seguridad asíncrona (async safety) que pueden corromper el razonamiento o la ejecución local, como fallos en el manejo de herramientas o llamadas no revocadas. Los sistemas existentes han tenido múltiples fallos relacionados con esto.",
+    "propuesta": "vHarness propone una arquitectura de microkernel para 'harnesses' de IA. Separa la lógica de control de seguridad asíncrona en un pequeño kernel formalmente verificado (vHarness kernel) y delega las operaciones de E/S asíncronas a servicios externos no verificados.",
+    "resultados": "vHarness se aplicó a Pi y DeepSeek Harness, pasando 17,719 tests y bloqueando 63 escenarios de fallo evaluados. Previno el 52.0% (440 de 846) de bugs históricos y añadió solo ~1 ms de latencia por turno.",
+    "por_que_importa": "Asegura la fiabilidad y seguridad de los agentes de IA, crucial para evitar errores costosos o maliciosos en el razonamiento y la ejecución de tareas críticas en entornos profesionales.",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "Verificación Formal",
+      "Microkernel",
+      "Seguridad Asíncrona",
+      "LLMs"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-21T21:12:33Z"
   }
 }

@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-21",
+  "report_type": "filtrado",
+  "evaluated": 30,
+  "selected": 2,
+  "papers": [
+    {
+      "id": "arxiv:2612.29781",
+      "rank": 1,
+      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+      "authors": [
+        "T. J. Barton",
+        "DX Research Group"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.29781",
+      "pdf_url": "https://arxiv.org/pdf/2612.29781",
+      "score": 58,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+9)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, $r = +0.0081$). Long sessions stall from Frame Lock. Past 200k transcript characters, one untested reduction stop cuts subsequent tool calls by 32.4%, and auto-compaction copies dead coordinate choices and unproved impossibility claims into every restart. We present Amnesic Orchestration, an operating method implemented in LABRAT and ChatSnap that discards assistant prose at episode and model boundaries. Short waves (97,067 median output tokens across 1,916 math episodes) coordinate across Gemini 4 Carbon, GPT-6.2/6.3 Astra, Claude Fable 5.2 / Opus 5.5, Nous Research Hermes 4 / Hermes Agent, and Qwen4 using 1.8k-token zero-LLM Carry seeds (Context Shedding), 50/50 full/amnesia splits, disjoint structural lenses, multi-ring code falsifiers, and zero-import [] Lean 4.37.0 kernel checks. Across 85 rounds, this method proved 2,032 zero-import Lean 4 theorems (<58s bare-kernel replay), including a 12-multiplication division-free monic cubic resultant over any commutative ring (cutting elliptic-curve ZK witness tables $3.73\\times$ from 817 to 219 columns), $< 2^{0.3400n}$ all-density modular subset-sum, and $3.18\\times 10^6\\times$ elliptic doubling-orbit compression.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Descubrimiento matemático con IA: orquestación amnésica para superar limitaciones de contexto y mejorar la eficiencia.",
+        "problema": "Los sistemas de investigación autónoma de IA actuales sufren de 'Frame Lock' en sesiones largas, donde la repetición de información y la ineficiencia limitan el progreso, especialmente al manejar grandes cantidades de contexto.",
+        "propuesta": "Se presenta la 'Orquestación Amnésica', un método que descarta el texto superfluo del asistente en los límites de los episodios y modelos, utilizando 'Context Shedding' y otros mecanismos para mantener el enfoque y la eficiencia en el razonamiento multi-modelo.",
+        "resultados": "Se demostraron 2,032 teoremas en Lean 4 (<58s de repetición), incluyendo un resultado para curvas elípticas que redujo las tablas de testigos de 817 a 219 columnas (un factor de 3.73x).",
+        "por_que_importa": "Este enfoque mejora drásticamente la eficiencia y la capacidad de descubrimiento de la IA en tareas complejas y con presupuestos de tokens limitados, con aplicaciones directas en optimización criptográfica y matemáticas.",
+        "tags": [
+          "IA",
+          "Ciberseguridad",
+          "Descubrimiento Matemático",
+          "Orquestación Amnésica",
+          "Eficiencia de Modelos"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-21T21:12:23Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.20556",
+      "rank": 2,
+      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "authors": [
+        "Hengbin Zhang",
+        "Dong Du",
+        "Erhu Feng",
+        "Ming Fu"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-13",
+      "url": "https://arxiv.org/abs/2612.20556",
+      "pdf_url": "https://arxiv.org/pdf/2612.20556",
+      "score": 52,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+3)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without progress, while unrevoked tool calls can modify files after user cancellation. Preventing these failures requires async safety, a new correctness property we define for agent harnesses. However, achieving async safety is as error-prone as concurrent programming: events can mutate shared control state while a handler waits on I/O. Existing harnesses such as Pi and DeepSeek Harness have repeatedly fixed bugs that violate async safety. We observe that while harness ecosystems (e.g., UIs and plugins) are massive and evolve rapidly, the stateful core governing async safety is compact and stable, motivating a microkernel-like split between unverified harness services and a formally verified harness kernel. We present vHarness, which isolates the control logic governing async safety in a small, verified per-session kernel while host services perform I/O asynchronously. To prove async safety in Verus, we use a three-layer verification architecture that establishes interrupt-safe causal refinement for each run-to-completion kernel call, uses induction over call sequences to prove safety across asynchronous interruptions, and composes the kernel with a model of the asynchronous host. Under these rules, the composition proof extends kernel guarantees to external effects such as tool launches. We apply vHarness to Pi and DeepSeek Harness to build veriPi and veriDSH. Across both integrations, all 17,719 upstream tests pass and all 63 evaluated failure scenarios are blocked. vHarness prevents 440 of 846 (52.0%) historical bugs in Pi and DSH, and adds only ~1 ms of turn latency (<0.5% end-to-end overhead).",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "vHarness verifica formalmente la seguridad de los 'harnesses' de IA, aislando la lógica crítica en un microkernel seguro.",
+        "problema": "Los 'harnesses' de IA, que controlan las interacciones de los LLMs, son propensos a errores de seguridad asíncrona (async safety) que pueden corromper el razonamiento o la ejecución local, como fallos en el manejo de herramientas o llamadas no revocadas. Los sistemas existentes han tenido múltiples fallos relacionados con esto.",
+        "propuesta": "vHarness propone una arquitectura de microkernel para 'harnesses' de IA. Separa la lógica de control de seguridad asíncrona en un pequeño kernel formalmente verificado (vHarness kernel) y delega las operaciones de E/S asíncronas a servicios externos no verificados.",
+        "resultados": "vHarness se aplicó a Pi y DeepSeek Harness, pasando 17,719 tests y bloqueando 63 escenarios de fallo evaluados. Previno el 52.0% (440 de 846) de bugs históricos y añadió solo ~1 ms de latencia por turno.",
+        "por_que_importa": "Asegura la fiabilidad y seguridad de los agentes de IA, crucial para evitar errores costosos o maliciosos en el razonamiento y la ejecución de tareas críticas en entornos profesionales.",
+        "tags": [
+          "IA",
+          "Ciberseguridad",
+          "Verificación Formal",
+          "Microkernel",
+          "Seguridad Asíncrona",
+          "LLMs"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-21T21:12:33Z"
+      }
+    }
+  ],
+  "generated_at": "2026-12-21T21:12:33Z"
+}
