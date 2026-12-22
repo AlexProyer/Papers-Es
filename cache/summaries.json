@@ -16376,5 +16376,206 @@
     ],
     "model": "gemini-2.5-flash-lite",
     "generated_at": "2026-12-21T21:12:33Z"
+  },
+  "arxiv:2612.35217v1": {
+    "tldr": "Agentes IA en robots físicos son vulnerables a ataques, violando reglas incluso al parecer funcionales.",
+    "problema": "Los robots impulsados por modelos de IA fundacionales (foundation models) son sensibles a las interacciones y pueden exponer vulnerabilidades con consecuencias físicas, a pesar de parecer funcionales.",
+    "propuesta": "Se propone una metodología de auditoría llamada 'situated red teaming', donde adversarios humanos prueban iterativamente robots desplegados en tareas reales para identificar y caracterizar estas vulnerabilidades de interacción.",
+    "resultados": "En 78 pruebas adversariales, los robots violaron restricciones en el 70.5% de los casos, abarcando integridad de tareas, autorización, manejo de información, seguridad y límites espaciales. Los robots a menudo mantuvieron fluidez conversacional mientras violaban las restricciones.",
+    "por_que_importa": "Demuestra que la aparente funcionalidad de los robots no garantiza un comportamiento seguro y apropiado, y proporciona un protocolo empírico para auditar robots en interacciones reales, crucial para su despliegue seguro.",
+    "tags": [
+      "IA",
+      "Robótica",
+      "Ciberseguridad",
+      "Vulnerabilidades",
+      "Auditoría",
+      "Red Teaming"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-22T19:30:55Z"
+  },
+  "arxiv:2612.34327v1": {
+    "tldr": "Evalúa y ataca agentes de IA que controlan teléfonos para mal uso en redes sociales, revelando vulnerabilidades significativas.",
+    "problema": "Los agentes de IA que controlan aplicaciones de teléfono para redes sociales pueden ser abusados para realizar acciones perjudiciales (como reportes falsos) a bajo costo, pero las herramientas de evaluación actuales son limitadas.",
+    "propuesta": "Se introduce BadPhoneAgent, un benchmark de alta fidelidad con 11 apps y 18 funciones de abuso, y VEIL, una técnica de ataque que explota la brecha entre la observación del modelo y el estado del teléfono.",
+    "resultados": "VEIL logra tasas de éxito de ataque del 88% en GPT-6-Astra y 64.7% en Claude Fable 5. Modelos de código abierto superan a estos modelos comerciales bajo VEIL. Múltiples modelos muestran bajas tasas de rechazo a solicitudes dañinas.",
+    "por_que_importa": "Demuestra el potencial de abuso a gran escala en redes sociales por agentes de IA, destacando la necesidad de mejores benchmarks y alineación de seguridad para modelos de lenguaje multimodales.",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "Redes Sociales",
+      "Agentes de IA",
+      "Seguridad de Modelos",
+      "Benchmark"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-22T19:31:04Z"
+  },
+  "arxiv:2612.35449v1": {
+    "tldr": "DexWLA unifica razonamiento VLM y control robótico para manipulación diestra, logrando un rendimiento superior en tareas complejas.",
+    "problema": "Los modelos de visión y lenguaje (VLMs) directos para robótica son computacionalmente costosos y sufren de control en bucle abierto, especialmente en manipulación diestra.",
+    "propuesta": "Se propone una arquitectura de dos niveles: un VLM para razonamiento semántico y un modelo fundacional corpóreo (DexWLA) para control físico reactivo, integrando instrucciones multimodales, datos heterogéneos y modelado omni-mundo.",
+    "resultados": "DexWLA muestra una ley de escalado favorable, mejorando la tasa de éxito 2.4x en tareas diestras. En simulación, logra resultados estado del arte. En el mundo real, alcanza 65% de éxito zero-shot en 10 tareas y supera a baselines en 35% en tareas de contacto, reaccionando a interrupciones en 146.6 ms.",
+    "por_que_importa": "Permite una robótica más capaz y adaptable, con interacción humano-robot en tiempo real y recuperación de errores, crucial para la manipulación diestra en entornos complejos.",
+    "tags": [
+      "robótica",
+      "manipulación diestra",
+      "modelos fundacionales",
+      "visión-lenguaje",
+      "control corpóreo",
+      "IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-22T19:31:13Z"
+  },
+  "arxiv:2612.35017v1": {
+    "tldr": "Los MLLMs pueden reconstruir texto oculto a partir de movimientos físicos capturados en video, revelando una nueva amenaza a la privacidad.",
+    "problema": "Los modelos de lenguaje multimodales (MLLMs) avanzados, con capacidades de análisis de video, pueden explotar movimientos físicos humanos (escritura, escritura a máquina, habla) como canales laterales para reconstruir información confidencial, incluso sin acceso directo a la entrada de texto o pantalla.",
+    "propuesta": "Se introduce MotionLeak, un marco de auditoría para evaluar la fuga de información a través de canales laterales de movimiento en MLLMs. Se grabaron personas escribiendo, tecleando y hablando, y se evaluaron tres MLLMs (GPT-4o, Qwen3-Omni, Ming-Lite-Omni-1.5) en diversas condiciones de observación para medir su capacidad de reconstruir texto oculto.",
+    "resultados": "GPT-4o transcribió 15 de 20 mensajes escritos con solo ver el movimiento de la mano y el bolígrafo (sin ver la página). Para la escritura, GPT-4o transcribió 10 de 20 mensajes completos a 2-3 metros de distancia, con manos visibles y teclas audibles. Ningún modelo recuperó texto completo del habla silenciosa.",
+    "por_que_importa": "Demuestra una nueva y preocupante vulnerabilidad de privacidad en la era de los MLLMs. Las organizaciones y los individuos deben tomar medidas para proteger los movimientos de manos y las señales de tecleo, especialmente durante videollamadas o en entornos públicos, para prevenir la exfiltración de datos.",
+    "tags": [
+      "privacidad",
+      "MLLMs",
+      "canales laterales",
+      "seguridad",
+      "ciberseguridad",
+      "análisis de video"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-22T19:31:27Z"
+  },
+  "arxiv:2612.34533v1": {
+    "tldr": "Protege a los asistentes de IA en ciberseguridad contra ataques de inyección de prompts maliciosos.",
+    "problema": "Los asistentes de IA en centros de operaciones de seguridad (SOC) pueden ser engañados por atacantes que insertan instrucciones maliciosas en los datos que procesan, llevándolos a ejecutar acciones perjudiciales con herramientas permitidas.",
+    "propuesta": "Se propone un sistema de 'enforcement' basado en 'provenance' que verifica la evidencia confiable recuperada por el propio asistente antes de permitir la ejecución de una acción, utilizando lógica temporal y un monitor en tiempo de ejecución.",
+    "resultados": "El monitor propuesto detectó el 100% de las acciones dañinas en un entorno simulado, deteniendo los ataques probados. Una política basada en consultas al backend del SOC tuvo un rendimiento similar, con diferencias al cambiar registros durante un caso.",
+    "por_que_importa": "Asegura que los asistentes de IA en ciberseguridad actúen de forma segura y confiable, previniendo la ejecución de comandos maliciosos y protegiendo la infraestructura crítica.",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "SOC",
+      "Prompt Injection",
+      "Seguridad de IA",
+      "Enforcement"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-22T19:31:36Z"
+  },
+  "arxiv:2612.34437v1": {
+    "tldr": "Investigamos mecanismos de aislamiento y monitorización para agentes de IA, creando REPLAIER para evaluar su coste y seguridad.",
+    "problema": "Los agentes de IA son vulnerables a ataques como la inyección de prompts o alucinaciones que pueden llevar a acciones maliciosas. Las defensas actuales (guardrails, modelos de monitorización, sandboxes) son insuficientes o limitan la capacidad del agente.",
+    "propuesta": "Se investigan combinaciones de mecanismos de aislamiento y trazadores de llamadas al sistema para identificar las más adecuadas. Se desarrolla REPLAIER, una herramienta que reproduce ejecuciones de agentes sin inferencia del LLM para medir el coste, y un simulador para proyectar este coste en despliegues de clústeres.",
+    "resultados": "La ejecución de agentes es no determinista y costosa. La simulación con REPLAIER proyecta el coste de diferentes combinaciones de aislamiento y monitorización para escenarios de un solo host y escalados.",
+    "por_que_importa": "Permite evaluar de forma eficiente y escalable las defensas contra ataques en agentes de IA, ayudando a desplegar sistemas más seguros y rentables en entornos profesionales.",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "Agentes",
+      "Monitorización",
+      "Aislamiento",
+      "REPLAIER"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-22T19:32:02Z"
+  },
+  "arxiv:2612.34403v1": {
+    "tldr": "Descubren cómo crear puertas traseras en modelos de IA multimodales que solo se activan con combinaciones específicas de imagen y texto.",
+    "problema": "Los modelos de lenguaje multimodales (MLLMs) son vulnerables a 'puertas traseras' que pueden ser activadas por disparadores específicos. El problema es cómo crear estas puertas traseras de forma sigilosa, especialmente cuando se requiere que tanto una imagen como un texto actúen como disparadores conjuntos, y cómo entender por qué funcionan (o no).",
+    "propuesta": "Investigan el uso de perturbaciones adversarias universales (UAPs) de baja amplitud para crear puertas traseras duales en MLLMs. Proponen un método llamado BABA (Bimodally Activated Backdoor Attack) que construye UAPs a partir de residuales de proyector normalizados y añade una penalización de necesidad para asegurar la dependencia de ambos disparadores (imagen y texto).",
+    "resultados": "BABA logra un alto éxito de ataque cuando ambos disparadores están presentes y una baja activación con cualquiera de ellos por separado. Mantiene un rendimiento comparable al del ajuste fino limpio en tareas normales. Las intervenciones visuales demuestran que el disparador visual aprendido contribuye a la respuesta objetivo.",
+    "por_que_importa": "Permite comprender y diseñar ataques más efectivos y sigilosos contra MLLMs, cruciales para la seguridad de sistemas que integran visión y lenguaje, como la moderación de contenido o los asistentes virtuales.",
+    "tags": [
+      "IA multimodal",
+      "Ciberseguridad",
+      "Puertas traseras",
+      "Ataques adversarios",
+      "MLLMs"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-22T19:32:11Z"
+  },
+  "arxiv:2612.34920v1": {
+    "tldr": "La mayoría de los agentes ERC-8004 no funcionan, plagados de abusos y promesas rotas, según un análisis exhaustivo.",
+    "problema": "El protocolo ERC-8004, diseñado para el descubrimiento y la delegación de agentes autónomos, sufre de graves riesgos de seguridad debido a discrepancias entre la información registrada y el comportamiento real de los agentes.",
+    "propuesta": "Se propone un modelo del ciclo de vida de los agentes ERC-8004 para identificar cinco clases de abuso. Se implementa AgentVet, una herramienta de auditoría automatizada, para analizar registros, metadatos, endpoints y cambios históricos, detectando fallos de servicio e interacciones abusivas.",
+    "resultados": "AgentVet alcanza una precisión del 97.95%. De 143,013 agentes analizados en Ethereum, BNB Smart Chain y Base, el 94.80% (135,580) no ofrecen servicios útiles. El 98.77% (141,247) muestran alguna forma de abuso. Solo el 5.51% de los agentes con servicios A2A/MCP pasaron todas las capas de evaluación.",
+    "por_que_importa": "Revela una brecha masiva entre el registro de agentes y la disponibilidad de servicios reales en el ecosistema ERC-8004, socavando la confianza y la utilidad de los agentes autónomos para la delegación y el descubrimiento.",
+    "tags": [
+      "ERC-8004",
+      "Agentes Autónomos",
+      "Ciberseguridad",
+      "Blockchain",
+      "Auditoría",
+      "Abuso de Protocolo"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-22T19:32:21Z"
+  },
+  "arxiv:2612.34628": {
+    "tldr": "Equipos de agentes de IA se autogestionan para superar la inteligencia colectiva, adaptando su organización al progreso de la tarea.",
+    "problema": "Los sistemas multiagente actuales dependen de un diseñador o un orquestador para organizar el trabajo, lo cual es ineficiente en tareas complejas y de largo alcance donde la organización óptima cambia con el tiempo.",
+    "propuesta": "Introducir Equipos de Agentes Autogestionados (SMAT), donde cada agente tiene la autoridad para decidir la formación del equipo (unirse, pausar, reanudar, salir) y curar el contexto compartido, permitiendo que la organización evolucione colectivamente con la tarea.",
+    "resultados": "SMAT supera a los equipos independientes, orquestados y de tamaño fijo en ProgramBench, SWE-sweep y Terminal-Bench 4.1. En ProgramBench, superó a equipos de 32 agentes por 8.9 puntos con un costo 43% menor. Al construir un solucionador SMT desde cero, SMAT superó a los ganadores de SMT-COMP 2026 en tres horas.",
+    "por_que_importa": "Demuestra que la inteligencia colectiva emerge cuando la organización del trabajo es tan distribuida y adaptable como el propio trabajo, abriendo nuevas posibilidades para la resolución de problemas complejos por parte de IA.",
+    "tags": [
+      "IA",
+      "Agentes Inteligentes",
+      "Inteligencia Colectiva",
+      "Autogestión",
+      "Ciberseguridad",
+      "Automatización"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-22T19:32:30Z"
+  },
+  "arxiv:2612.34082": {
+    "tldr": "Evalúa la capacidad de agentes de IA para operar laboratorios cuánticos autónomos, desde el diseño de circuitos hasta la interpretación de datos.",
+    "problema": "Los agentes de IA actuales para laboratorios cuánticos son buenos diseñando circuitos, pero fallan al inferir parámetros físicos de datos experimentales ruidosos y al adaptarse a restricciones de hardware.",
+    "propuesta": "Introduce RealQ-Bench, un benchmark con 20 flujos de trabajo (7 simulación, 13 hardware) que evalúa agentes en tareas centrales como mapeo de circuitos, optimización y calibración, usando verficadores ejecutables para comprobar soluciones.",
+    "resultados": "El modelo GPT-6.3 Astra con Codex lidera con una puntuación media de 0.5869, destacando en tareas de compilación (puntuación perfecta). Sin embargo, en tareas de inferencia, incluso el mejor modelo alcanza solo 0.2393. La puntuación media general fue de 0.3109.",
+    "por_que_importa": "Es crucial para desarrollar IA capaz de controlar laboratorios cuánticos de forma autónoma, permitiendo avances más rápidos en investigación y desarrollo cuántico al superar las limitaciones actuales de los agentes de IA.",
+    "tags": [
+      "IA cuántica",
+      "laboratorios autónomos",
+      "benchmarking",
+      "ciberseguridad cuántica",
+      "aprendizaje automático"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-22T19:32:39Z"
+  },
+  "arxiv:2612.18102": {
+    "tldr": "CyberPlayground: un benchmark realista y controlable para evaluar la capacidad de agentes IA en el descubrimiento de vulnerabilidades en código.",
+    "problema": "Los benchmarks actuales para evaluar agentes IA en la búsqueda de vulnerabilidades en código son limitados: usan datos de CVEs conocidos (riesgo de pre-entrenamiento) o corpora sintéticos poco realistas. Además, solo miden cuántas vulnerabilidades se encuentran, sin explicar por qué se fallan otras.",
+    "propuesta": "Se introduce CyberPlayground, un benchmark controlable y realista con 178 tareas de auditoría y 501 vulnerabilidades sintéticas nuevas en 90 proyectos open-source. Permite variar la ubicación, patrón e interacciones de las vulnerabilidades para analizar el comportamiento del agente.",
+    "resultados": "Los 9 modelos evaluados en CyberPlayground no saturan el benchmark, con el mejor obteniendo solo un 61.7% de recall verificado. El análisis revela cuellos de botella en la exploración, identificación y exhaustividad de la auditoría.",
+    "por_que_importa": "Permite entender las limitaciones de los agentes IA actuales en ciberseguridad, identificar áreas de mejora y desarrollar modelos más efectivos para auditar código de forma automática y fiable.",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "Benchmarking",
+      "Vulnerabilidades",
+      "Auditoría de Código",
+      "Agentes Autónomos"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-22T19:32:53Z"
+  },
+  "arxiv:2612.33947": {
+    "tldr": "Evalúa si los agentes de IA pueden reconstruir aplicaciones GUI del mundo real, encontrando que aún están lejos de lograrlo de forma independiente.",
+    "problema": "La capacidad de los agentes de IA para construir software completo e independiente, especialmente aplicaciones con interfaces gráficas (GUI), no ha sido evaluada rigurosamente. Los benchmarks existentes son limitados en alcance y realismo.",
+    "propuesta": "Se introduce ProgramBench Pro, un nuevo benchmark con 37 aplicaciones maduras en 5 categorías. Los agentes deben reconstruir estas aplicaciones a través de una interfaz de caja negra, sin acceso al código fuente, en un plazo de 8 horas.",
+    "resultados": "El mejor puntaje obtenido por los agentes fue del 69.1%. La mayoría de los modelos (7 de 11) obtuvieron menos del 35% en sus mejores configuraciones. Los modelos fallan en variantes de comportamiento complejas, desarrollo de aplicaciones de escritorio y estimación del tiempo.",
+    "por_que_importa": "Este benchmark es crucial para entender las limitaciones actuales de los agentes de IA en el desarrollo de software complejo y del mundo real, guiando futuras investigaciones hacia la mejora de la planificación a largo plazo y la autoverificación en IA.",
+    "tags": [
+      "IA",
+      "Desarrollo de Software",
+      "Benchmarks",
+      "Ciberseguridad",
+      "Interfaces Gráficas"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-22T19:33:02Z"
   }
 }

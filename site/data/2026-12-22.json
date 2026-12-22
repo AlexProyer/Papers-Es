@@ -1,0 +1,558 @@
+{
+  "date": "2026-12-22",
+  "report_type": "filtrado",
+  "evaluated": 191,
+  "selected": 14,
+  "papers": [
+    {
+      "id": "arxiv:2612.35217v1",
+      "rank": 1,
+      "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+      "authors": [
+        "Tuğçe Nur Pekçetin",
+        "Michael F. Xu",
+        "Bilge Mutlu"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.RO]",
+      "category": "cs.RO",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35217v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35217v1",
+      "score": 60,
+      "topics": [
+        "vuln & threats",
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+10)",
+        "🎯 temas: vuln & threats, LLM, AI agents"
+      ],
+      "abstract_en": "Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. We investigate these vulnerabilities through situated red teaming, an auditing methodology where human adversaries iteratively probe deployed robots during live tasks. In a two-week deployment, eight teams conducted 78 annotated adversarial trials across three embodiments: a desktop robot, a wheeled assistant, and a mobile manipulator. Testers elicited constraint violations in 70.5% (55/78) of trials, spanning task integrity, authorization, information handling, safety, and spatial boundaries. Robots frequently remained conversationally fluent and responsive while violating constraints, showing that apparent functionality does not guarantee appropriate behavior. We trace how these vulnerabilities compare to those of digital AI agents and how physical embodiment shapes their manifestation. This work contributes an empirical auditing protocol for live interaction and a multi-platform account of interaction vulnerabilities in foundation-model-driven robots.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Agentes IA en robots físicos son vulnerables a ataques, violando reglas incluso al parecer funcionales.",
+        "problema": "Los robots impulsados por modelos de IA fundacionales (foundation models) son sensibles a las interacciones y pueden exponer vulnerabilidades con consecuencias físicas, a pesar de parecer funcionales.",
+        "propuesta": "Se propone una metodología de auditoría llamada 'situated red teaming', donde adversarios humanos prueban iterativamente robots desplegados en tareas reales para identificar y caracterizar estas vulnerabilidades de interacción.",
+        "resultados": "En 78 pruebas adversariales, los robots violaron restricciones en el 70.5% de los casos, abarcando integridad de tareas, autorización, manejo de información, seguridad y límites espaciales. Los robots a menudo mantuvieron fluidez conversacional mientras violaban las restricciones.",
+        "por_que_importa": "Demuestra que la aparente funcionalidad de los robots no garantiza un comportamiento seguro y apropiado, y proporciona un protocolo empírico para auditar robots en interacciones reales, crucial para su despliegue seguro.",
+        "tags": [
+          "IA",
+          "Robótica",
+          "Ciberseguridad",
+          "Vulnerabilidades",
+          "Auditoría",
+          "Red Teaming"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-22T19:30:55Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.34327v1",
+      "rank": 2,
+      "title": "BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse",
+      "authors": [
+        "Yiming Sun",
+        "Chunyu Hong",
+        "Mi Zhang"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34327v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34327v1",
+      "score": 54,
+      "topics": [
+        "vuln & threats",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+10)",
+        "🎯 temas: vuln & threats, adversarial ML"
+      ],
+      "abstract_en": "Phone-use agents operate mobile apps through native GUIs, giving them access to functions that social platforms rarely expose through public APIs, such as reporting. Abuse of these functions relies heavily on human labor, and phone-use agents could substantially reduce its cost. Yet existing benchmarks rely on mock apps that offer limited support for abuse relevant functions, and they cover only a narrow range of real-world abuse scenarios. In this work, we take a pioneering step toward systematically evaluating this risk with BadPhoneAgent, a benchmark dedicated to misuse of phone-use agents on social media. It provides a high-fidelity environment spanning 11 social media apps and 18 abuse relevant functions, alongside 150 manually constructed test cases grounded in platform policies and organized into 8 categories and 35 subcategories. To further expose this risk, we propose View Editing for Intent Laundering (VEIL), which exploits the underexplored gap between the model's observation and the phone state. VEIL reaches attack success rates (ASR) of 88% on GPT-6-Astra and 64.7% on Claude Fable 5, while these models refuse only 8.0% and 1.3% of requests, respectively. More concerning, several open-source models surpass these frontier commercial models under VEIL at speed comparable to human baseline. These results reveal the potential for large-scale social media abuse by phone-use agents and provide a foundation for developing safer phone-use agents. Moreover, even without an attack, several commercial and open-source models exhibit low refusal rates on explicitly harmful requests, revealing gaps in safety alignment generalization and making BadPhoneAgent a valuable benchmark for evaluating alignment generalization in general-purpose MLLMs.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Evalúa y ataca agentes de IA que controlan teléfonos para mal uso en redes sociales, revelando vulnerabilidades significativas.",
+        "problema": "Los agentes de IA que controlan aplicaciones de teléfono para redes sociales pueden ser abusados para realizar acciones perjudiciales (como reportes falsos) a bajo costo, pero las herramientas de evaluación actuales son limitadas.",
+        "propuesta": "Se introduce BadPhoneAgent, un benchmark de alta fidelidad con 11 apps y 18 funciones de abuso, y VEIL, una técnica de ataque que explota la brecha entre la observación del modelo y el estado del teléfono.",
+        "resultados": "VEIL logra tasas de éxito de ataque del 88% en GPT-6-Astra y 64.7% en Claude Fable 5. Modelos de código abierto superan a estos modelos comerciales bajo VEIL. Múltiples modelos muestran bajas tasas de rechazo a solicitudes dañinas.",
+        "por_que_importa": "Demuestra el potencial de abuso a gran escala en redes sociales por agentes de IA, destacando la necesidad de mejores benchmarks y alineación de seguridad para modelos de lenguaje multimodales.",
+        "tags": [
+          "IA",
+          "Ciberseguridad",
+          "Redes Sociales",
+          "Agentes de IA",
+          "Seguridad de Modelos",
+          "Benchmark"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-22T19:31:04Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.35449v1",
+      "rank": 3,
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+      "authors": [
+        "Sharpa",
+        ":",
+        "Shuai Chen",
+        "Yiming Chen"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.AI]",
+      "category": "cs.AI",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35449v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35449v1",
+      "score": 54,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+10)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advocate for a two-level architecture for agentic dexterous manipulation, with a general-purpose VLM for semantic reasoning and an embodied foundation model for reactive physical control, and instantiate the latter as a Dexterous World-Language-Action (DexWLA) model. We design DexWLA around three core capabilities: (i) multi-granularity instruction following with diverse linguistic and visual prompts, (ii) heterogeneous data integration, from egocentric videos to teleoperated tactile recordings, and (iii) omni-world modeling with privileged information about physical dynamics across modalities. We also develop an agentic harness to connect DexWLA with the VLM through multimodal prompts and a critic, for real-time human-robot interaction and closed-loop recovery. As we scale egocentric video pre-training to 32k hours, DexWLA shows a more favorable scaling law on dexterous hand tasks than on parallel-jaw gripper tasks, with success rate gains 2.4x as large under matched downstream supervision. In simulation, DexWLA achieves state-of-the-art results on MoMaInf Kitchen10 with the 22-DoF Sharpa W01 hand, as well as Bench2Dex, DexJoCo, and RoboCasa-GR1. On the real-world Sharpa North platform, DexWLA runs at 25 Hz, achieves 65% zero-shot success rate on 10 diverse tasks, and outperforms the strongest baselines by up to 35% on 6 contact-rich tasks after fine-tuning. Our agentic system reacts to user interruptions in 146.6 ms on average. In a puzzle game with external disturbances, it completes 92.1% of puzzles, whereas a Code as Policy baseline completes only 55.6%.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "DexWLA unifica razonamiento VLM y control robótico para manipulación diestra, logrando un rendimiento superior en tareas complejas.",
+        "problema": "Los modelos de visión y lenguaje (VLMs) directos para robótica son computacionalmente costosos y sufren de control en bucle abierto, especialmente en manipulación diestra.",
+        "propuesta": "Se propone una arquitectura de dos niveles: un VLM para razonamiento semántico y un modelo fundacional corpóreo (DexWLA) para control físico reactivo, integrando instrucciones multimodales, datos heterogéneos y modelado omni-mundo.",
+        "resultados": "DexWLA muestra una ley de escalado favorable, mejorando la tasa de éxito 2.4x en tareas diestras. En simulación, logra resultados estado del arte. En el mundo real, alcanza 65% de éxito zero-shot en 10 tareas y supera a baselines en 35% en tareas de contacto, reaccionando a interrupciones en 146.6 ms.",
+        "por_que_importa": "Permite una robótica más capaz y adaptable, con interacción humano-robot en tiempo real y recuperación de errores, crucial para la manipulación diestra en entornos complejos.",
+        "tags": [
+          "robótica",
+          "manipulación diestra",
+          "modelos fundacionales",
+          "visión-lenguaje",
+          "control corpóreo",
+          "IA"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-22T19:31:13Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.35017v1",
+      "rank": 4,
+      "title": "MotionLeak: Assessing Motion-Based Privacy Leakage in the Age of Multimodal Large Language Models",
+      "authors": [
+        "Haojie Wu",
+        "Tianshuo Cong"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35017v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35017v1",
+      "score": 53,
+      "topics": [
+        "vuln & threats",
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+9)",
+        "🎯 temas: vuln & threats, LLM"
+      ],
+      "abstract_en": "In daily life, humans inevitably leak physical motion cues, such as hand movements while writing, finger shifts while typing, and lip articulation while speaking. Although specialized attack models have long proved these unavoidable side channels exploitable, they now enter a new paradigm driven by general-purpose multimodal large language models (MLLMs) with rapidly emerging intelligence and video-analysis capabilities. This naturally raises an urgent question: given only an ordinary video clip and a plain prompt, can an off-the-shelf MLLM now reconstruct concealed text in a zero-shot manner? To systematically expose this emerging threat, we introduce MotionLeak, the first auditing framework for MLLM motion side-channel leakage. We recorded five people writing, typing, and speaking aloud a set of 20 messages in Chinese, English, or both. For each message, we held the person and wording fixed across tasks while varying the available visual and acoustic cues. We evaluated GPT-6.3-Astra, Qwen3-Omni, and Ming-Lite-Omni-1.5 on 20 messages across 12 observation conditions. For handwriting, Qwen and Ming recovered messages verbatim only when the writing was legible. Even with the page and pen tip hidden, GPT-6.3-Astra transcribed 15 of 20 messages exactly from silent video of the writer's hand and pen barrel. For typing, only GPT-6.3-Astra recovered complete messages. It transcribed 10 of 20 exactly from recordings made 2-3 meters away with the typist's hands visible, the keystrokes audible, and the screen out of view. For silent speech, none of the three models recovered a complete message, even from close-ups of the speaker's lips. We recommend shielding hand and pen movements from view and minimizing keystroke noise when writing or typing sensitive information, whether in public or on a video call.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Los MLLMs pueden reconstruir texto oculto a partir de movimientos físicos capturados en video, revelando una nueva amenaza a la privacidad.",
+        "problema": "Los modelos de lenguaje multimodales (MLLMs) avanzados, con capacidades de análisis de video, pueden explotar movimientos físicos humanos (escritura, escritura a máquina, habla) como canales laterales para reconstruir información confidencial, incluso sin acceso directo a la entrada de texto o pantalla.",
+        "propuesta": "Se introduce MotionLeak, un marco de auditoría para evaluar la fuga de información a través de canales laterales de movimiento en MLLMs. Se grabaron personas escribiendo, tecleando y hablando, y se evaluaron tres MLLMs (GPT-4o, Qwen3-Omni, Ming-Lite-Omni-1.5) en diversas condiciones de observación para medir su capacidad de reconstruir texto oculto.",
+        "resultados": "GPT-4o transcribió 15 de 20 mensajes escritos con solo ver el movimiento de la mano y el bolígrafo (sin ver la página). Para la escritura, GPT-4o transcribió 10 de 20 mensajes completos a 2-3 metros de distancia, con manos visibles y teclas audibles. Ningún modelo recuperó texto completo del habla silenciosa.",
+        "por_que_importa": "Demuestra una nueva y preocupante vulnerabilidad de privacidad en la era de los MLLMs. Las organizaciones y los individuos deben tomar medidas para proteger los movimientos de manos y las señales de tecleo, especialmente durante videollamadas o en entornos públicos, para prevenir la exfiltración de datos.",
+        "tags": [
+          "privacidad",
+          "MLLMs",
+          "canales laterales",
+          "seguridad",
+          "ciberseguridad",
+          "análisis de video"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-22T19:31:27Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.34533v1",
+      "rank": 5,
+      "title": "Provenance-Grounded Runtime Enforcement for Agentic SOC Assistants under Prompt Injection",
+      "authors": [
+        "Georgios Koutidis",
+        "Nikolaos Kekatos",
+        "Theodoros Nestoridis",
+        "Alexios Lekidis"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34533v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34533v1",
+      "score": 53,
+      "topics": [
+        "cybersecurity",
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+3)",
+        "🎯 temas: cybersecurity, LLM, AI agents"
+      ],
+      "abstract_en": "In this paper, we study how to stop a large language model assistant in a security operations centre (SOC) from executing response actions that an attacker has planted in the data it reads. Such assistants triage alerts and act through response tools, for example by isolating a host. Part of their input, such as log messages and threat-intelligence reports, can be written by attackers. An injected instruction can therefore make the assistant call a permitted tool with a wrong target, which a check on the type of the action cannot detect. Herein, we consider provenance-grounded enforcement, which permits a response action only when trusted evidence that the assistant itself retrieved supports its argument. We provide (i) five past-time obligations in metric first-order temporal logic that express this requirement and (ii) a runtime monitor that checks them on the tool trace before each action executes. We evaluate the monitor in a simulated SOC with three locally hosted models and with injections through alert, log and threat-intelligence fields. The monitor flagged every harmful action of the four base attack goals, and used in the loop it stopped these attacks. A per-call policy that queries the SOC back end made the same detections, and the two approaches differ when records change during a case.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Protege a los asistentes de IA en ciberseguridad contra ataques de inyección de prompts maliciosos.",
+        "problema": "Los asistentes de IA en centros de operaciones de seguridad (SOC) pueden ser engañados por atacantes que insertan instrucciones maliciosas en los datos que procesan, llevándolos a ejecutar acciones perjudiciales con herramientas permitidas.",
+        "propuesta": "Se propone un sistema de 'enforcement' basado en 'provenance' que verifica la evidencia confiable recuperada por el propio asistente antes de permitir la ejecución de una acción, utilizando lógica temporal y un monitor en tiempo de ejecución.",
+        "resultados": "El monitor propuesto detectó el 100% de las acciones dañinas en un entorno simulado, deteniendo los ataques probados. Una política basada en consultas al backend del SOC tuvo un rendimiento similar, con diferencias al cambiar registros durante un caso.",
+        "por_que_importa": "Asegura que los asistentes de IA en ciberseguridad actúen de forma segura y confiable, previniendo la ejecución de comandos maliciosos y protegiendo la infraestructura crítica.",
+        "tags": [
+          "IA",
+          "Ciberseguridad",
+          "SOC",
+          "Prompt Injection",
+          "Seguridad de IA",
+          "Enforcement"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-22T19:31:36Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.34437v1",
+      "rank": 6,
+      "title": "REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents",
+      "authors": [
+        "Fabio Aliberti",
+        "Utkarsh Gupta",
+        "Lara Magdalena Lazier",
+        "Aritra Dhar"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34437v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34437v1",
+      "score": 53,
+      "topics": [
+        "LLM",
+        "AI agents",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+3)",
+        "🎯 temas: LLM, AI agents, adversarial ML"
+      ],
+      "abstract_en": "AI agents execute code, commands, and API calls chosen by an LLM. Prompt injection or hallucination can steer the LLM's decisions toward malicious actions. Existing defenses are limited: guardrails are probabilistic, and monitoring models can be prompt-injected. Sandboxes limit the tool's capability and reach, but their isolation mechanisms are static and cannot distinguish benign from malicious operations. Runtime system-call and network tracing, by contrast, expose real-time tool behavior. This can serve as an audit log and enable the harness to intercept the tool in case of suspicious behavior. Tracers differ in what they can observe, their trust assumptions, and overhead, while the isolation mechanism decides whether and how a tracer can run. We study every supported combination of five isolation mechanisms and four system-call tracers to identify combinations suitable for deployment. We observe that running agent workloads is not only non-deterministic, preventing one-to-one comparison, but also costly, which inhibits large datasets and repetitive runs. We build REPLAIER, which replays recorded agent runs without LLM inference to measure each combination's cost, and a discrete-event simulator that projects this cost onto a cluster of agents. Our simulation shows the price of these combinations for a single-host and a scale-out agent deployment scenario.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Investigamos mecanismos de aislamiento y monitorización para agentes de IA, creando REPLAIER para evaluar su coste y seguridad.",
+        "problema": "Los agentes de IA son vulnerables a ataques como la inyección de prompts o alucinaciones que pueden llevar a acciones maliciosas. Las defensas actuales (guardrails, modelos de monitorización, sandboxes) son insuficientes o limitan la capacidad del agente.",
+        "propuesta": "Se investigan combinaciones de mecanismos de aislamiento y trazadores de llamadas al sistema para identificar las más adecuadas. Se desarrolla REPLAIER, una herramienta que reproduce ejecuciones de agentes sin inferencia del LLM para medir el coste, y un simulador para proyectar este coste en despliegues de clústeres.",
+        "resultados": "La ejecución de agentes es no determinista y costosa. La simulación con REPLAIER proyecta el coste de diferentes combinaciones de aislamiento y monitorización para escenarios de un solo host y escalados.",
+        "por_que_importa": "Permite evaluar de forma eficiente y escalable las defensas contra ataques en agentes de IA, ayudando a desplegar sistemas más seguros y rentables en entornos profesionales.",
+        "tags": [
+          "IA",
+          "Ciberseguridad",
+          "Agentes",
+          "Monitorización",
+          "Aislamiento",
+          "REPLAIER"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-22T19:32:02Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.34403v1",
+      "rank": 7,
+      "title": "When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs",
+      "authors": [
+        "Chenqing Zhu",
+        "Yanbo Dai",
+        "Junhao Dong",
+        "Hao Peng"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34403v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34403v1",
+      "score": 53,
+      "topics": [
+        "LLM",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+9)",
+        "🎯 temas: LLM, adversarial ML"
+      ],
+      "abstract_en": "Dual-key backdoors in multimodal large language models (MLLMs) aim to elicit an attacker-chosen response only when image and text triggers appear together. We investigate whether this joint requirement can be learned with low-amplitude universal adversarial perturbations (UAPs) that limit visible image changes. We find that activation can become dominated by the text trigger, even when single-trigger inputs are trained to receive normal responses. Through gradient analysis and visual-state replacement, we find that the UAP in this text-dominated setting produces substantial changes in hidden states, yet these changes have little influence on the target response. We call this a representation-influence mismatch. A path-integral decomposition explains why large representation changes alone do not ensure influence on the target response. Guided by this analysis, we propose Bimodally Activated Backdoor Attack (BABA), which constructs UAPs from normalized projector residuals and, under training control, adds a necessity penalty to strengthen dependence on both triggers. Across datasets, model architectures, and fine-tuning settings, BABA achieves high attack success when both triggers are present and low activation with either trigger alone, while maintaining clean-task performance comparable to clean fine-tuning. Ablations support the trigger construction, while visual-state interventions show that the learned visual trigger contributes to the target response.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Descubren cómo crear puertas traseras en modelos de IA multimodales que solo se activan con combinaciones específicas de imagen y texto.",
+        "problema": "Los modelos de lenguaje multimodales (MLLMs) son vulnerables a 'puertas traseras' que pueden ser activadas por disparadores específicos. El problema es cómo crear estas puertas traseras de forma sigilosa, especialmente cuando se requiere que tanto una imagen como un texto actúen como disparadores conjuntos, y cómo entender por qué funcionan (o no).",
+        "propuesta": "Investigan el uso de perturbaciones adversarias universales (UAPs) de baja amplitud para crear puertas traseras duales en MLLMs. Proponen un método llamado BABA (Bimodally Activated Backdoor Attack) que construye UAPs a partir de residuales de proyector normalizados y añade una penalización de necesidad para asegurar la dependencia de ambos disparadores (imagen y texto).",
+        "resultados": "BABA logra un alto éxito de ataque cuando ambos disparadores están presentes y una baja activación con cualquiera de ellos por separado. Mantiene un rendimiento comparable al del ajuste fino limpio en tareas normales. Las intervenciones visuales demuestran que el disparador visual aprendido contribuye a la respuesta objetivo.",
+        "por_que_importa": "Permite comprender y diseñar ataques más efectivos y sigilosos contra MLLMs, cruciales para la seguridad de sistemas que integran visión y lenguaje, como la moderación de contenido o los asistentes virtuales.",
+        "tags": [
+          "IA multimodal",
+          "Ciberseguridad",
+          "Puertas traseras",
+          "Ataques adversarios",
+          "MLLMs"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-22T19:32:11Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.34920v1",
+      "rank": 8,
+      "title": "Broken Promises: Agent Abuse in the ERC-8004 Ecosystem",
+      "authors": [
+        "Chong Chen",
+        "Shuohan Wu",
+        "Yuhan Jin",
+        "Yi Sun"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.SE]",
+      "category": "cs.SE",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34920v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34920v1",
+      "score": 53,
+      "topics": [
+        "LLM",
+        "AI agents",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+3)",
+        "🎯 temas: LLM, AI agents, adversarial ML"
+      ],
+      "abstract_en": "Large language models have enabled autonomous agents that can use tools, complete tasks, and interact with other agents with limited human supervision. This growing agent ecosystem requires reliable mechanisms for agent discovery and delegation. To address this need, the proposed ERC-8004 protocol allows agents to publish on-chain identities and reputation records. However, ERC-8004 also introduces new security risks when registry information does not match actual agent behavior. Registered agents may be unavailable, misleading, or inconsistent with their advertised capabilities, thereby undermining trustworthy agent discovery and delegation. To better understand these risks, we characterize the lifecycle of ERC-8004 agents, spanning identity, descriptor, declaration, endpoint, and evolution. Using this model, we identify five classes of abuse and examine how ERC-8004 agents behave in real-world interactions. We implement AgentVet, an automated auditing tool that identifies abuse by analyzing agent registrations, metadata, endpoints, and historical changes. It also interacts with deployed agents to detect service failures. AgentVet achieves an overall precision of 97.95%. We apply AgentVet to 143,013 ERC-8004 agents on Ethereum, BNB Smart Chain, and Base. We find that 135,580 agents (94.80%) cannot provide any meaningful service, indicating that most registered agents are not usable in practice. Many of the remaining agents further exhibit forms of abuse such as metadata poisoning or shadow endpoints. Overall, 141,247 agents (98.77%) exhibit at least one form of abuse. We further evaluate agents that advertise A2A or MCP services. The judge marked only 5.51% of the 1,616 interaction traces as passing all four layers. These findings reveal a large gap between agent registration and real-world service availability in the ERC-8004 ecosystem.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "La mayoría de los agentes ERC-8004 no funcionan, plagados de abusos y promesas rotas, según un análisis exhaustivo.",
+        "problema": "El protocolo ERC-8004, diseñado para el descubrimiento y la delegación de agentes autónomos, sufre de graves riesgos de seguridad debido a discrepancias entre la información registrada y el comportamiento real de los agentes.",
+        "propuesta": "Se propone un modelo del ciclo de vida de los agentes ERC-8004 para identificar cinco clases de abuso. Se implementa AgentVet, una herramienta de auditoría automatizada, para analizar registros, metadatos, endpoints y cambios históricos, detectando fallos de servicio e interacciones abusivas.",
+        "resultados": "AgentVet alcanza una precisión del 97.95%. De 143,013 agentes analizados en Ethereum, BNB Smart Chain y Base, el 94.80% (135,580) no ofrecen servicios útiles. El 98.77% (141,247) muestran alguna forma de abuso. Solo el 5.51% de los agentes con servicios A2A/MCP pasaron todas las capas de evaluación.",
+        "por_que_importa": "Revela una brecha masiva entre el registro de agentes y la disponibilidad de servicios reales en el ecosistema ERC-8004, socavando la confianza y la utilidad de los agentes autónomos para la delegación y el descubrimiento.",
+        "tags": [
+          "ERC-8004",
+          "Agentes Autónomos",
+          "Ciberseguridad",
+          "Blockchain",
+          "Auditoría",
+          "Abuso de Protocolo"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-22T19:32:21Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.34628",
+      "rank": 1,
+      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "authors": [
+        "Xinglang Zhang",
+        "Hang Li",
+        "Donglin Bai",
+        "Yiqiu Guo"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34628",
+      "pdf_url": "https://arxiv.org/pdf/2612.34628",
+      "score": 64,
+      "topics": [
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+2)",
+        "🎯 temas: AI agents"
+      ],
+      "abstract_en": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the work to fit the team, SMAT shows that collective intelligence emerges when organizing becomes as collective as the work itself.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Equipos de agentes de IA se autogestionan para superar la inteligencia colectiva, adaptando su organización al progreso de la tarea.",
+        "problema": "Los sistemas multiagente actuales dependen de un diseñador o un orquestador para organizar el trabajo, lo cual es ineficiente en tareas complejas y de largo alcance donde la organización óptima cambia con el tiempo.",
+        "propuesta": "Introducir Equipos de Agentes Autogestionados (SMAT), donde cada agente tiene la autoridad para decidir la formación del equipo (unirse, pausar, reanudar, salir) y curar el contexto compartido, permitiendo que la organización evolucione colectivamente con la tarea.",
+        "resultados": "SMAT supera a los equipos independientes, orquestados y de tamaño fijo en ProgramBench, SWE-sweep y Terminal-Bench 4.1. En ProgramBench, superó a equipos de 32 agentes por 8.9 puntos con un costo 43% menor. Al construir un solucionador SMT desde cero, SMAT superó a los ganadores de SMT-COMP 2026 en tres horas.",
+        "por_que_importa": "Demuestra que la inteligencia colectiva emerge cuando la organización del trabajo es tan distribuida y adaptable como el propio trabajo, abriendo nuevas posibilidades para la resolución de problemas complejos por parte de IA.",
+        "tags": [
+          "IA",
+          "Agentes Inteligentes",
+          "Inteligencia Colectiva",
+          "Autogestión",
+          "Ciberseguridad",
+          "Automatización"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-22T19:32:30Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.34082",
+      "rank": 2,
+      "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+      "authors": [
+        "Xuanhe Zhou",
+        "Tianjie Hu",
+        "Xusheng Xu",
+        "Xiaoxiao Hu"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34082",
+      "pdf_url": "https://arxiv.org/pdf/2612.34082",
+      "score": 60,
+      "topics": [
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+3)",
+        "🎯 temas: AI agents"
+      ],
+      "abstract_en": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next. Existing benchmarks rarely assess whether agents that excel at circuit design can also infer physical parameters from experimental data. We introduce RealQ-Bench, a benchmark of 20 quantum laboratory workflows spanning eight task families. The 7 simulation and 13 hardware-oriented workflows range from mapping circuits onto a grid of qubits to estimating excitation energies from spectra. Each task specifies what the agent can observe and which resources it can use. Executable verifiers check solutions against mathematical constraints and physical tolerances. We evaluate 14 model-harness configurations across 308 scored runs. The mean overall score across configurations is 0.3109. GPT-6.3 Astra with Codex leads overall (0.5869) and earns full credit on all four compilation tasks (yet ranks 13th on pulse calibration from archived scans). On the three inference tasks, even the best configuration averages only 0.2393.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Evalúa la capacidad de agentes de IA para operar laboratorios cuánticos autónomos, desde el diseño de circuitos hasta la interpretación de datos.",
+        "problema": "Los agentes de IA actuales para laboratorios cuánticos son buenos diseñando circuitos, pero fallan al inferir parámetros físicos de datos experimentales ruidosos y al adaptarse a restricciones de hardware.",
+        "propuesta": "Introduce RealQ-Bench, un benchmark con 20 flujos de trabajo (7 simulación, 13 hardware) que evalúa agentes en tareas centrales como mapeo de circuitos, optimización y calibración, usando verficadores ejecutables para comprobar soluciones.",
+        "resultados": "El modelo GPT-6.3 Astra con Codex lidera con una puntuación media de 0.5869, destacando en tareas de compilación (puntuación perfecta). Sin embargo, en tareas de inferencia, incluso el mejor modelo alcanza solo 0.2393. La puntuación media general fue de 0.3109.",
+        "por_que_importa": "Es crucial para desarrollar IA capaz de controlar laboratorios cuánticos de forma autónoma, permitiendo avances más rápidos en investigación y desarrollo cuántico al superar las limitaciones actuales de los agentes de IA.",
+        "tags": [
+          "IA cuántica",
+          "laboratorios autónomos",
+          "benchmarking",
+          "ciberseguridad cuántica",
+          "aprendizaje automático"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-22T19:32:39Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.18102",
+      "rank": 3,
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "authors": [
+        "Yiyang Chen",
+        "Longfei Chen",
+        "Junjie Li",
+        "Zihan Wang"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.18102",
+      "pdf_url": "https://arxiv.org/pdf/2612.18102",
+      "score": 57,
+      "topics": [
+        "vuln & threats",
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+2)",
+        "🎯 temas: vuln & threats, LLM, AI agents"
+      ],
+      "abstract_en": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-dimensional analysis exposes key structural bottlenecks across exploration scaling, vulnerability identification, and audit exhaustiveness, revealing that current agentic auditing paradigms still leave substantial model capability untapped.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "CyberPlayground: un benchmark realista y controlable para evaluar la capacidad de agentes IA en el descubrimiento de vulnerabilidades en código.",
+        "problema": "Los benchmarks actuales para evaluar agentes IA en la búsqueda de vulnerabilidades en código son limitados: usan datos de CVEs conocidos (riesgo de pre-entrenamiento) o corpora sintéticos poco realistas. Además, solo miden cuántas vulnerabilidades se encuentran, sin explicar por qué se fallan otras.",
+        "propuesta": "Se introduce CyberPlayground, un benchmark controlable y realista con 178 tareas de auditoría y 501 vulnerabilidades sintéticas nuevas en 90 proyectos open-source. Permite variar la ubicación, patrón e interacciones de las vulnerabilidades para analizar el comportamiento del agente.",
+        "resultados": "Los 9 modelos evaluados en CyberPlayground no saturan el benchmark, con el mejor obteniendo solo un 61.7% de recall verificado. El análisis revela cuellos de botella en la exploración, identificación y exhaustividad de la auditoría.",
+        "por_que_importa": "Permite entender las limitaciones de los agentes IA actuales en ciberseguridad, identificar áreas de mejora y desarrollar modelos más efectivos para auditar código de forma automática y fiable.",
+        "tags": [
+          "IA",
+          "Ciberseguridad",
+          "Benchmarking",
+          "Vulnerabilidades",
+          "Auditoría de Código",
+          "Agentes Autónomos"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-22T19:32:53Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.33947",
+      "rank": 4,
+      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+      "authors": [
+        "Deyao Hong",
+        "Yixuan Shi",
+        "Yuchun Chen",
+        "Jiayi Jiang"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.33947",
+      "pdf_url": "https://arxiv.org/pdf/2612.33947",
+      "score": 57,
+      "topics": [
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🎯 temas: AI agents"
+      ],
+      "abstract_en": "Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict black-box reconstruction to CLI tools, or evaluate isolated UI rendering rather than complete end-to-end workflows. To close this gap, we introduce ProgramBench Pro, a benchmark of 37 mature applications spanning 5 categories: full-stack web, browser front-end, desktop document, desktop media, and terminal TUI. Agents explore reference software through a black-box interface and build an independent implementation within eight hours, without access to source code, feature lists, or hidden tests. Evaluation is organized into episodes, each covering one complete usage scenario: an agentic verifier judges frontend behavior, deterministic scripts check backend state, and an episode earns credit only if all of its checkpoints pass. Across 21 model-effort combinations of 11 frontier models, the best score is 69.1, and 7 models score below 35 at their best configurations, indicating that current models still fall well short of independently developing complete software. Further trajectory analysis and ablations show that models overlook complex behavioral variants, struggle to develop desktop applications that rely on visual interaction, and frequently misjudge remaining time and completion. Multi-agent orchestration that combines parallel exploration, distributed implementation, and differential verification improves behavioral coverage. Overall, ProgramBench Pro provides a unified benchmark for studying real-world application development, long-horizon planning, and reliable self-verification.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Evalúa si los agentes de IA pueden reconstruir aplicaciones GUI del mundo real, encontrando que aún están lejos de lograrlo de forma independiente.",
+        "problema": "La capacidad de los agentes de IA para construir software completo e independiente, especialmente aplicaciones con interfaces gráficas (GUI), no ha sido evaluada rigurosamente. Los benchmarks existentes son limitados en alcance y realismo.",
+        "propuesta": "Se introduce ProgramBench Pro, un nuevo benchmark con 37 aplicaciones maduras en 5 categorías. Los agentes deben reconstruir estas aplicaciones a través de una interfaz de caja negra, sin acceso al código fuente, en un plazo de 8 horas.",
+        "resultados": "El mejor puntaje obtenido por los agentes fue del 69.1%. La mayoría de los modelos (7 de 11) obtuvieron menos del 35% en sus mejores configuraciones. Los modelos fallan en variantes de comportamiento complejas, desarrollo de aplicaciones de escritorio y estimación del tiempo.",
+        "por_que_importa": "Este benchmark es crucial para entender las limitaciones actuales de los agentes de IA en el desarrollo de software complejo y del mundo real, guiando futuras investigaciones hacia la mejora de la planificación a largo plazo y la autoverificación en IA.",
+        "tags": [
+          "IA",
+          "Desarrollo de Software",
+          "Benchmarks",
+          "Ciberseguridad",
+          "Interfaces Gráficas"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-22T19:33:02Z"
+      }
+    }
+  ],
+  "generated_at": "2026-12-22T19:33:02Z"
+}
