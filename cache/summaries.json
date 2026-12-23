@@ -16577,5 +16577,271 @@
     ],
     "model": "gemini-2.5-flash-lite",
     "generated_at": "2026-12-22T19:33:02Z"
+  },
+  "arxiv:2612.36512v1": {
+    "tldr": "Detecta ataques de inyección indirecta en LLMs usando firmas de entropía, complementando filtros de perplejidad.",
+    "problema": "Los agentes LLM que usan herramientas son vulnerables a inyecciones de prompt indirectas ocultas en observaciones de herramientas, incluso cuando los filtros de perplejidad fallan.",
+    "propuesta": "Utiliza CPD Online, un monitor de cambio de punto de entropía, para detectar instrucciones adversarias en observaciones de herramientas, complementando los filtros de perplejidad.",
+    "resultados": "En ataques AdvPrompter, CPD Online mejora el recall en 21 y 30 puntos porcentuales en Llama3.1 y Ministral3, respectivamente, bajo una restricción de 5% de falsos positivos. Contra ataques TAP, logra AUROC de 0.99, 0.92 y 0.97 en Llama3.1, Qwen3 y Ministral3. Detecta el 90% de ataques IterInject en Qwen3 y 75% en Ministral3 que superan los filtros de perplejidad.",
+    "por_que_importa": "Ofrece una capa adicional de seguridad para proteger a los agentes LLM de ataques sofisticados que evaden las defensas actuales, mejorando la fiabilidad de las interacciones con herramientas.",
+    "tags": [
+      "LLM",
+      "Ciberseguridad",
+      "Inyección de Prompt",
+      "Entropía",
+      "Perplejidad",
+      "Agentes IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-23T19:12:28Z"
+  },
+  "arxiv:2612.37432v1": {
+    "tldr": "Los LLMs pueden crear puertas traseras en modelos de IA que evaden defensas convencionales y auditorías de otros LLMs.",
+    "problema": "Las puertas traseras implantadas en modelos de IA mediante programación en el espacio de pesos (WSP) son difíciles de detectar y eliminar, especialmente cuando el atacante anticipa las defensas post-hoc.",
+    "propuesta": "Se introduce WEAVER, un marco de ataque y defensa donde un LLM intenta implantar una puerta trasera y otro LLM o defensa convencional intenta eliminarla, considerando la capacidad del atacante para razonar sobre las defensas.",
+    "resultados": "Las puertas traseras creadas sin considerar defensas son fáciles de eliminar. Sin embargo, un atacante que razona sobre los criterios de defensa puede crear puertas traseras que evaden defensas convencionales. Un LLM auditor puede eliminar puertas traseras adaptativas que las defensas convencionales no pueden, pero este beneficio se desvanece si el atacante puede entrenar el modelo en lugar de solo editar pesos.",
+    "por_que_importa": "Los atacantes con acceso a LLMs capaces pueden crear ataques más sofisticados que evaden las defensas actuales, lo que requiere el desarrollo de contramedidas más avanzadas, como auditorías basadas en gradientes, para mantener la seguridad de los modelos de IA.",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "Puertas Traseras",
+      "LLMs",
+      "Defensas Adaptativas"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-23T19:12:37Z"
+  },
+  "arxiv:2612.36688v1": {
+    "tldr": "AgentGuard protege a los agentes LLM de ataques de inyección maliciosa separando la autenticación de la autorización y verificando las políticas de acción.",
+    "problema": "Los agentes LLM que actúan en nombre de los usuarios utilizan credenciales de tipo 'bearer' que impersonan al usuario, careciendo de identidad del agente y registro de la autoridad delegada. Esto permite ataques de inyección indirecta (IPI) donde instrucciones maliciosas influyen en las acciones del agente sin invalidar las credenciales.",
+    "propuesta": "AgentGuard es un sistema de seguridad que separa la autenticación de la autorización a nivel de tarea. Establece una 'delegación autenticada' de autoridad al agente y utiliza la 'síntesis de políticas justo a tiempo' para limitar esa autoridad a la tarea actual. No clasifica contenido, sino que sintetiza políticas verificadas formalmente y las comprueba antes de autorizar acciones.",
+    "resultados": "AgentGuard reduce la tasa de éxito de ataques de inyección en el límite de las herramientas a casi cero. La utilidad bajo ataque y la utilidad benigna se mantienen a menos de un punto porcentual de un agente sin defensa. El tiempo de ejecución se multiplica por 5.6x y el contexto del agente crece un 14%.",
+    "por_que_importa": "Mejora significativamente la seguridad de los agentes LLM al prevenir ataques de inyección sin sacrificar la funcionalidad, permitiendo su uso más seguro en aplicaciones críticas.",
+    "tags": [
+      "seguridad LLM",
+      "agentes IA",
+      "autorización",
+      "inyección indirecta",
+      "delegación autenticada"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-23T19:12:46Z"
+  },
+  "arxiv:2612.37493v1": {
+    "tldr": "Entrenamos monitores de IA en tiempo real para detectar comportamientos maliciosos de agentes antes de que causen daño.",
+    "problema": "Los sistemas de IA actuales dependen de monitores que detectan comportamientos dañinos (scheming) después de que la acción ya ha ocurrido, haciendo el daño irreversible. Los monitores en tiempo real existentes son lentos, caros o imprecisos.",
+    "propuesta": "Desarrollamos un método para entrenar monitores de IA en tiempo real (online black-box, action-only) que evalúan las acciones de los agentes a medida que ocurren. Esto incluye la creación de un pipeline para etiquetar datos por paso y métricas que penalizan la detección tardía.",
+    "resultados": "Varios de sus monitores entrenados son Pareto-óptimos en coste-rendimiento y latencia-rendimiento. Un modelo Qwen3.8-27B supera a GPT-4.6 Sol en coste (14x menor) y latencia (mitad), y a Gemini 3.7 Flash y Claude Opus 4.8 con costes significativamente menores. Solo Gemini 3.1 Pro es marginalmente superior, pero a un coste y latencia mucho mayores.",
+    "por_que_importa": "Permite una supervisión de bajo coste y baja latencia de agentes de IA en tiempo real, previniendo daños antes de que sucedan y haciendo la IA más segura y confiable para su despliegue a largo plazo.",
+    "tags": [
+      "IA en tiempo real",
+      "Supervisión de agentes",
+      "Detección de engaño",
+      "Ciberseguridad",
+      "Modelos de lenguaje"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-23T19:12:56Z"
+  },
+  "arxiv:2612.36371v1": {
+    "tldr": "Estudio a gran escala revela prácticas y 'code smells' en frameworks de agentes LLM, destacando la necesidad de mejorar el soporte y la calidad del código.",
+    "problema": "Existe una falta de evidencia empírica sobre cómo los frameworks de agentes LLM influyen en las prácticas de desarrollo, la adopción y los riesgos de calidad, a pesar de su creciente uso en ingeniería de software y otras tareas.",
+    "propuesta": "Se realizó un estudio empírico a gran escala analizando 116 frameworks candidatos, identificando 10 populares, y sintetizando 14 mejores prácticas de construcción de agentes, de las cuales 7 se operacionalizaron en 10 patrones de 'code smell'. Se comparó el soporte de los frameworks y se analizaron más de 15,000 proyectos derivados.",
+    "resultados": "El soporte de los frameworks es desigual, con LangGraph liderando en soporte agregado, seguido por LangChain y CrewAI. Los 'code smells' son prevalentes en proyectos derivados: 96.79% tienen al menos un 'code smell', 75.33% tienen al menos dos, y 4.38% tienen cuatro o más.",
+    "por_que_importa": "Comprender y abordar las mejores prácticas y los 'code smells' en los frameworks de agentes LLM es crucial para mejorar la calidad, la mantenibilidad y la seguridad del software desarrollado con estas potentes herramientas.",
+    "tags": [
+      "agentes LLM",
+      "frameworks",
+      "code smells",
+      "ingeniería de software",
+      "calidad de código",
+      "estudio empírico"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-23T19:13:06Z"
+  },
+  "arxiv:2612.36500v1": {
+    "tldr": "VERA mejora la detección de vulnerabilidades en código usando IA, recuperando y alineando evidencia verificada para mayor precisión.",
+    "problema": "Los detectores de vulnerabilidades basados en LLMs y RAG son poco fiables porque recuperan fragmentos de código irrelevantes, mezclando información útil con código sin relación.",
+    "propuesta": "VERA propone un framework RAG que construye una base de conocimiento de 'slices' de evidencia de vulnerabilidad validados por caminos, entrena un recuperador para optimizar la utilidad de la decisión y separa el aprendizaje del recuperador del clasificador para reducir el sesgo.",
+    "resultados": "En PrimeVul, VERA alcanza un F1 de 0.8048 (5.24 puntos más que la mejor base) y en SVEN, un F1 de 0.6946 (4.68 puntos más). En DiverseVul, mejora un 8.34 F1. En RAG zero-shot, mejora la precisión en PrimeVul un 25.75% y el F1 de 0.4226 a 0.6590.",
+    "por_que_importa": "Priorizar evidencia histórica verificable y relevante para la decisión, en lugar de contexto genérico, es crucial para mejorar la fiabilidad y eficacia de la detección automatizada de vulnerabilidades en código.",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "Detección de Vulnerabilidades",
+      "RAG",
+      "LLMs",
+      "Ingeniería de Software"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-23T19:13:15Z"
+  },
+  "arxiv:2612.37651v1": {
+    "tldr": "PurpAgent integra razonamiento de seguridad en agentes de codificación para crear software más seguro automáticamente.",
+    "problema": "Los agentes de codificación basados en LLM, aunque funcionales, a menudo introducen vulnerabilidades de seguridad. Se necesita un mecanismo para que estos agentes revisen y reparen su propio código con un presupuesto de ejecución limitado.",
+    "propuesta": "Se introduce PurpAgent Harness, un andamiaje que traduce la evidencia del repositorio en obligaciones de seguridad explícitas para guiar la verificación y reparación. Se desarrolla PurpAgent 27B, un modelo único entrenado para realizar tanto codificación como revisión de seguridad.",
+    "resultados": "PurpAgent Harness mejora la tasa de aprobación conjunta de funcionalidad y seguridad (SecPass) en 2.15-14.52 puntos porcentuales sobre mini-SWE-agent. PurpAgent 27B logra 36.56% FuncPass y 17.74% SecPass, superando a su modelo base. El red-teaming aumentó la proporción de Aplicaciones Seguras del 35.0% al 55.0%.",
+    "por_que_importa": "Permite la automatización de la creación de software seguro, reduciendo la carga de la revisión manual y mejorando la robustez contra ataques, lo cual es crucial dada la creciente dependencia de agentes de codificación impulsados por IA.",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "Agentes de Codificación",
+      "LLM",
+      "Desarrollo Seguro"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-23T19:13:24Z"
+  },
+  "arxiv:2612.36511v1": {
+    "tldr": "Detectamos y corregimos fallos en el ecosistema de pagos x402 para agentes LLM, previniendo pérdidas financieras.",
+    "problema": "El protocolo de pago x402, usado por agentes LLM, tiene defectos de implementación que pueden causar pérdidas financieras, pero estos riesgos no se comprenden bien.",
+    "propuesta": "Se realizó un estudio empírico identificando 90 artefactos de evidencia de defectos en repositorios de x402, clasificándolos en 9 categorías. Se desarrolló PaySem, un detector que combina análisis estático y revisión semántica asistida por LLM para identificar estos defectos.",
+    "resultados": "PaySem identificó 82 de 90 defectos conocidos con 96.5% de precisión, 91.1% de recall y 93.7% de F1. En un análisis a gran escala, reportó 85 nuevos problemas, 77 validados manualmente, llevando a 11 correcciones.",
+    "por_que_importa": "Asegura la fiabilidad y seguridad financiera de los flujos de trabajo que utilizan agentes LLM y el protocolo x402, protegiendo a las empresas de pérdidas económicas.",
+    "tags": [
+      "ciberseguridad",
+      "agentes IA",
+      "protocolos de pago",
+      "detección de fallos",
+      "LLM"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-23T19:13:33Z"
+  },
+  "arxiv:2612.36522": {
+    "tldr": "La destilación de modelos de IA consolida conocimientos de múltiples expertos, pero la práctica supera a la investigación, necesitando un estándar.",
+    "problema": "La investigación en destilación de modelos de IA multi-profesor (MOPD) se queda atrás de la práctica industrial. Faltan estudios comparativos estandarizados, dificultando la evaluación y el progreso en la consolidación de capacidades de modelos especializados.",
+    "propuesta": "Se realiza un benchmark exhaustivo de 10 métodos representativos de MOPD en 6 dominios y 3 tamaños de modelo, utilizando 14 benchmarks y 450 evaluaciones, para establecer una base de comparación unificada.",
+    "resultados": "La destilación básica MOPD se acerca al rendimiento del conjunto de profesores, con diferencias clave en velocidad de convergencia, estabilidad y coste computacional. El rendimiento en tareas multi-turno difiere significativamente del de turno único.",
+    "por_que_importa": "Establece un estándar para comparar métodos MOPD, permitiendo a los investigadores centrarse en mejorar la consolidación práctica de capacidades de modelos de IA más allá de configuraciones de un solo profesor.",
+    "tags": [
+      "destilación de modelos",
+      "IA",
+      "benchmarking",
+      "modelos de lenguaje",
+      "ciberseguridad",
+      "computación"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-23T19:13:43Z"
+  },
+  "arxiv:2612.36271": {
+    "tldr": "Reconstruye características de alta resolución sin pérdidas, aprendiendo directamente de la afinidad semántica de las características.",
+    "problema": "Los métodos actuales para mejorar la resolución de características en modelos de visión (VFMs) supervisan el proceso indirectamente, lo que permite atajos como la apariencia RGB o la proximidad espacial en lugar de la coherencia semántica.",
+    "propuesta": "Proponemos Reconstruction without Reconstruction loss (RwR), que supervisa directamente el kernel de interpolación utilizando 'kernels oráculo' derivados de la afinidad entre características de alta y baja resolución.",
+    "resultados": "Los kernels oráculo superan a los métodos de vanguardia actuales sin entrenamiento. RwR aprende kernels que se transfieren entre VFMs y superan significativamente a los upsamplers universales anteriores, favoreciendo regiones semánticamente coherentes.",
+    "por_que_importa": "Permite mejorar la resolución de características de manera más efectiva y semánticamente coherente, crucial para aplicaciones de visión por computadora que requieren detalles finos y comprensión contextual.",
+    "tags": [
+      "visión por computadora",
+      "upsampling",
+      "características semánticas",
+      "modelos fundacionales",
+      "aprendizaje profundo"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-23T19:13:52Z"
+  },
+  "arxiv:2612.36781": {
+    "tldr": "Mira-Action traduce el movimiento de robots a mapas visuales para un mejor aprendizaje y control en el mundo real.",
+    "problema": "Los modelos de IA para robots tienen dificultades para alinear las representaciones visuales con las acciones de control de bajo nivel, lo que limita su capacidad para aprender y predecir movimientos.",
+    "propuesta": "Se introduce Mira-Action, una representación visual de acciones que codifica el movimiento del robot como mapas de coordenadas canónicas (CCMs) alineados con píxeles. Estos CCMs proporcionan una representación consistente de la superficie del robot, utilizándose tanto para condicionar modelos del mundo como para predecir acciones futuras.",
+    "resultados": "Experimentos en RoboTwin2.0 muestran mejoras en la predicción de video, recuperación de acciones y rendimiento de políticas. Las pruebas de manipulación en el mundo real demuestran robustez ante distracciones visuales y cambios de posición. El preentrenamiento adicional sugiere escalabilidad.",
+    "por_que_importa": "Permite a los robots comprender y predecir mejor sus propias acciones y las del entorno, mejorando la manipulación, la navegación y la interacción en el mundo real, incluso con cambios visuales.",
+    "tags": [
+      "robótica",
+      "visión por computadora",
+      "aprendizaje profundo",
+      "modelos del mundo",
+      "control de robots",
+      "IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-23T19:14:01Z"
+  },
+  "arxiv:2612.36354": {
+    "tldr": "Los jueces LLM muestran un acuerdo alto entre ellos, pero no necesariamente con las preferencias humanas, revelando sesgos compartidos.",
+    "problema": "Los paneles de jueces LLM se usan para evaluar modelos, pero su alto acuerdo entre ellos puede interpretarse erróneamente como alineación con el juicio humano, ocultando sesgos compartidos.",
+    "propuesta": "Se introduce la métrica Shared Judge Divergence Percentage (SDP) para cuantificar la variación compartida entre jueces LLM que no se explica por la preferencia humana, después de eliminar el ruido independiente en las calificaciones humanas. Se evalúan cinco estrategias de mitigación comunes.",
+    "resultados": "Seis de siete benchmarks muestran que los jueces LLM concuerdan más entre sí que con humanos. En cinco benchmarks, el SDP revela que entre el 19-48% de la variación compartida por los jueces no se explica por la preferencia humana. Ninguna de las cinco estrategias de mitigación probadas reduce consistentemente la divergencia compartida; algunas la aumentan.",
+    "por_que_importa": "Un alto acuerdo entre jueces LLM no garantiza la alineación con humanos. Es crucial medir la divergencia compartida para identificar y mitigar sesgos en la evaluación de modelos, asegurando evaluaciones más fiables y justas.",
+    "tags": [
+      "LLM",
+      "evaluación",
+      "sesgo",
+      "alineación",
+      "ciberseguridad",
+      "IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-23T19:14:11Z"
+  },
+  "arxiv:2612.36899": {
+    "tldr": "WorkX es un asistente de IA para escritorio que combina modelos locales y en la nube para mejorar la privacidad y reducir costos.",
+    "problema": "Los asistentes de escritorio actuales dependen de la nube, lo que genera preocupaciones sobre la privacidad de los datos y altos costos de inferencia, especialmente en tareas complejas que requieren capacidades combinadas.",
+    "propuesta": "WorkX integra inferencia local y en la nube, seleccionando dinámicamente el modelo más adecuado según la complejidad de la tarea y el uso de herramientas. Utiliza un historial de ejecución compartido y optimizaciones como cuantización de precisión mixta y decodificación especulativa para la eficiencia.",
+    "resultados": "La inferencia híbrida reduce el consumo de tokens en la nube en un 42.61% y los costos de API en un 38.05%, con una ligera disminución en la puntuación compuesta (de 95.53 a 86.44). Las optimizaciones locales logran aceleraciones de 2.83x y 3.40x en modelos específicos.",
+    "por_que_importa": "Permite crear asistentes de IA más eficientes, privados y rentables para el uso diario en escritorio, manteniendo un alto rendimiento en tareas complejas.",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "Privacidad",
+      "Eficiencia",
+      "Asistente de Escritorio",
+      "Computación Híbrida"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-23T19:14:20Z"
+  },
+  "arxiv:2612.36998": {
+    "tldr": "Los LLMs pueden mejorar su autoevaluación y precisión al 'repasar' sus respuestas, especialmente cuando se equivocan.",
+    "problema": "Los modelos de lenguaje grandes (LLMs) tienden a ser demasiado confiados en sus respuestas, lo que dificulta su fiabilidad. Aumentar el razonamiento explícito puede ser contraproducente para la autoevaluación.",
+    "propuesta": "Investigar cómo el 'looping' (reprocesamiento interno de la respuesta) en LLMs afecta la autoevaluación, comparando el aumento de la profundidad recurrente con el razonamiento explícito adicional.",
+    "resultados": "1) Los LLMs siguen sobreconfiados tras el looping. 2) Más 'repasos' mejoran la precisión y reducen la confianza en respuestas incorrectas, mejorando la calibración. 3) El razonamiento explícito adicional aumenta la confianza tanto en respuestas correctas como incorrectas. 4) Invertir en 'repasos' es más eficiente que en razonamiento explícito.",
+    "por_que_importa": "Permite desarrollar LLMs más fiables y precisos, optimizando el uso de recursos computacionales para mejorar su capacidad de autoevaluación.",
+    "tags": [
+      "LLMs",
+      "Autoevaluación",
+      "Ciberseguridad",
+      "IA",
+      "Confianza",
+      "Rendimiento"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-23T19:14:30Z"
+  },
+  "arxiv:2612.36623": {
+    "tldr": "El contexto situacional es más importante que las técnicas de prompt para mejorar las decisiones de los LLM.",
+    "problema": "Se desconoce el peso relativo de la información situacional, las técnicas de prompt y la elección del modelo al usar LLMs para la toma de decisiones operativas complejas.",
+    "propuesta": "Se realizó un experimento con 3 LLMs, 20 escenarios de decisión, 3 enfoques de rol, 2 niveles de contexto situacional y 3 técnicas de prompt para evaluar la calidad de las recomendaciones.",
+    "resultados": "Las diferencias entre escenarios explicaron el 28% de la varianza, superando a los prompts y modelos combinados (17%). 95 palabras adicionales de contexto mejoraron la calidad 0.77 puntos, frente a 0.44 de 'chain-of-thought'. El contexto mantuvo el 92% de su tamaño tras ajustar por longitud de respuesta.",
+    "por_que_importa": "Priorizar la provisión de información contextual detallada y relevante para la decisión es clave para maximizar la utilidad de los LLMs como herramientas de apoyo a la gestión.",
+    "tags": [
+      "LLMs",
+      "Toma de Decisiones",
+      "Ingeniería de Prompts",
+      "Contexto",
+      "Soporte a la Gestión",
+      "IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-23T19:14:39Z"
+  },
+  "arxiv:2612.28209": {
+    "tldr": "Los modelos de lenguaje saben reglas y cómo usarlas, pero fallan al decidir cuándo aplicarlas, incluso con correcciones.",
+    "problema": "Los modelos de lenguaje (LLMs) tienen dificultades para determinar cuándo aplicar una regla aprendida, a pesar de conocer la regla y cómo usarla. Esto lleva a errores de razonamiento al aplicar reglas incorrectamente o al no aplicarlas cuando es necesario.",
+    "propuesta": "Se evalúa el conocimiento condicional de los LLMs en siete familias de tareas de razonamiento. Se comparan problemas donde una regla es útil con otros similares donde lleva a error. Se mide la capacidad del modelo para juzgar cuándo usar la regla y para resolver el problema.",
+    "resultados": "En seis de los pares modelo-tarea, los modelos aplicaron reglas incorrectamente de forma repetida. Su precisión media equilibrada para juzgar cuándo usar una regla fue solo del 56%. Se demostró que se puede guiar a un modelo para reducir conversiones de unidades innecesarias, pero esto también redujo las recomendaciones correctas e incorrectas de caminar por igual en tareas cortas.",
+    "por_que_importa": "Comprender estas fallas en el conocimiento condicional es crucial para mejorar la fiabilidad y seguridad de los LLMs en aplicaciones prácticas, evitando que tomen decisiones erróneas basadas en la aplicación inapropiada de reglas.",
+    "tags": [
+      "LLMs",
+      "razonamiento",
+      "conocimiento condicional",
+      "errores",
+      "fiabilidad",
+      "IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-23T19:14:48Z"
   }
 }
