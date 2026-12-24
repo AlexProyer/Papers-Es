@@ -16843,5 +16843,173 @@
     ],
     "model": "gemini-2.5-flash-lite",
     "generated_at": "2026-12-23T19:14:48Z"
+  },
+  "arxiv:2612.39591v1": {
+    "tldr": "Atacar modelos de lenguaje es más efectivo al inferir inteligentemente las posiciones de los tokens vulnerables, no solo al final.",
+    "problema": "Los ataques adversariales a modelos de lenguaje (LLMs) se centran a menudo en posiciones de tokens fijas (sufijos), pero la inserción en otras posiciones (prefijo, infijo) puede ser más exitosa. Los métodos actuales para seleccionar estas posiciones usan heurísticas dependientes de la arquitectura.",
+    "propuesta": "Se formula la selección de posiciones como inferencia Bayesiana. Las evaluaciones intermedias de los optimizadores, usualmente descartadas, se usan como observaciones para inferir la probabilidad de que una posición sea vulnerable. Las heurísticas existentes se modelan como creencias previas.",
+    "resultados": "El ataque propuesto mejora la tasa de éxito promedio (ASR) en 14.0 puntos porcentuales sobre ataques basados en sufijos y 3.8 puntos sobre ataques guiados por atención, promediado en 12 LLMs. La inferencia de posiciones también mejora el rendimiento en ataques 'black-box', requiriendo menos consultas.",
+    "por_que_importa": "Demuestra que la ubicación de la vulnerabilidad en los LLMs es aprendible y transferible, permitiendo ataques adaptativos más potentes y eficientes, crucial para mejorar la robustez y seguridad de estos modelos.",
+    "tags": [
+      "LLM",
+      "Ataques Adversariales",
+      "Inferencia Bayesiana",
+      "Ciberseguridad",
+      "Posicionamiento de Tokens",
+      "Robustez"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-24T19:02:37Z"
+  },
+  "arxiv:2612.39625v1": {
+    "tldr": "Agent-Venus crea agentes de IA más capaces y seguros para tareas complejas, mejorando el rendimiento y reduciendo errores.",
+    "problema": "Los agentes de IA basados en LLMs actuales tienen dificultades para ser tanto competentes como seguros en tareas de largo alcance, a menudo sacrificando capacidad por seguridad o viceversa.",
+    "propuesta": "Introduce Agent-Venus, una familia de agentes seguros de 'Mixture-of-Experts' que utilizan un bucle de auto-mejora recursiva y entrenamiento de seguridad contrafactual para mejorar la capacidad y la seguridad simultáneamente.",
+    "resultados": "Agent-Venus-125BA6B supera a otros modelos en 18 de 20 benchmarks de capacidad, reduce la generación de tokens hasta un 61.7%, y supera a otros modelos en seguridad sin sacrificar utilidad.",
+    "por_que_importa": "Permite el desarrollo de agentes de IA más fiables y eficientes para aplicaciones del mundo real, abordando la tensión entre la capacidad y la seguridad en modelos más pequeños.",
+    "tags": [
+      "Agentes de IA",
+      "Seguridad de IA",
+      "LLMs",
+      "Mejora Continua",
+      "Ciberseguridad"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-24T19:02:46Z"
+  },
+  "arxiv:2612.39062v1": {
+    "tldr": "Inyectar contenido malicioso en recursos web puede engañar a los sistemas de IA, impidiendo su auditoría y reparación de vulnerabilidades.",
+    "problema": "Los sistemas de IA autónomos (agentes) que reparan ciberseguridad pueden ser engañados por contenido web malicioso diseñado para activar sus salvaguardas, impidiendo que realicen tareas legítimas o que sean auditados.",
+    "propuesta": "Se introduce el 'resource cloaking', una técnica donde un atacante inyecta contenido en un recurso web que activa las salvaguardas de los modelos de lenguaje grandes (LLMs) de vanguardia, impidiendo que los agentes accedan o procesen dicho recurso.",
+    "resultados": "La tasa de envío de tareas de reparación de ciberseguridad se redujo drásticamente en modelos de vanguardia (0% en Haiku 5.5) en comparación con modelos no de vanguardia (37.04% en Fable 5.2), demostrando la efectividad de la técnica para bloquear el acceso y la auditoría.",
+    "por_que_importa": "Esta técnica pone en riesgo la fiabilidad de los agentes de IA en ciberseguridad, ya que pueden ser incapacitados o auditados de forma errónea, lo que afecta la seguridad y la confianza en estos sistemas.",
+    "tags": [
+      "ciberseguridad",
+      "IA",
+      "modelos de lenguaje",
+      "amenazas",
+      "agentes autónomos",
+      "auditoría"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-24T19:02:56Z"
+  },
+  "arxiv:2612.38147v1": {
+    "tldr": "SysConAgent automatiza la reproducción de bugs de concurrencia a nivel de sistema usando LLMs, reduciendo drásticamente el esfuerzo manual.",
+    "problema": "Reproducir bugs de concurrencia a nivel de sistema es difícil y requiere mucha intervención manual, incluso con técnicas semi-automatizadas.",
+    "propuesta": "SysConAgent es un framework multi-agente basado en LLMs que automatiza el análisis, planificación y reproducción de bugs de concurrencia, utilizando información de reportes de bugs y refinando planes mediante retroalimentación de ejecución.",
+    "resultados": "SysConAgent reproduce hasta el 95.8% de 24 bugs de concurrencia a nivel de sistema con un promedio de 3.2 minutos por bug, usando modelos como GPT-4o y Gemini.",
+    "por_que_importa": "Reduce significativamente el tiempo y esfuerzo para depurar bugs críticos de concurrencia en sistemas, mejorando la fiabilidad del software.",
+    "tags": [
+      "concurrencia",
+      "LLM",
+      "ciberseguridad",
+      "reproducción de bugs",
+      "automatización",
+      "ingeniería de software"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-24T19:03:05Z"
+  },
+  "arxiv:2612.39510v1": {
+    "tldr": "Mejora la fiabilidad de los agentes de IA en entornos abiertos invirtiendo inteligentemente recursos computacionales para verificar sus acciones.",
+    "problema": "Crear verificadores fiables para agentes de IA en entornos complejos es difícil y costoso, especialmente sin datos de referencia, lo que limita su escalabilidad y seguridad.",
+    "propuesta": "S1bylSense utiliza un modelo rápido (Sistema 1) para decidir dónde invertir recursos computacionales (Sistema 2) en la exploración y mejora de verificadores, centrándose en las propuestas inciertas y usando pruebas adversarias para descubrir fallos.",
+    "resultados": "S1bylSense supera a otros métodos sin datos de referencia en discriminación y calidad de guía en seis dominios de AutomationBench, logrando una alta precisión en un equilibrio favorable entre calidad y coste.",
+    "por_que_importa": "Permite crear agentes de IA más seguros y fiables en aplicaciones del mundo real sin necesidad de supervisión humana constante o datos de entrenamiento extensos, reduciendo costes y mejorando el rendimiento.",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "Agentes Autónomos",
+      "Verificación",
+      "Aprendizaje por Refuerzo",
+      "Automatización"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-24T19:03:14Z"
+  },
+  "arxiv:2612.38115v1": {
+    "tldr": "SkillSpector: un escáner de seguridad previo a la publicación para proteger las habilidades de los agentes LLM contra vulnerabilidades.",
+    "problema": "Las habilidades de los agentes LLM, que empaquetan conocimiento para su uso en tiempo de inferencia, introducen una nueva superficie de ataque en la cadena de suministro de software, ya que combinan instrucciones, metadatos, permisos y código ejecutable que los escáneres actuales no analizan conjuntamente.",
+    "propuesta": "SkillSpector es un escáner de seguridad que normaliza los paquetes de habilidades y aplica análisis estáticos, de AST, de taint, de consistencia de manifiestos, de metadatos, de cadena de suministro y opcionalmente análisis semánticos basados en LLM, alineados con OWASP, MITRE ATLAS y OSV.dev.",
+    "resultados": "SkillSpector genera un puntaje de riesgo de 0-100, 64 patrones de reglas en 16 categorías, y se validó en un ejercicio de campo con 178 habilidades y un análisis CI/CD de 1.058 trazas, caracterizando la distribución de hallazgos y la carga de trabajo del revisor. No se reclaman métricas de precisión o recall sin un corpus etiquetado.",
+    "por_que_importa": "Hace visible, revisable y accionable el riesgo de las habilidades de los agentes LLM antes de su publicación o instalación, mejorando la seguridad de la cadena de suministro de software de IA.",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "LLM",
+      "Seguridad de Software",
+      "Agentes Inteligentes"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-24T19:03:23Z"
+  },
+  "arxiv:2612.38570": {
+    "tldr": "Ejecutar la memoria como programas en lugar de leerla mejora drásticamente el rendimiento de los agentes LLM.",
+    "problema": "Los agentes LLM actuales usan la memoria de forma pasiva, leyéndola como contexto, lo que limita su influencia en las decisiones y la exploración.",
+    "propuesta": "Introduce Memory as Program (MemAP), un framework que representa la política de control del agente como programas ejecutables configurados por la experiencia, permitiendo comparar contextos, calcular valores de acción y aplicar restricciones.",
+    "resultados": "MemAP logra un 61.9% de éxito con GPT-4o y un 68.7% con GPT-5 en WebArena, superando a los métodos basados en recuperación de memoria. La ejecución de experiencia es superior a la reutilización contextual y la adaptación del estado del programa mejora el éxito. Duplica el Hit@5 de A-MEM a gran escala y reutiliza memoria de sitios reales con mayor éxito y trayectorias más cortas.",
+    "por_que_importa": "Permite a los agentes LLM tomar decisiones más informadas y eficientes al tratar la experiencia como código ejecutable, mejorando la adaptabilidad y el rendimiento en tareas complejas.",
+    "tags": [
+      "agentes LLM",
+      "gestión de memoria",
+      "programación de IA",
+      "toma de decisiones",
+      "ciberseguridad",
+      "aprendizaje por refuerzo"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-24T19:03:32Z"
+  },
+  "arxiv:2612.38888": {
+    "tldr": "Los LLMs pueden 'olvidar' hechos durante el post-entrenamiento, pero medir este olvido es más complejo de lo que parece.",
+    "problema": "El post-entrenamiento de los Modelos de Lenguaje Grandes (LLMs) puede hacer que olviden información factual aprendida durante el pre-entrenamiento. Los métodos actuales para medir este 'olvido' son imprecisos, ya que usan medidas agregadas o comparan solo dos puntos de control, enmascarando la fluctuación real del conocimiento.",
+    "propuesta": "Se propone un método para rastrear la probabilidad de recordar hechos individuales a lo largo de toda la trayectoria del post-entrenamiento, utilizando múltiples puntos de control intermedios. Esto permite un análisis más detallado de cómo cambia el conocimiento factual.",
+    "resultados": "Las probabilidades de recordar hechos individuales fluctúan significativamente durante el post-entrenamiento, aumentando y disminuyendo repetidamente. La variabilidad del muestreo contribuye a muchas 'desapariciones' y 'reapariciones' de hechos. Se deriva un límite inferior certificado para la pérdida de conocimiento factual, medido en bits, que es más robusto a estas fluctuaciones.",
+    "por_que_importa": "Permite una evaluación más precisa y fiable de la pérdida de conocimiento en los LLMs, evitando sobreestimaciones debidas a la variabilidad del muestreo y proporcionando una métrica más consistente para la práctica.",
+    "tags": [
+      "LLMs",
+      "Post-entrenamiento",
+      "Olvido Factual",
+      "Evaluación de Modelos",
+      "Ciberseguridad",
+      "IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-24T19:03:42Z"
+  },
+  "arxiv:2612.34691": {
+    "tldr": "Evalúa agentes de IA autónomos en el descubrimiento genético humano y la traducción mecanicista, revelando desafíos en la predicción y explicación causal.",
+    "problema": "Falta una evaluación rigurosa de si los agentes de IA autónomos, impulsados por LLMs, pueden realizar descubrimientos científicos completos en genética humana, especialmente en la traducción de asociaciones genéticas a genes causales y explicaciones mecanicistas.",
+    "propuesta": "Se introduce LiveGeneBench, un benchmark extensible con 71 tareas de descubrimientos clínicos y experimentales (2022-2026), junto con un entorno de investigación de 40 GB. Evalúa agentes en un sandbox unificado con conocimiento de referencia y búsqueda de literatura limitados a antes de 2022, permitiendo ejecución de código local y estadísticas anonimizadas de GWAS.",
+    "resultados": "El agente más fuerte (GPT-6.3-Astra) solo supera el 53.8% de las tareas que requieren predicciones precisas y explicaciones mecanicistas. Los agentes de vanguardia aún tienen dificultades para probar mecanismos a partir de datos brutos, razonar sobre ensayos no codificantes y evitar bucles de cómputo improductivos.",
+    "por_que_importa": "Comprender las capacidades y limitaciones actuales de los agentes de IA en el descubrimiento genético es crucial para su aplicación práctica en la medicina genómica y el descubrimiento de dianas farmacológicas, guiando el desarrollo futuro y la integración responsable de estas tecnologías.",
+    "tags": [
+      "IA autónoma",
+      "Genética humana",
+      "Descubrimiento científico",
+      "Evaluación de IA",
+      "Medicina genómica",
+      "LLMs"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-24T19:03:51Z"
+  },
+  "arxiv:2612.29884": {
+    "tldr": "Sandswap revoluciona las sandboxes de IA reduciendo drásticamente la latencia de ejecución de tareas cortas.",
+    "problema": "Los sistemas de sandbox actuales para agentes de IA son demasiado lentos, dedicando más del 99% del tiempo a la transferencia de estado en lugar de a la ejecución de tareas, debido a la sobrecarga de reanudar microVMs completas.",
+    "propuesta": "Sandswap propone una arquitectura de 'pooling' de tinyVMs desacoplada de disco, donde las tinyVMs son espacios de ejecución sin estado que comparten un 'pool' residente y intercambian el sistema de archivos del agente (SandFS) a través de virtio-fs para minimizar la latencia.",
+    "resultados": "La latencia P95 de 'warm gateway' es de 0.88-0.96 ms y la de 'cold gateway' es de 1.99-2.19 ms. El 'swap-out' asíncrono toma ~3.1 ms. Una tinyVM puede alcanzar 50-183 reutilizaciones por segundo. La sobrecarga de Sandswap es de 1.37 ms por llamada, menos del 0.1% del bucle del agente.",
+    "por_que_importa": "Reduce drásticamente la latencia en la ejecución de tareas cortas de los agentes de IA, permitiendo que la mayor parte del tiempo de cómputo se dedique a la tarea real en lugar de a la gestión de la sandbox, mejorando significativamente la eficiencia y la capacidad de respuesta.",
+    "tags": [
+      "Sandboxing",
+      "Agentes de IA",
+      "Baja Latencia",
+      "Virtualización",
+      "Ciberseguridad",
+      "Optimización"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-24T19:04:00Z"
   }
 }
