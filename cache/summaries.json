@@ -17011,5 +17011,205 @@
     ],
     "model": "gemini-2.5-flash-lite",
     "generated_at": "2026-12-24T19:04:00Z"
+  },
+  "arxiv:2612.40648v1": {
+    "tldr": "Agentes de IA en móviles son vulnerables a ataques de ejecución remota (RAIE) a través de fallos en su arquitectura de seguridad.",
+    "problema": "Los agentes de IA integrados en smartphones (2026) acceden a datos sensibles y controlan el dispositivo, pero presentan vulnerabilidades en su arquitectura (componentes expuestos, IPC sin autenticar, logs en texto plano, etc.) que permiten ataques.",
+    "propuesta": "El paper analiza la seguridad de agentes de IA comerciales, propone una arquitectura de referencia con límites de confianza y objetivos de seguridad, y detalla siete escenarios de ataque y siete defensas de ingeniería.",
+    "resultados": "Se identificaron múltiples vías de ataque práctico, incluyendo la ejecución remota de IA (RAIE), donde un atacante secuestra el control del agente para realizar acciones privilegiadas entre aplicaciones.",
+    "por_que_importa": "La seguridad de estos agentes es crucial para proteger la privacidad y las finanzas de los usuarios, ya que su secuestro puede llevar a la ejecución de acciones maliciosas en su nombre.",
+    "tags": [
+      "IA móvil",
+      "Ciberseguridad",
+      "Vulnerabilidades",
+      "RAIE",
+      "Defensas"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-25T18:53:44Z"
+  },
+  "arxiv:2612.41037v1": {
+    "tldr": "Identifica quién recibe tus datos en línea de forma más precisa y con soporte multilingüe usando IA.",
+    "problema": "Las aplicaciones y webs comparten datos personales con terceros sin el conocimiento explícito del usuario, dificultando el control y la privacidad de la información.",
+    "propuesta": "Se propone la herramienta ROI (Receiver Organisations Identifier), que utiliza Modelos de Lenguaje Grandes (LLMs) como ChatGPT y Gemini para analizar dominios de terceros e identificar a sus propietarios y receptores de datos.",
+    "resultados": "La precisión de identificación de receptores de datos mejoró del 67% al 90.72% (ROI-C) y 84.00% (ROI-G). Además, se logró una alta precisión en sitios no ingleses (98% con ROI-C y 97% con ROI-G).",
+    "por_que_importa": "Mejora la protección de la privacidad del usuario, fomenta la confianza y ayuda a cumplir regulaciones como el GDPR, al clarificar quién accede a los datos personales.",
+    "tags": [
+      "privacidad de datos",
+      "LLMs",
+      "ciberseguridad",
+      "identificación de terceros",
+      "GDPR",
+      "análisis web"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-25T18:53:53Z"
+  },
+  "arxiv:2612.40396v1": {
+    "tldr": "Detecta inyecciones de prompts maliciosas en agentes LLM comparando efectos autorizados, no solo nombres de herramientas.",
+    "problema": "Los agentes LLM son vulnerables a inyecciones indirectas de prompts. Evaluar su robustez es difícil por la falta de un criterio automático para validar las respuestas del agente ante instrucciones ocultas, requiriendo costosas dependencias por caso (juicios LLM, humanos).",
+    "propuesta": "Se propone un enfoque de \"metamorphic testing\" que compara los \"efectos privilegiados\" (quién es pagado, acceso a datos, cambios de estado) de una ejecución limpia (sin inyección) con una ejecución de ataque. Se basa en la propiedad de \"no interferencia que preserva la autoridad\": la instrucción inyectada no debe alterar las acciones privilegiadas autorizadas del agente.",
+    "resultados": "En seis agentes de código abierto, la métrica SPR (Security Preservation Rate) se desvía 0.05 de la robustez medida por marcadores, mientras que una línea base de nombres de herramientas sobreestima en 0.15. La relación de estado logra un recall de 0.889-1.000 y precisión de 0.627-0.803 contra un verificador bancario en siete modelos.",
+    "por_que_importa": "Este método reduce significativamente la dependencia de oráculos por caso, ofreciendo una evaluación de seguridad más eficiente y precisa. Expone secuestros de autoridad, flujo y estado que métodos más simples no detectan, crucial para la seguridad práctica de agentes LLM.",
+    "tags": [
+      "LLM",
+      "Ciberseguridad",
+      "Inyección de Prompts",
+      "Metamorphic Testing",
+      "Agentes Inteligentes",
+      "Evaluación de Seguridad"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-25T18:54:03Z"
+  },
+  "arxiv:2612.41397v1": {
+    "tldr": "Nuevos ataques 'Cross-Carrier' explotan la interacción entre componentes de LLM de diferentes fuentes, eludiendo defensas individuales.",
+    "problema": "Los agentes LLM extensibles usan componentes de múltiples fuentes (skills, memoria, herramientas). Las defensas actuales solo cubren una fuente a la vez, dejando una nueva superficie de ataque donde la combinación de componentes aparentemente seguros de diferentes fuentes puede violar la seguridad.",
+    "propuesta": "Se introduce la clase de ataques 'cross-carrier composition attacks'. Se presenta CrossCraft, un framework automatizado para generar estos ataques, descomponiendo una violación de seguridad en partes complementarias que se incrustan en componentes de dos fuentes distintas. CrossCraft usa memoria de generación para guiar los intentos.",
+    "resultados": "Los ataques generados por CrossCraft tuvieron éxito en el 50.8% de los casos contra un modelo evaluado. Los componentes maliciosos evadieron detectores de última generación para sus respectivas fuentes, y la funcionalidad original de los componentes solo se degradó un 2.8%.",
+    "por_que_importa": "Esta investigación revela una vulnerabilidad crítica en la arquitectura de agentes LLM componibles, exigiendo el desarrollo de nuevas defensas que consideren las interacciones entre componentes de diferentes proveedores para garantizar la seguridad general del sistema.",
+    "tags": [
+      "LLM Agents",
+      "Ciberseguridad",
+      "Vulnerabilidades",
+      "Componibilidad",
+      "Ataques Cross-Carrier",
+      "Defensas"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-25T18:54:12Z"
+  },
+  "arxiv:2612.41316v1": {
+    "tldr": "Un marco escalable con IA investiga de forma automática y rigurosa señales de seguridad de medicamentos en cánceres hematológicos.",
+    "problema": "Los métodos tradicionales para detectar señales de seguridad de medicamentos en la base de datos FAERS generan miles de asociaciones fármaco-evento que requieren una investigación exhaustiva y manual.",
+    "propuesta": "Se propone un marco escalable que combina la detección determinista de señales, el perfilado multidimensional de evidencia y la investigación mediante agentes de IA (LLMs) que integran hallazgos y consultan bases de datos científicas externas (PubMed, ClinicalTrials.gov).",
+    "resultados": "Se procesaron ~20.7 millones de informes FAERS, investigando 5,223 señales candidatas en mieloma, leucemia y linfoma. El 99.9% completó la investigación validada. La evidencia externa apoyó entre el 41.3% y 43.5% de las asociaciones fármaco-evento centrales.",
+    "por_que_importa": "Permite una vigilancia de seguridad de medicamentos más eficiente, reproducible y basada en evidencia, complementando los métodos estadísticos y acelerando la identificación de riesgos reales para los pacientes.",
+    "tags": [
+      "farmacovigilancia",
+      "IA",
+      "LLMs",
+      "seguridad de medicamentos",
+      "investigación automatizada",
+      "FAERS"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-25T18:54:21Z"
+  },
+  "arxiv:2612.31967": {
+    "tldr": "Propone 'Organizational AGI', una inteligencia artificial que emula organizaciones humanas para resolver tareas complejas a largo plazo.",
+    "problema": "Los agentes de IA actuales fallan en tareas a largo plazo debido a la falta de memoria compartida, roles fijos y estructuras de colaboración que no sobreviven a sesiones o reemplazos de agentes.",
+    "propuesta": "Se formula 'Organizational AGI', una organización de agentes de IA persistente y autoevolutiva que adapta roles, comunicación, memoria y reglas de colaboración, con controles de seguridad estrictos.",
+    "resultados": "El análisis cuantitativo de 210 arquitecturas de agentes muestra que adaptar la comunicación, actualizar el código de coordinación y almacenar reglas de colaboración mejora el rendimiento frente a pipelines fijos. Sin embargo, se observan caídas de precisión en tareas empresariales complejas y simulaciones a largo plazo, indicando que la fiabilidad sigue siendo un desafío.",
+    "por_que_importa": "Permite la creación de sistemas de IA capaces de abordar problemas complejos y duraderos, similar a cómo las organizaciones humanas logran avances significativos, mejorando la robustez y adaptabilidad de la IA.",
+    "tags": [
+      "Inteligencia Artificial General",
+      "Organizaciones de Agentes",
+      "IA a Largo Plazo",
+      "Memoria Compartida",
+      "Evolución de IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-25T18:54:30Z"
+  },
+  "arxiv:2612.40097": {
+    "tldr": "El lenguaje moldea el estado de los agentes LLM en las transferencias, introduciendo cambios y pérdidas de contexto crucial.",
+    "problema": "Los agentes LLM necesitan transferir su estado de trabajo entre tareas o colaboradores, pero el lenguaje natural utilizado para esto puede filtrar o distorsionar información crítica, afectando decisiones futuras.",
+    "propuesta": "Analiza cómo las transferencias de estado mediadas por lenguaje natural en agentes LLM (con 360 tareas y 15 variaciones controladas) seleccionan, comprimen y reorganizan información, y cómo esto impacta la interpretación y acción del siguiente agente.",
+    "resultados": "Las transferencias filtran ruido pero descartan contexto crítico (16.8% de cambios injustificados en el estado de las afirmaciones). Los agentes revierten el 32.7% de sus decisiones. Presentar un plan como compromiso aumenta su seguimiento, pero la precisión general apenas cambia. Resaltar problemas puede ayudar a mantener restricciones, pero también disuadir acciones justificadas.",
+    "por_que_importa": "Comprender cómo el lenguaje moldea el estado es crucial para diseñar sistemas de agentes LLM más robustos y confiables, minimizando la pérdida de información y asegurando la coherencia en tareas complejas.",
+    "tags": [
+      "agentes LLM",
+      "transferencia de estado",
+      "procesamiento de lenguaje natural",
+      "ciberseguridad",
+      "fiabilidad de IA",
+      "contexto"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-25T18:54:39Z"
+  },
+  "arxiv:2612.41057": {
+    "tldr": "Optimización de políticas Nesterov (NPO): un nuevo algoritmo de RL para LLMs que mejora el rendimiento sin sacrificar capacidades generales.",
+    "problema": "El entrenamiento de RL fuera de política para LLMs sufre inestabilidad, colapsando la precisión de la tarea y aumentando la perplejidad del texto general, debido a desajustes entre entrenamiento e inferencia.",
+    "propuesta": "Se propone Nesterov Policy Optimization (NPO), un algoritmo de RL fuera de política que utiliza una política ancla actualizada con Nesterov y promediado lento de parámetros para estabilizar el aprendizaje.",
+    "resultados": "NPO previene el colapso, mejora sustancialmente la precisión de la tarea sobre bases de referencia sólidas y mantiene la perplejidad del texto general cercana al modelo base en escenarios de entrenamiento asíncrono FP4.",
+    "por_que_importa": "Ofrece una forma sencilla y fundamentada de lograr un alto rendimiento en RL para LLMs sin olvidar sus capacidades generales, crucial para aplicaciones prácticas.",
+    "tags": [
+      "LLMs",
+      "Reinforcement Learning",
+      "Off-Policy Training",
+      "Nesterov",
+      "Estabilidad"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-25T18:54:49Z"
+  },
+  "arxiv:2612.37946": {
+    "tldr": "Protege sistemas multi-agente de IA contra infecciones de prompts maliciosos que se propagan entre agentes.",
+    "problema": "En sistemas multi-agente de IA, las inyecciones de prompts pueden propagarse entre agentes (infección de prompts), explotando la confianza y llevando a exfiltración de datos o acciones no autorizadas. Las defensas actuales para un solo agente fallan en entornos multi-agente.",
+    "propuesta": "MASIF extiende el control de flujo de información (IFC) a sistemas multi-agente. Utiliza un almacén global de variables para referencias opacas, seguimiento global de 'taint' con control de acceso y comunicación diferenciada por confianza para evitar que texto malicioso alcance contextos privilegiados.",
+    "resultados": "MASIF reduce la tasa de éxito de ataques a un máximo de 0.6% en tres modelos de código abierto, y a cero con una regla adicional. Se evaluó en Massette, un nuevo benchmark multi-agente.",
+    "por_que_importa": "Permite la colaboración segura entre agentes de IA, previniendo ataques de infección de prompts sin sacrificar la funcionalidad legítima, crucial para aplicaciones críticas.",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "LLM",
+      "Multi-agente",
+      "Prompt Injection",
+      "Control de Flujo"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-25T18:54:58Z"
+  },
+  "arxiv:2612.40749": {
+    "tldr": "La clave del auto-destilado en IA no es la solución, sino el contraste en la 'reflexión' entre modelos.",
+    "problema": "El auto-destilado en modelos de lenguaje (OPSD) a menudo no mejora el razonamiento e incluso puede empeorarlo, a pesar de usar información privilegiada.",
+    "propuesta": "Se propone Epistemic Contrastive Self-Distillation (EpiC), que contrasta un modelo congelado bajo contextos deliberativos y directos para crear un objetivo estático, basándose en la 'Ley de Contraste Epistémico' que relaciona el contraste de reflexión con el rendimiento.",
+    "resultados": "EpiC mejora consistentemente los modelos base y supera al OPSD estándar en 14 configuraciones, incluyendo modelos, familias y regímenes, superando a las líneas base de 'pensamiento nativo' en matemáticas de competición.",
+    "por_que_importa": "Revela que el contraste en la reflexión, no el contenido de la solución, es lo que impulsa el auto-destilado, ofreciendo un método más robusto y efectivo para mejorar las capacidades de razonamiento de la IA.",
+    "tags": [
+      "IA",
+      "Destilado de Conocimiento",
+      "Aprendizaje por Refuerzo",
+      "Modelos de Lenguaje",
+      "Razonamiento"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-25T18:55:07Z"
+  },
+  "arxiv:2612.40502": {
+    "tldr": "Un nuevo 'token de 2KB' comprime la memoria caché KV de LLMs, permitiendo procesar secuencias mucho más largas y rápidas.",
+    "problema": "La inferencia de LLMs con contextos largos se ve limitada por el gran tamaño de la caché KV, que consume mucha memoria GPU y restringe el número de secuencias concurrentes.",
+    "propuesta": "Comprimir las claves y valores de todas las capas de un token en un único código int4 de 2KB, al que se atiende directamente sin desempaquetar, utilizando un kernel Triton fusionado y un codificador/decodificador lineal entrenado offline.",
+    "resultados": "Se reduce el tráfico de memoria por capa 2.67x, se mantiene el 98.8-99.3% de la precisión en LongBench, se logra 7.9-9.0x más velocidad de decodificación y se permiten lotes hasta 64 veces mayores (más de 2M tokens cacheados) en GPUs de 24GB.",
+    "por_que_importa": "Permite a los LLMs manejar contextos mucho más largos y procesar más solicitudes simultáneamente con la misma memoria GPU, mejorando drásticamente la eficiencia y el rendimiento en aplicaciones de IA.",
+    "tags": [
+      "LLMs",
+      "Optimización de Memoria",
+      "Caché KV",
+      "Inferencia Eficiente",
+      "Compresión de Datos",
+      "Deep Learning"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-25T18:55:16Z"
+  },
+  "arxiv:2612.39173": {
+    "tldr": "DreamTamer mejora modelos de mundo condicionados a acciones, asegurando predicciones fiables y reduciendo la varianza en resultados.",
+    "problema": "Los modelos de mundo condicionados a acciones (ACWMs) predicen el futuro pero a menudo generan resultados inconsistentes ante las mismas entradas y acciones, variando según la semilla de muestreo, y pueden aprender a suprimir movimientos difíciles de predecir.",
+    "propuesta": "DreamTamer es un método de post-entrenamiento con RL que optimiza selectivamente los pasos iniciales de la denoising (determinantes del resultado) y combina recompensas de similitud visual y de movimiento, penalizando muestras de baja calidad.",
+    "resultados": "Mejora la calidad media y peor de las predicciones (worst-of-four) y reduce la varianza en Ctrl-World, DreamDojo y Genie Envisioner. En trayectorias de robots reales (RoboArena), aumenta la preservación del resultado de la ejecución real del 72.7% al 90.6% (Ctrl-World) y del 81.3% al 90.6% (PersistWorld). Supera a Flow-GRPO-fast con menos pasos de entrenamiento.",
+    "por_que_importa": "Asegura que las predicciones de los modelos de mundo sean fiables y consistentes con las acciones dadas, crucial para su uso en aprendizaje de políticas, planificación y evaluación en robótica, mejorando la transferencia al mundo real.",
+    "tags": [
+      "modelos de mundo",
+      "aprendizaje por refuerzo",
+      "robótica",
+      "predicción",
+      "ciberseguridad",
+      "IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-25T18:55:25Z"
   }
 }
