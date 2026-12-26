@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-25T18:55:25Z",
-  "latest": "2026-12-25",
+  "generated_at": "2026-12-26T17:46:58Z",
+  "latest": "2026-12-26",
   "days": [
+    {
+      "date": "2026-12-26",
+      "paper_count": 0,
+      "sources": [],
+      "file": "2026-12-26.json"
+    },
     {
       "date": "2026-12-25",
       "paper_count": 12,
