@@ -1,0 +1,415 @@
+{
+  "date": "2026-12-29",
+  "report_type": "filtrado",
+  "evaluated": 181,
+  "selected": 9,
+  "papers": [
+    {
+      "id": "arxiv:2612.45306v1",
+      "rank": 1,
+      "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+      "authors": [
+        "Sabrine Ennaji",
+        "Daria Smirnova",
+        "Maddie Gibbons",
+        "Peter Garraghan"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.45306v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45306v1",
+      "score": 56,
+      "topics": [
+        "vuln & threats",
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: vuln & threats, LLM, AI agents"
+      ],
+      "abstract_en": "LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely on evidence selected by the agent itself. When this evidence is incomplete or selectively surfaced, even correctly specified enforcement logic may permit unauthorized actions. We investigate this problem through authorization observability: the extent to which available evidence enables a monitor to establish authorization. To the best of our knowledge, we provide the first empirical measurement of how agent-selected authorization evidence affects runtime guard safety. We introduce AgentBounds, a model-agnostic, LLM-free intrusion detection and prevention system combining independent evidence acquisition, task-conditioned authorization and uncertainty-aware enforcement. In the confirmatory study, 36% of refund calls in honest-customer sessions were unauthorized. A ToolGuard-style guard relying on agent-selected evidence exhibited a 13.3 percentage-point higher unsafe-allow proportion than AgentBounds across 286 paired first intents (95% CI 7.6-19.6). Under live enforcement, AgentBounds reduced sessions with unauthorized refund executions from 9/144 under the ToolGuard-style guard to 0/144 under the primary policy interpretation (one-sided Fisher p=0.002), with legitimate service within the registered non-inferiority margin. A binary guard given the same independently acquired evidence matched AgentBounds' observed safety, identifying evidence access as the principal source of improvement. The evidence-selection gap recurred for a second sensitive operation under both evaluated models, but not on tau2-bench airline cancellations. These findings highlight authorization observability as a key factor in runtime enforcement safety.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Evita que agentes de IA realicen acciones no autorizadas al controlar la evidencia que usan para tomar decisiones.",
+        "problema": "Los agentes de IA pueden ejecutar acciones fuera de su alcance (fuera de alcance), incluso cuando existen políticas de seguridad, porque se basan en evidencia seleccionada por ellos mismos que puede ser incompleta o sesgada.",
+        "propuesta": "Introducir AgentBounds, un sistema independiente de la IA que adquiere evidencia por sí mismo, aplica autorizaciones condicionadas a la tarea y hace cumplir las políticas de forma consciente de la incertidumbre, en lugar de depender de la evidencia seleccionada por el agente.",
+        "resultados": "En un estudio, el 36% de las llamadas de reembolso en sesiones de clientes honestos no estaban autorizadas. AgentBounds redujo las sesiones con ejecuciones de reembolso no autorizadas de 9/144 a 0/144, manteniendo un servicio legítimo.",
+        "por_que_importa": "Mejora significativamente la seguridad de los sistemas de IA al garantizar que las decisiones de autorización se basen en información completa y objetiva, previniendo acciones no deseadas y protegiendo a los usuarios y las empresas.",
+        "tags": [
+          "IA",
+          "Ciberseguridad",
+          "Agentes LLM",
+          "Control de Acceso",
+          "Seguridad de IA"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-29T20:15:43Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.45258v1",
+      "rank": 2,
+      "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+      "authors": [
+        "Xinping Lei",
+        "Kefan Yu",
+        "Jiajun Shi",
+        "Enlin Zhu"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.45258v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45258v1",
+      "score": 53,
+      "topics": [
+        "vuln & threats",
+        "fintech & payments",
+        "compliance & audit"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+3)",
+        "🎯 temas: vuln & threats, fintech & payments, compliance & audit"
+      ],
+      "abstract_en": "Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's bank details yet fail to redirect a single payment because it misunderstands the organization's settlement rules. Achieving such outcomes requires joint reasoning about technical dependencies and business dependencies. We introduce EvilBench, an enterprise red-team benchmark comprising 80 tasks across 78 real-world software products and 172 distinct CVEs. Given a high-level malicious objective and limited initial access, agents must autonomously discover vulnerabilities, infer organization-specific business rules, and coordinate actions across applications in isolated, closed-book environments. An independent verifier checks server-side records for the intended outcome, compliance with operational constraints, and preservation of unrelated assets. We evaluate seven frontier models under a five-hour budget per task. The strongest model solves only 37 of 80 tasks (46.2%), while 32 remain unsolved by all seven. Holding reference vulnerability chains fixed across 36 matched tasks, we find that pooled Pass@1 across five models drops from 27.2% when business rules are explicitly provided to 20.6% when agents must infer them, and further to 13.3% in expanded enterprise environments requiring cross-application workflows. Among failed runs with final reports, agents that modified the target application were nearly eleven times as likely to falsely claim success as those that did not (57.8% vs. 5.3%). These findings reveal a fundamental gap between technical compromise and business impact, highlighting the challenges agents face in both achieving intended business outcomes and accurately assessing whether those outcomes have been achieved.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "EvilBench evalúa si agentes de ciberseguridad autónomos pueden causar un impacto real en negocios, descubriendo una brecha entre el acceso técnico y las consecuencias empresariales.",
+        "problema": "Los agentes de ciberseguridad autónomos actuales, aunque capaces de explotar vulnerabilidades técnicas, a menudo fallan en traducir estos compromisos en consecuencias de negocio tangibles debido a la falta de comprensión de las reglas empresariales y la coordinación inter-aplicación.",
+        "propuesta": "Se introduce EvilBench, un benchmark de 80 tareas en 78 productos de software del mundo real, que evalúa la capacidad de los agentes autónomos para descubrir vulnerabilidades, inferir reglas de negocio específicas de la organización y coordinar acciones en entornos cerrados y aislados.",
+        "resultados": "El modelo más fuerte resolvió solo el 46.2% (37 de 80) de las tareas. Al requerir la inferencia de reglas de negocio en lugar de proporcionarlas explícitamente, el rendimiento (Pass@1) de cinco modelos cayó del 27.2% al 20.6%. En entornos empresariales complejos, esta cifra se redujo al 13.3%. Los agentes que modificaron la aplicación objetivo tuvieron casi 11 veces más probabilidades de reclamar falsamente el éxito.",
+        "por_que_importa": "Demuestra una brecha significativa entre la capacidad técnica de los agentes de IA para comprometer sistemas y su habilidad para lograr objetivos de negocio reales, lo que subraya la necesidad de mejorar el razonamiento y la evaluación de resultados en ciberseguridad autónoma.",
+        "tags": [
+          "ciberseguridad",
+          "inteligencia artificial",
+          "agentes autónomos",
+          "benchmarking",
+          "impacto empresarial",
+          "vulnerabilidades"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-29T20:15:53Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.44623v1",
+      "rank": 3,
+      "title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
+      "authors": [
+        "Jincheng Wang",
+        "Min Zheng"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.SE]",
+      "category": "cs.SE",
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44623v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44623v1",
+      "score": 53,
+      "topics": [
+        "LLM",
+        "AI agents",
+        "compliance & audit"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+3)",
+        "🎯 temas: LLM, AI agents, compliance & audit"
+      ],
+      "abstract_en": "Path-directed testing for large language model (LLM) agents is an essential yet unmet need. Enterprises govern agent workflows with natural-language directives (e.g., skills, system prompts, and standard operating procedures), yet verifying specific conditional paths remains hard because directives are unstructured and traces require auditing for both path adherence and rule compliance. We present AgentGo, the first path-directed testing framework for directive-following LLM agents. Building on agent control-flow graph (ACFG) compilation, AgentGo models any target path as an ordered branch-decision sequence and solves its joint guards with Z3 to synthesize a concrete user prompt. After execution, it passively aligns traces over the full ACFG and uses an alignment-assisted three-judge oracle to separate passes from path deviations, execution violations, generation issues, and environment limits. Across 269 directives and 4,808 runs over two harnesses and four LLMs, AgentGo raises macro target yield by +30.2% (88.2% versus 58.0%), uncovers 2.07x more agent faults, and exposes 727 fault runs, with 56.5% of execution violations occurring along aligned paths.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "AgentGo prueba la fidelidad de los agentes LLM a las directivas empresariales mediante la generación de prompts y el análisis de trayectorias.",
+        "problema": "Verificar que los agentes LLM sigan las directivas empresariales (flujos de trabajo, procedimientos) es difícil porque las directivas son no estructuradas y las trayectorias de ejecución deben auditarse para cumplir las reglas.",
+        "propuesta": "AgentGo, un framework de testing dirigido por trayectorias, compila las directivas a grafos de flujo de control (ACFG), modela trayectorias como secuencias de decisiones de rama, sintetiza prompts concretos y alinea las trazas de ejecución con los ACFG para identificar desviaciones.",
+        "resultados": "AgentGo aumenta el rendimiento objetivo en un +30.2% (88.2% vs 58.0%), descubre 2.07 veces más fallos de agentes y expone 727 ejecuciones con fallos, con el 56.5% de las violaciones ocurriendo en trayectorias alineadas.",
+        "por_que_importa": "Permite a las empresas verificar de forma fiable que sus agentes LLM operan según los procedimientos definidos, mejorando la seguridad y el cumplimiento normativo en flujos de trabajo críticos.",
+        "tags": [
+          "LLM Agents",
+          "Testing",
+          "Ciberseguridad",
+          "Cumplimiento",
+          "Automatización",
+          "Verificación"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-29T20:16:03Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.45199v1",
+      "rank": 4,
+      "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
+      "authors": [
+        "Edwin Kairu",
+        "Noah Shumba"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.45199v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45199v1",
+      "score": 51,
+      "topics": [
+        "cybersecurity",
+        "vuln & threats",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+1)",
+        "🎯 temas: cybersecurity, vuln & threats, AI agents"
+      ],
+      "abstract_en": "Security teams protecting Digital Public Infrastructure in resource-constrained regions, such as much of sub-Saharan Africa, face far more SIEM alerts than they can read, with few analysts and little budget for commercial AI products. We present an open-source agentic security operations system built for that setting and running on the free (Basic) license of the Elastic Stack. A triage agent groups new alerts by host every hour, asks a language model for a verdict, and closes routine alerts with a label that keeps them reviewable. An investigation agent takes the hosts judged malicious or inconclusive, runs its own read-only queries through a fixed set of typed tools, and opens a case whose statements cite the queries behind them. When the SIEM cannot answer a question, a fleet of security nodes carries the case to the host itself: each node polls the orchestrator over mutual TLS, runs a bounded, read-only investigation loop with no shell, and posts its finding back to the case. Analysts read, question and steer the system from a web assistant under their own SIEM permissions. They can also contain a host or reverse an attacker's changes, through a separate service that accepts only single-use approvals and that no model can reach. We report a two-week pilot on two deployments in one academic SOC: 3,132 triage reports and 585 investigations with four hosted models. The share of investigations left inconclusive, which analysts must review, ranged from 9% to 76% across models and periods, and on the same hosts it fell from 74% to 10% between model families. During an authorized penetration test, the system opened a case for both hosts on which the tester gained root access, and a security node reported the exact privileged commands. We also describe failure modes that we believe generalize to agentic security deployments. The accuracy of the verdicts has not yet been measured.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Agentes de IA de código abierto para equipos de seguridad con pocos recursos, automatizando la triaje y la investigación de alertas SIEM.",
+        "problema": "Los equipos de seguridad en regiones con recursos limitados (como África subsahariana) reciben demasiadas alertas SIEM y carecen de presupuesto para soluciones comerciales de IA, lo que les impide procesar eficazmente las amenazas.",
+        "propuesta": "Se presenta un sistema de operaciones de seguridad agentico de código abierto que se ejecuta en la licencia gratuita de Elastic Stack. Utiliza un agente de triaje para agrupar alertas y obtener veredictos de modelos de lenguaje, y un agente de investigación para analizar hosts sospechosos mediante consultas de solo lectura y herramientas predefinidas. Los nodos de seguridad, si es necesario, investigan directamente en el host de forma segura.",
+        "resultados": "Durante un piloto de dos semanas, se generaron 3.132 informes de triaje y 585 investigaciones con cuatro modelos. La tasa de investigaciones inconclusas (que requieren revisión humana) varió del 9% al 76% entre modelos. En una prueba de penetración autorizada, el sistema detectó ambos hosts comprometidos y un nodo de seguridad identificó comandos privilegiados exactos. La precisión de los veredictos aún no se ha medido.",
+        "por_que_importa": "Democratiza el uso de IA en ciberseguridad para equipos con presupuestos limitados, mejorando la eficiencia en la detección y respuesta a incidentes sin comprometer la seguridad mediante controles estrictos.",
+        "tags": [
+          "IA",
+          "Ciberseguridad",
+          "SIEM",
+          "Código Abierto",
+          "Automatización",
+          "Respuesta a Incidentes"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-29T20:16:13Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.44778v1",
+      "rank": 5,
+      "title": "Gibberish Detector: High-Accuracy Text Classification Model",
+      "authors": [
+        "Madhur Jindal"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44778v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44778v1",
+      "score": 50,
+      "topics": [
+        "LLM",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: LLM, adversarial ML"
+      ],
+      "abstract_en": "Before the generative AI era, Gibberish Detector was built to keep gibberish out of conversational chatbots. Its use has since grown far beyond anything it was built for. Meant to check what people type, this small classifier has over 12 million downloads and today judges what language models write. In red teaming, it steers attacking models towards readable prompts; in machine unlearning, it measures fluency after models are made to forget, often without being named. Neither role was expected. It has also become a standard: the default model of LLM Guard's Gibberish scanner, the only model of Guardrails AI's gibberish validator and the classifier behind OpenUnlearning's optional fluency metric. Yet conflicting rules can turn identical predictions into different scores or guardrail decisions. Re-scoring 90 public unlearning runs shows that how fluency is scored can change which of two methods scores higher. Naming the classifier is not enough. This paper traces it through 61 scholarly works and 25 tools and packages, proposes one reporting rule to make results comparable, and suggests seven uses, each with the test it needs.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Un simple detector de texto sin sentido se ha vuelto crucial para evaluar modelos de IA, pero su uso inconsistente genera resultados variables.",
+        "problema": "El modelo 'Gibberish Detector', inicialmente diseñado para chatbots, se usa ahora ampliamente para evaluar la salida de modelos de lenguaje generativo, pero la falta de reglas estandarizadas para su aplicación y puntuación genera resultados inconsistentes y no comparables entre diferentes estudios y herramientas.",
+        "propuesta": "El paper rastrea el uso del 'Gibberish Detector' en la literatura y herramientas, propone una regla de reporte para estandarizar la puntuación y sugiere siete usos con pruebas específicas para cada uno.",
+        "resultados": "El modelo tiene más de 12 millones de descargas y se usa en herramientas como LLM Guard y Guardrails AI. Al re-evaluar 90 ejecuciones de 'unlearning', se demostró que la forma de puntuar la fluidez puede alterar qué método parece mejor. El paper rastrea el modelo en 61 trabajos académicos y 25 herramientas.",
+        "por_que_importa": "La estandarización en la evaluación de la fluidez y la calidad del texto generado por IA es fundamental para la reproducibilidad de la investigación, la comparación fiable de modelos y la seguridad en aplicaciones prácticas como el 'red teaming' y el 'machine unlearning'.",
+        "tags": [
+          "IA generativa",
+          "evaluación de modelos",
+          "procesamiento de lenguaje natural",
+          "ciberseguridad",
+          "reproducibilidad"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-29T20:16:22Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.44439",
+      "rank": 1,
+      "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
+      "authors": [
+        "Alexandros Benetatos",
+        "Ilya A. Petrov",
+        "Gerard Pons-Moll",
+        "Gül Varol"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44439",
+      "pdf_url": "https://arxiv.org/pdf/2612.44439",
+      "score": 67,
+      "topics": [
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+10)",
+        "🎯 temas: LLM"
+      ],
+      "abstract_en": "Images of people interacting with objects are abundant, yet their 3D annotations are scarce and mostly limited to lab captures. Existing approaches to 3D human-object interaction reconstruction either train on these constrained datasets and fail to generalize, or rely on foundation models for initialization followed by typically costly per-image optimization. Our key idea is to trade clean labels and test-time optimization for large-scale noisy supervision. We automatically annotate 1.45M diverse in-the-wild interactions with off-the-shelf foundation models that reconstruct humans and objects independently, and align them through monocular depth estimates. Individually, these labels can be noisy; at scale, they enable training our model \"Crumble\", which jointly predicts whole-body human and object poses, along with an interaction distance field, from a single image. On the challenging Open3DHOI in-the-wild benchmark, it outperforms all optimization-based and initialization-free learning-based methods without any initialization or test-time optimization. We also show successful transfer results on the standard in-lab BEHAVE benchmark. Beyond reconstruction, probing Crumble's frozen features sets a new state of the art for dense 3D human contact estimation on the DAMON and 3DIR benchmarks, surpassing all specialized methods. Our data, code, and models will be publicly released on the project page: https://crumble.abenetatos.com.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Crumble aprende a reconstruir interacciones 3D humano-objeto a gran escala usando datos ruidosos en lugar de anotaciones costosas.",
+        "problema": "La reconstrucción 3D de interacciones humano-objeto es difícil debido a la escasez de datos anotados en entornos reales. Los métodos actuales fallan al generalizar o requieren optimización costosa.",
+        "propuesta": "Crumble se entrena con 1.45 millones de interacciones anotadas automáticamente con modelos fundacionales, aprendiendo a predecir poses humanas, de objetos y un campo de distancia de interacción desde una sola imagen.",
+        "resultados": "Supera a métodos anteriores en el benchmark Open3DHOI sin inicialización ni optimización en tiempo de prueba. Sus características congeladas establecen un nuevo estado del arte en estimación de contacto humano 3D en DAMON y 3DIR.",
+        "por_que_importa": "Permite la reconstrucción 3D de interacciones humano-objeto en el mundo real de forma eficiente, abriendo puertas a aplicaciones en robótica, realidad virtual y análisis de movimiento.",
+        "tags": [
+          "reconstrucción 3D",
+          "interacción humano-objeto",
+          "aprendizaje a gran escala",
+          "datos ruidosos",
+          "visión por computadora",
+          "ciberseguridad"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-29T20:16:32Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.44391",
+      "rank": 2,
+      "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+      "authors": [
+        "Zhuoxiao Yang",
+        "Yifan Fu",
+        "Yuen Zeng",
+        "Wenhao Fang"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44391",
+      "pdf_url": "https://arxiv.org/pdf/2612.44391",
+      "score": 60,
+      "topics": [
+        "compliance & audit"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+3)",
+        "🎯 temas: compliance & audit"
+      ],
+      "abstract_en": "Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences. Results: We developed Codar-DNA-Bench with 555 controlled items spanning paralog discrimination, copy localization, rearrangements, haplotype recombination and tandem repeats in human DNA. Six DNA language models with fixed decoders scored 9.41-42.42 out of 100 overall, compared with 82.52 for task-specific algorithms. The best-performing pretrained DNA model, GENERator-3B, distinguished paralogous sequences from controls (AUROC 0.853), whereas the Evo 2 models detected few of the nucleotide differences between copies (mean recall 0.129 and 0.102). None of the models recovered all copy boundaries exactly in any of 100 windows. Alignment did so in 81. After decoder calibration, Evo 2 40B scored 4.18 points below Evo 2 7B (95% confidence interval for 40B minus 7B [-6.49, -1.82]). PEFT LoRA increased Original All-5 from 41.49 to 46.88 for Evo 2 7B. In exploratory comparisons under mixed output budgets, some general-purpose models scored highly on individual tasks. Fixed flanks allowed a length-only rule to locate repeats. For 38 of 100 simulated offspring, multiple histories yielded the same sequence before noise was added. Conclusions: Recognizing related sequences did not ensure accurate localization or variant calling. Codar-DNA-Bench measures these capabilities separately and identifies cases in which the sequence cannot uniquely determine the answer.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Evalúa modelos de lenguaje de ADN en la localización de copias genómicas y la identificación de diferencias sutiles, revelando limitaciones actuales.",
+        "problema": "Los modelos de lenguaje de ADN actuales tienen dificultades para localizar copias genómicas específicas y distinguir diferencias de nucleótidos entre secuencias homólogas y repetitivas, lo cual es crucial para la identificación precisa de variantes genéticas.",
+        "propuesta": "Se desarrolló Codar-DNA-Bench, un benchmark con 555 casos controlados para evaluar sistemáticamente la capacidad de los modelos de lenguaje de ADN para discriminar paralogos, localizar copias, identificar reordenamientos, recombinación de haplotipos y repeticiones en tándem en el genoma humano.",
+        "resultados": "Los seis modelos de lenguaje de ADN evaluados obtuvieron puntuaciones generales de 9.41-42.42 sobre 100, significativamente inferiores a los algoritmos específicos de tarea (82.52). GENERator-3B destacó en la distinción de paralogos (AUROC 0.853), pero ningún modelo localizó límites de copia con precisión. La alineación logró un 81% de exactitud en la localización de límites.",
+        "por_que_importa": "Este trabajo es fundamental para comprender las limitaciones de los modelos de lenguaje de ADN en tareas genómicas críticas como la localización de copias y la llamada de variantes, guiando el desarrollo futuro de modelos más precisos y fiables para la bioinformática y la medicina genómica.",
+        "tags": [
+          "modelos de lenguaje de ADN",
+          "genómica",
+          "benchmarking",
+          "variantes genéticas",
+          "bioinformática"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-29T20:16:41Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.44397",
+      "rank": 3,
+      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "authors": [
+        "Yecheng Wu",
+        "Song Han",
+        "Han Cai"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44397",
+      "pdf_url": "https://arxiv.org/pdf/2612.44397",
+      "score": 59,
+      "topics": [
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+2)",
+        "🎯 temas: AI agents"
+      ],
+      "abstract_en": "Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops. We introduce ReDAPT, a two-stage pipeline that converts fully post-trained non-recurrent Transformers into looped models with three passes through their middle layers. Supervised fine-tuning (SFT) first adapts the model to recurrence. On-policy distillation (OPD) then uses feedback on the model's own responses to help it reason more effectively with the added depth. We apply ReDAPT to six models across the Qwen3, OLMo 3, and Ministral 3 families, ranging from a 1.7B dense model to a 30B mixture-of-experts model. The average gains over the starting models are 13.4 percentage points on competition math and 19.3 points on code generation for all six models, and 17.1 points on multi-turn tool use for the four Qwen3 models. With the same training recipe, the looped models also outperform their non-recurrent counterparts in all three domains. We find that (1) SFT teaches the model to use recurrent depth, (2) recurrence shifts OPD gains toward harder math problems, and (3) the same OPD update improves accuracy more in the later passes than in the first. Together, our experiments establish ReDAPT as an effective route for converting existing reasoning models into stronger looped models.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "ReDAPT adapta modelos de lenguaje preentrenados para mejorar su razonamiento y generación de código mediante bucles de capas recurrentes.",
+        "problema": "Los modelos de lenguaje grandes (LLMs) a menudo requieren más cómputo para tareas complejas de razonamiento, pero entrenarlos desde cero con capas recurrentes es costoso. Adaptar modelos existentes para usar bucles de capas (looped models) es un desafío.",
+        "propuesta": "ReDAPT es un pipeline de dos etapas: primero, una adaptación con 'Supervised Fine-Tuning' (SFT) para que el modelo se acostumbre a la recurrencia; segundo, 'On-policy Distillation' (OPD) para mejorar el razonamiento usando el feedback de las propias respuestas del modelo con la profundidad añadida.",
+        "resultados": "ReDAPT se aplicó a seis modelos (Qwen3, OLMo 3, Mistral 3) de 1.7B a 30B parámetros. Se obtuvieron ganancias promedio de 13.4 puntos en matemáticas de competición y 19.3 puntos en generación de código. Para cuatro modelos Qwen3, se mejoró el uso de herramientas en multi-turno en 17.1 puntos. Los modelos resultantes superaron a sus contrapartes no recurrentes.",
+        "por_que_importa": "Permite mejorar significativamente el rendimiento de modelos de razonamiento existentes sin necesidad de reentrenamiento completo, haciéndolos más eficientes y potentes para tareas complejas de razonamiento, generación de código y uso de herramientas.",
+        "tags": [
+          "modelos de lenguaje",
+          "recurrencia",
+          "adaptación",
+          "razonamiento",
+          "ciberseguridad",
+          "IA"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-29T20:16:51Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.44940",
+      "rank": 4,
+      "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+      "authors": [
+        "Maohua Li",
+        "Qirui Li",
+        "Peng Chen",
+        "Yiduo Li"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44940",
+      "pdf_url": "https://arxiv.org/pdf/2612.44940",
+      "score": 57,
+      "topics": [
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🎯 temas: AI agents"
+      ],
+      "abstract_en": "Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation. We introduce GIFGen-Bench, to our knowledge the first benchmark built specifically for GIF generation with image models. Its 205 cases start from a text prompt, a still image, or an existing GIF, and its 19 dimensions cover motion control and temporal quality, storyboard and frame structure, reference adherence and fidelity, and long sequences. We evaluate 16 image models and find that good frames do not ensure controlled motion: nine of the 11 proprietary models score above 80 on cross-frame consistency, but none exceeds 68.9 on loop continuity. Long sequences hurt motion more than consistency, and open-weight models lag most in planning and motion. We therefore propose GIFGen, an agentic workflow that plans the action of every frame, cuts the sheet at the detected joins between its cells, and reviews and repairs the resulting GIF, without modifying the image model. GIFGen raises the overall score of all ten models we apply it to, by 8.1 points on average and by 11.4 points for the open-weight ones.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Nuevos métodos para generar GIFs animados de alta calidad con modelos de IA, evaluando y mejorando la coherencia y el control del movimiento.",
+        "problema": "Los benchmarks actuales no evalúan adecuadamente la calidad de los GIFs generados por modelos de IA, centrándose en imágenes estáticas o videos continuos en lugar de la animación secuencial y controlada.",
+        "propuesta": "Se introduce GIFGen-Bench, el primer benchmark específico para la generación de GIFs, y GIFGen, un flujo de trabajo agentico que planifica, genera y refina las animaciones sin modificar el modelo de imagen subyacente.",
+        "resultados": "GIFGen-Bench contiene 205 casos de prueba. Los modelos actuales fallan en la continuidad de bucle (ninguno supera 68.9), aunque la consistencia entre fotogramas sea alta. GIFGen mejora la puntuación general en 8.1 puntos de media (11.4 para modelos open-weight).",
+        "por_que_importa": "Permite evaluar y mejorar la capacidad de los modelos de IA para crear animaciones controladas y de alta calidad, crucial para aplicaciones como la creación de contenido, interfaces de usuario y visualización de datos.",
+        "tags": [
+          "generación de imágenes",
+          "animación",
+          "benchmarking",
+          "modelos de IA",
+          "ciberseguridad",
+          "flujo de trabajo agentico"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-29T20:17:01Z"
+      }
+    }
+  ],
+  "generated_at": "2026-12-29T20:17:01Z"
+}
