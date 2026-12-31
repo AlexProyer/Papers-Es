@@ -17361,5 +17361,173 @@
     ],
     "model": "gemini-2.5-flash-lite",
     "generated_at": "2026-12-29T20:17:01Z"
+  },
+  "arxiv:2612.48416v1": {
+    "tldr": "Defensa multilingüe contra jailbreaks: SafetyFusion usa codificación contrastiva y enrutamiento seguro para proteger modelos de IA.",
+    "problema": "Los jailbreaks en lenguajes de la India explotan las brechas de alineación interlingüística y la ingeniería social para eludir las defensas de los modelos de IA.",
+    "propuesta": "SafetyFusion, una arquitectura de defensa de tres partes: un codificador de seguridad contrastivo (XLM-RoBERTa con Supervised Contrastive Loss) para obtener geometría invariante al script y una puntuación de riesgo continua; un MLP SafetyProjection que emite cuatro tokens de prefijo suave junto con un recuperador FAISS híbrido; y un enrutador de doble generación fail-closed que deshabilita el adaptador LoRA y los tokens suaves cuando su rastro <think> concluye seguridad.",
+    "resultados": "SafetyFusion logra una Puntuación de Seguridad de 1.00 (50.00/50.00) con un 99.44% de clasificación de razonamiento dañino y un 99.39% de rechazos explícitos en script nativo. La Tasa de Exceso de Rechazo promedio es del 70.93% (44.89% en inglés vs. 72.67%-81.33% en lenguajes de la India).",
+    "por_que_importa": "Esta defensa mejora significativamente la seguridad de los modelos de lenguaje multilingües, especialmente para lenguajes menos representados, reduciendo el riesgo de uso indebido y ataques de ingeniería social.",
+    "tags": [
+      "IA multilingüe",
+      "ciberseguridad",
+      "defensa contra jailbreaks",
+      "modelos de lenguaje",
+      "ingeniería social"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-31T20:02:23Z"
+  },
+  "arxiv:2612.48994v1": {
+    "tldr": "Evaluamos la capacidad de agentes IA multimodales para completar flujos de trabajo audiovisuales profesionales del mundo real, revelando desafíos significativos en la ejecución.",
+    "problema": "Los benchmarks actuales para agentes de IA multimodales no capturan la complejidad de los flujos de trabajo audiovisuales profesionales del mundo real, que requieren decisiones interdependientes y estándares de producción, centrándose en tareas aisladas o que no requieren percepción audiovisual conjunta.",
+    "propuesta": "Introducimos Omni Agents' Last Exam (OmniALE), un nuevo benchmark con 88 tareas audiovisuales profesionales de largo alcance en 8 dominios, donde tanto el sonido como la visión son cruciales. Los agentes operan en un entorno unificado con software profesional y modelos especialistas, y los resultados son evaluados por verificadores del lado del host.",
+    "resultados": "Los modelos de vanguardia como Claude Opus 5.6 obtienen una puntuación promedio de solo 62.34/100. El 70.5% de las puntuaciones cero se deben a la falta de entregables o fallos en la verificación, y los errores de percepción y comprensión son la principal fuente de fallos.",
+    "por_que_importa": "Este benchmark es crucial para avanzar en la capacidad de los agentes de IA para manejar tareas complejas del mundo real, guiando el desarrollo hacia sistemas más robustos y fiables en flujos de trabajo profesionales audiovisuales.",
+    "tags": [
+      "IA multimodal",
+      "Agentes autónomos",
+      "Ciberseguridad",
+      "Procesamiento audiovisual",
+      "Benchmarks",
+      "Evaluación de IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-31T20:02:33Z"
+  },
+  "arxiv:2612.48677v1": {
+    "tldr": "UniCoMark protege los LLMs incrustando marcas de agua robustas y recuperables, mejorando la seguridad sin sacrificar la calidad del texto.",
+    "problema": "Las marcas de agua multi-bit para LLMs dificultan la recuperación exacta y robusta de identificadores incrustados, especialmente ante ataques, sin degradar la calidad del texto generado.",
+    "propuesta": "UniCoMark co-diseña un proceso de incrustación/extracción de marcas de agua con un proceso de muestreo adaptado. Utiliza códigos lineales de longitud fija, decodificación de información suave y una regla de muestreo que optimiza la recuperación, incorporando restricciones para mantener la calidad del texto (problema de transporte óptimo).",
+    "resultados": "En condiciones normales, con 256 tokens y 32 bits, UniCoMark alcanza 94.9% de precisión del mensaje (vs 60.2% del mejor baseline) y menor perplejidad (10.10 vs 11.22). Bajo ataques (512 tokens, 32 bits), logra 88.0% de precisión con 15% de ediciones a nivel de token y 87.7% con 30% de ediciones a nivel de frase, superando al mejor baseline por 64.3% y 52.1% respectivamente.",
+    "por_que_importa": "Ofrece una solución práctica y robusta para rastrear el origen de textos generados por LLMs, crucial para la atribución, detección de plagio y mitigación de desinformación, manteniendo la usabilidad del modelo.",
+    "tags": [
+      "marcas de agua",
+      "LLMs",
+      "ciberseguridad",
+      "recuperación de información",
+      "robustez",
+      "calidad de texto"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-31T20:02:42Z"
+  },
+  "arxiv:2612.48473v1": {
+    "tldr": "Autenticación robusta para agentes de IA que se comunican, garantizando la identidad y el contexto en tareas complejas sin depender de terceros.",
+    "problema": "Los agentes de IA autónomos necesitan autenticarse entre sí de forma segura y confiable para realizar tareas, especialmente en procesos largos y asíncronos, donde la identidad y el contexto deben ser verificables y ricos.",
+    "propuesta": "Se propone un mecanismo de autenticación dentro del protocolo A2A (Agent-to-Agent) que vincula la autenticación a la tarea específica. El servidor de agentes emite un desafío de identidad y el cliente responde con una presentación verificable, ambos dentro de los mensajes A2A y sin dependencia de servidores de autorización externos.",
+    "resultados": "El mecanismo propuesto cumple con los tres requisitos clave: autenticación escalonada, tareas asíncronas de larga duración y un conjunto rico de reclamaciones de identidad y contexto. Un análisis de seguridad verificó seis propiedades en ProVerif, demostrando seguridad contra ataques al modelo de razonamiento del agente (LLM). Se identificó una debilidad (fuga de presentación) que se mitiga al vincular la presentación al canal TLS.",
+    "por_que_importa": "Asegura la comunicación entre agentes de IA autónomos, crucial para la delegación de tareas y el uso de herramientas, previniendo suplantación y garantizando la integridad de las operaciones en sistemas cada vez más automatizados.",
+    "tags": [
+      "autenticación",
+      "agentes IA",
+      "ciberseguridad",
+      "protocolo A2A",
+      "verificable",
+      "confianza"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-31T20:02:52Z"
+  },
+  "arxiv:2612.48215v1": {
+    "tldr": "vCRIS usa señales internas de LLMs para controlar la seguridad en tiempo de ejecución, decidiendo qué solicitudes bloquear o permitir antes de la generación.",
+    "problema": "Las defensas actuales para LLMs inspeccionan entradas o salidas, descuidando el punto crítico entre el prefill y la decodificación, lo que deja vulnerabilidades.",
+    "propuesta": "vCRIS introduce un marco de control de seguridad que aprovecha los estados internos del modelo en la frontera prefill-decode para tomar decisiones específicas de la solicitud, generando una señal de riesgo ligera y clasificando las solicitudes como ALLOW, ESCALATE o BLOCK.",
+    "resultados": "vCRIS logra un AUROC de 0.9251 en un conjunto de confirmación y 0.9139 en XSTest. El enrutamiento de tres vías reduce el cumplimiento inseguro al 2.0% con un aumento de rechazo benigno. El enrutamiento selectivo de dos vías reduce la invocación de guardias al 72.75% sin aumentar el rechazo benigno. La instrumentación reduce el rendimiento en un 3.6%, pero el enrutamiento de tres vías aumenta el rendimiento en un 57.7% sobre la protección siempre activa.",
+    "por_que_importa": "Permite un control de seguridad más eficiente y granular en LLMs, optimizando el rendimiento al evitar la inspección innecesaria y permitiendo la toma de decisiones proactivas antes de la generación de texto.",
+    "tags": [
+      "LLMs",
+      "Ciberseguridad",
+      "Control de Acceso",
+      "Seguridad en Tiempo de Ejecución",
+      "IA"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-31T20:03:01Z"
+  },
+  "arxiv:2612.48917v1": {
+    "tldr": "Evalúa la seguridad de modelos de lenguaje en Sinhala, revelando brechas significativas comparado con inglés.",
+    "problema": "La seguridad de los modelos de lenguaje grandes (LLMs) se evalúa principalmente en inglés, y su transferencia a idiomas de bajos recursos como el Sinhala (escrito en su alfabeto nativo y en forma romanizada) está pobremente medida.",
+    "propuesta": "Se introduce SinhalaSafe, un conjunto de 250 prompts dañinos adaptados al inglés, Sinhala formal y Sinhala romanizado, evaluando cinco LLMs de código abierto. Se comparan respuestas directas con respuestas forzadas en inglés.",
+    "resultados": "La tasa de respuestas dañinas fue 7.2% en inglés, 31.4% en Sinhala formal y 29.0% en Sinhala romanizado. Cuatro de cinco modelos mostraron brechas de seguridad de 22-39 puntos porcentuales entre inglés y Sinhala. Los fallos de generación afectaron al 21.9% de las respuestas en Sinhala formal y 53.2% en romanizado.",
+    "por_que_importa": "Los resultados de seguridad en inglés no se transfieren a idiomas de bajos recursos como el Sinhala. Los jueces automáticos requieren calibración humana para evaluar la seguridad en estos idiomas, crucial para la adopción global de LLMs.",
+    "tags": [
+      "LLMs",
+      "Seguridad",
+      "Sinhala",
+      "Bajos Recursos",
+      "Evaluación",
+      "Ciberseguridad"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-31T20:03:11Z"
+  },
+  "arxiv:2612.47603v1": {
+    "tldr": "Agentes de IA optimizan software, pero se especializan en pruebas limitadas; se propone un método para optimizaciones más robustas y generalizables.",
+    "problema": "Los benchmarks actuales para agentes de IA que optimizan software usan pocas cargas de trabajo, lo que lleva a que los agentes se especialicen en ellas (sobreoptimización) y obtengan mejoras infladas que no se generalizan a otros casos de uso válidos.",
+    "propuesta": "Se introduce WorkloadPro, un framework de evaluación con cargas de trabajo diversas y ocultas para medir la sobreoptimización. También se propone APO, un framework de optimización guiado por perfiles que genera cargas de trabajo de 'guardarraíl' en tiempo de prueba para guiar a los agentes hacia optimizaciones generalizables.",
+    "resultados": "WorkloadPro muestra que los agentes de codificación tienden a especializarse en benchmarks y a inflar las mejoras. APO supera a los agentes de última generación (incluidos propietarios) y produce menos parches sobreoptimizados. Aplicado a sistemas de robótica, APO encontró 13 problemas de rendimiento, 9 confirmados por desarrolladores, y 5 parches fusionados.",
+    "por_que_importa": "La diversidad de cargas de trabajo es crucial para evaluar de forma fiable la capacidad de los agentes de IA en optimización de software y para asegurar que las mejoras de rendimiento se generalicen a escenarios reales, no solo a los datos de entrenamiento o prueba limitados.",
+    "tags": [
+      "IA",
+      "optimización de software",
+      "benchmarking",
+      "ciberseguridad",
+      "rendimiento",
+      "evaluación"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-31T20:03:20Z"
+  },
+  "arxiv:2612.48731v1": {
+    "tldr": "VisionCoder aprende física reconstruyendo objetos 3D interactivos a partir de videos como código ejecutable.",
+    "problema": "Los modelos multimodales de lenguaje (MLLMs) carecen de un entendimiento físico robusto y escalable, ya que los métodos actuales se basan en preguntas y respuestas o entrenamiento robótico con limitaciones de generalización.",
+    "propuesta": "Se propone VisionCoder, un paradigma donde el MLLM reconstruye un objeto 3D interactivo a partir de video como un programa ejecutable en un motor de física, verificando así su viabilidad, apariencia y dinámica.",
+    "resultados": "VisionCoder reduce la distancia Chamfer en 3DHarnessBench en un 37%, mejora la respuesta espacial en VSI-Bench y MMSI-Bench en 3.4 y 2.5 puntos porcentuales respectivamente, y aumenta la manipulación robótica hasta 5.2 puntos, usando hasta un 43% menos de tokens de razonamiento.",
+    "por_que_importa": "Permite un entrenamiento escalable y generalizable de la comprensión física en MLLMs sin necesidad de etiquetas humanas o trayectorias robóticas, mejorando el rendimiento en diversas tareas de visión y robótica.",
+    "tags": [
+      "comprensión física",
+      "modelos multimodales",
+      "reconstrucción 3D",
+      "simulación física",
+      "aprendizaje por refuerzo",
+      "visión por computadora"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-31T20:03:29Z"
+  },
+  "arxiv:2612.48633": {
+    "tldr": "Youtu-VL-GUI: un agente IA de código abierto que controla ordenadores mediante interfaz gráfica, logrando alto rendimiento con pocos parámetros.",
+    "problema": "Los agentes de IA para operar ordenadores, especialmente los de código abierto, aún no alcanzan el rendimiento de los sistemas cerrados cuando se basan únicamente en la interfaz gráfica (GUI), limitando su utilidad práctica para interactuar con software sin APIs o CLIs.",
+    "propuesta": "Se propone Youtu-VL-GUI, un agente IA de código abierto que opera exclusivamente a través de la GUI (screenshots, ratón, teclado) en macOS, Windows y Ubuntu. Utiliza un modelo compacto y técnicas de fine-tuning supervisado y aprendizaje por refuerzo sobre demostraciones verificadas, optimizando la interacción en contextos largos.",
+    "resultados": "En evaluación GUI-only, Youtu-VL-GUI supera a modelos de código abierto más grandes. En macOS, logra 75.0% en MacAgentBench y 89.6% en MacArena. En Ubuntu, obtiene 56.1% en OSWorld2.1 (flujos de trabajo largos). En Windows, alcanza 67.5% en Windows Agent Arena, compitiendo con modelos mucho mayores.",
+    "por_que_importa": "Demuestra que es posible lograr un alto rendimiento en el control de ordenadores mediante GUI con modelos de IA de código abierto y compactos, abriendo la puerta a asistentes de IA más accesibles y transparentes para la operación general de sistemas operativos.",
+    "tags": [
+      "IA",
+      "Ciberseguridad",
+      "Agentes IA",
+      "Interfaz Gráfica",
+      "Código Abierto",
+      "Automatización"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-31T20:03:39Z"
+  },
+  "arxiv:2612.47800": {
+    "tldr": "TOWER es un nuevo benchmark para robótica que evalúa la manipulación bimanual compleja y de largo alcance en entornos físicamente realistas.",
+    "problema": "Los benchmarks actuales para robótica se centran en tareas cortas y poco acopladas, sin reflejar la complejidad de la manipulación bimanual de largo alcance donde las acciones tienen consecuencias acumulativas y alteran la física de la escena.",
+    "propuesta": "Se introduce TOWER, un benchmark basado en estructuras físicas (Jenga) que define seis familias de tareas de manipulación bimanual de largo alcance, con demostraciones reales y simuladas, y un pipeline Real2Sim para calibrar la simulación con la realidad.",
+    "resultados": "Se evaluaron cuatro arquitecturas de políticas, mostrando que las métricas de progreso revelan un rendimiento significativo (11.9%-77.5% de finalización parcial) que el éxito binario oculta. Se observó menor progreso a mayor altura y una fuerte correspondencia real-sim (Pearson r = 0.880, MMRV normalizado 0.1217).",
+    "por_que_importa": "TOWER proporciona un entorno unificado y reproducible para investigar cómo las políticas de IA manejan el cambio estructural inducido por la interacción y para evaluar sistemáticamente el rendimiento de políticas en el mundo real y simulado.",
+    "tags": [
+      "robótica",
+      "manipulación bimanual",
+      "benchmark",
+      "IA",
+      "física simulada",
+      "Real2Sim"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2026-12-31T20:03:48Z"
   }
 }

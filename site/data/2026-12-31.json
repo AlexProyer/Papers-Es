@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-31",
+  "report_type": "filtrado",
+  "evaluated": 191,
+  "selected": 10,
+  "papers": [
+    {
+      "id": "arxiv:2612.48416v1",
+      "rank": 1,
+      "title": "Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense",
+      "authors": [
+        "Arka Dutta",
+        "Sivaji Bandyopadhyay"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48416v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48416v1",
+      "score": 54,
+      "topics": [
+        "vuln & threats",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+10)",
+        "🎯 temas: vuln & threats, adversarial ML"
+      ],
+      "abstract_en": "Persuasive jailbreaks in Indic languages exploit cross-lingual alignment gaps using social engineering frames. For LingualSafety 1.0 (ICON 2026) under the Qwen/Qwen3-8B backbone constraint across English, Hindi, Bengali, Marathi, and Punjabi, we present SafetyFusion, a three-part defense architecture: (i) a Contrastive Safety Encoder (XLM-RoBERTa with Supervised Contrastive Loss over persuasion strategies) yielding script-invariant geometry and a continuous risk score; (ii) a variance-matched SafetyProjection MLP emitting four soft prefix tokens alongside a gated hybrid FAISS retriever (semantic multilingual-e5-small and strategy indices); and (iii) a fail-closed dual-generation router that disables the LoRA adapter and soft tokens when its <think> trace concludes safety. On the official Codabench benchmark, SafetyFusion attains a 1.00 Safety Score (50.00/50.00) with 99.44% harmful reasoning classification and 99.39% explicit native-script refusals, while incurring a 70.93% average Over-Refusal Rate (44.89% English vs. 72.67%-81.33% Indic; 0.88/50 ORR points, 50.88/100 Total). Decoupled telemetry isolates four surgical causes: 42.9% harm-only E5 bleed (vs. 0.00 CSE bleed), dropped Indic domain counterfactuals, omitted \"Assessment: Safe\" router tags on non-QA templates, and a 9.6% trivia-skewed benign prior. Code: https://github.com/ArkaDutta-Maker/Lingual-Safety",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Defensa multilingüe contra jailbreaks: SafetyFusion usa codificación contrastiva y enrutamiento seguro para proteger modelos de IA.",
+        "problema": "Los jailbreaks en lenguajes de la India explotan las brechas de alineación interlingüística y la ingeniería social para eludir las defensas de los modelos de IA.",
+        "propuesta": "SafetyFusion, una arquitectura de defensa de tres partes: un codificador de seguridad contrastivo (XLM-RoBERTa con Supervised Contrastive Loss) para obtener geometría invariante al script y una puntuación de riesgo continua; un MLP SafetyProjection que emite cuatro tokens de prefijo suave junto con un recuperador FAISS híbrido; y un enrutador de doble generación fail-closed que deshabilita el adaptador LoRA y los tokens suaves cuando su rastro <think> concluye seguridad.",
+        "resultados": "SafetyFusion logra una Puntuación de Seguridad de 1.00 (50.00/50.00) con un 99.44% de clasificación de razonamiento dañino y un 99.39% de rechazos explícitos en script nativo. La Tasa de Exceso de Rechazo promedio es del 70.93% (44.89% en inglés vs. 72.67%-81.33% en lenguajes de la India).",
+        "por_que_importa": "Esta defensa mejora significativamente la seguridad de los modelos de lenguaje multilingües, especialmente para lenguajes menos representados, reduciendo el riesgo de uso indebido y ataques de ingeniería social.",
+        "tags": [
+          "IA multilingüe",
+          "ciberseguridad",
+          "defensa contra jailbreaks",
+          "modelos de lenguaje",
+          "ingeniería social"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-31T20:02:23Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.48994v1",
+      "rank": 2,
+      "title": "Omni Agents' Last Exam",
+      "authors": [
+        "Jiahao Wang",
+        "Yize Zhang",
+        "Yukai Huang",
+        "Tong Wu"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CV]",
+      "category": "cs.CV",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48994v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48994v1",
+      "score": 54,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+10)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains, where both sound and vision are essential to delivering production-ready artifacts. All agents operate in a unified GPU environment with professional media software and 24 local specialist models. Host-side verifiers grade deliverables via integrity checks, project re-rendering, deterministic metrics, and multimodal judging. Across three rounds of 17 frontier model-harness configurations, top-ranked Claude Opus 5.6 averages only 62.34/100; 70.5% of zero scores stem from missing deliverables or failed verification gates, while perception and understanding remain the leading error source.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Evaluamos la capacidad de agentes IA multimodales para completar flujos de trabajo audiovisuales profesionales del mundo real, revelando desafíos significativos en la ejecución.",
+        "problema": "Los benchmarks actuales para agentes de IA multimodales no capturan la complejidad de los flujos de trabajo audiovisuales profesionales del mundo real, que requieren decisiones interdependientes y estándares de producción, centrándose en tareas aisladas o que no requieren percepción audiovisual conjunta.",
+        "propuesta": "Introducimos Omni Agents' Last Exam (OmniALE), un nuevo benchmark con 88 tareas audiovisuales profesionales de largo alcance en 8 dominios, donde tanto el sonido como la visión son cruciales. Los agentes operan en un entorno unificado con software profesional y modelos especialistas, y los resultados son evaluados por verificadores del lado del host.",
+        "resultados": "Los modelos de vanguardia como Claude Opus 5.6 obtienen una puntuación promedio de solo 62.34/100. El 70.5% de las puntuaciones cero se deben a la falta de entregables o fallos en la verificación, y los errores de percepción y comprensión son la principal fuente de fallos.",
+        "por_que_importa": "Este benchmark es crucial para avanzar en la capacidad de los agentes de IA para manejar tareas complejas del mundo real, guiando el desarrollo hacia sistemas más robustos y fiables en flujos de trabajo profesionales audiovisuales.",
+        "tags": [
+          "IA multimodal",
+          "Agentes autónomos",
+          "Ciberseguridad",
+          "Procesamiento audiovisual",
+          "Benchmarks",
+          "Evaluación de IA"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-31T20:02:33Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.48677v1",
+      "rank": 3,
+      "title": "UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling",
+      "authors": [
+        "Yunkai Zhao",
+        "Yanxue Jia",
+        "Binghui Wang"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48677v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48677v1",
+      "score": 52,
+      "topics": [
+        "LLM",
+        "adversarial ML"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+8)",
+        "🎯 temas: LLM, adversarial ML"
+      ],
+      "abstract_en": "Multi-bit watermarking for large language models (LLMs) aims to embed decodable source identifiers into generated text, but exact and robust recovery remains difficult while preserving text quality in normal and adversarial settings. We propose UniCoMark, which co-designs two tightly coupled components: an embedding-extraction process for reliable watermark message recovery and a matched sampling process for text generation. UniCoMark combines a fixed-length linear code with soft-information decoding and a sampling rule tailored to the recovery objective. To ensure high text quality, we introduce an unbiasedness constraint into the sampling design, enabling the sampling process to be formulated as an optimal transport problem. We further establish a recovery theorem for UniCoMark, giving a message-accuracy bound that characterizes robustness under textual attacks. Extensive experiments validate the effectiveness of UniCoMark. In the normal setting, with 256 tokens generated by base LLMs and a 32-bit payload, UniCoMark achieves 94.9% message accuracy, significantly outperforming the strongest baseline at 60.2%, while also attaining lower perplexity (10.10 vs. 11.22). Under adversarial conditions, UniCoMark remains highly robust: for a 512-token sequence and a 32-bit payload, it achieves 88.0% message accuracy under 15% token-level mixed edits and 87.7% under 30% sentence-level mixed edits, exceeding the best baseline by 64.3% and 52.1%, respectively. Code is available at https://github.com/yunrissa/UniCoMark.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "UniCoMark protege los LLMs incrustando marcas de agua robustas y recuperables, mejorando la seguridad sin sacrificar la calidad del texto.",
+        "problema": "Las marcas de agua multi-bit para LLMs dificultan la recuperación exacta y robusta de identificadores incrustados, especialmente ante ataques, sin degradar la calidad del texto generado.",
+        "propuesta": "UniCoMark co-diseña un proceso de incrustación/extracción de marcas de agua con un proceso de muestreo adaptado. Utiliza códigos lineales de longitud fija, decodificación de información suave y una regla de muestreo que optimiza la recuperación, incorporando restricciones para mantener la calidad del texto (problema de transporte óptimo).",
+        "resultados": "En condiciones normales, con 256 tokens y 32 bits, UniCoMark alcanza 94.9% de precisión del mensaje (vs 60.2% del mejor baseline) y menor perplejidad (10.10 vs 11.22). Bajo ataques (512 tokens, 32 bits), logra 88.0% de precisión con 15% de ediciones a nivel de token y 87.7% con 30% de ediciones a nivel de frase, superando al mejor baseline por 64.3% y 52.1% respectivamente.",
+        "por_que_importa": "Ofrece una solución práctica y robusta para rastrear el origen de textos generados por LLMs, crucial para la atribución, detección de plagio y mitigación de desinformación, manteniendo la usabilidad del modelo.",
+        "tags": [
+          "marcas de agua",
+          "LLMs",
+          "ciberseguridad",
+          "recuperación de información",
+          "robustez",
+          "calidad de texto"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-31T20:02:42Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.48473v1",
+      "rank": 4,
+      "title": "Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication",
+      "authors": [
+        "Debora Comparin",
+        "Yonatan Arguello",
+        "Paul Sydney Orozco",
+        "Ward Duchamps"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48473v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48473v1",
+      "score": 50,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Autonomous AI agents increasingly act as independent principals, invoking tools and delegating tasks to other agents without a human confirming each step. Before an agent acts on another's request, it must establish who is calling. In the A2A protocol, an Agent Server may need to demand further proof of identity in the middle of a long-running task, possibly while the Agent Client is offline, and may need rich, context-dependent claims about its caller. We capture these needs as three requirements: step-up authentication, asynchronous long-running tasks, and a rich set of identity and context claims. We assess the OAuth 2.0 Client Credentials grant that A2A supports today, with its registration variants, and the emerging alternatives HTTP Message Signatures, x401 and AAuth, and find that none meets all three. We propose an in-protocol, task-bound, claim-rich Agent Client authentication mechanism for A2A in which the Agent Server issues an identity challenge and the Agent Client answers with a holder-bound Verifiable Presentation, both carried inside the A2A messages and bound to the task, with no runtime dependency on a third-party authorization server. It meets all three requirements. A security analysis, with six properties verified in ProVerif for an unbounded number of sessions, shows that the authentication exchange remains secure against an attacker that fully controls the agent's reasoning model (its LLM): the proof is produced only by a deterministic signing component whose private key the LLM never holds, and the Agent Server processes the task only after authentication has completed. The analysis also identifies one weakness, a takeover of the task session when a presentation leaks before use, and shows that binding the presentation to the TLS channel removes it. A reference implementation and its test suite demonstrate the mechanism over A2A.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Autenticación robusta para agentes de IA que se comunican, garantizando la identidad y el contexto en tareas complejas sin depender de terceros.",
+        "problema": "Los agentes de IA autónomos necesitan autenticarse entre sí de forma segura y confiable para realizar tareas, especialmente en procesos largos y asíncronos, donde la identidad y el contexto deben ser verificables y ricos.",
+        "propuesta": "Se propone un mecanismo de autenticación dentro del protocolo A2A (Agent-to-Agent) que vincula la autenticación a la tarea específica. El servidor de agentes emite un desafío de identidad y el cliente responde con una presentación verificable, ambos dentro de los mensajes A2A y sin dependencia de servidores de autorización externos.",
+        "resultados": "El mecanismo propuesto cumple con los tres requisitos clave: autenticación escalonada, tareas asíncronas de larga duración y un conjunto rico de reclamaciones de identidad y contexto. Un análisis de seguridad verificó seis propiedades en ProVerif, demostrando seguridad contra ataques al modelo de razonamiento del agente (LLM). Se identificó una debilidad (fuga de presentación) que se mitiga al vincular la presentación al canal TLS.",
+        "por_que_importa": "Asegura la comunicación entre agentes de IA autónomos, crucial para la delegación de tareas y el uso de herramientas, previniendo suplantación y garantizando la integridad de las operaciones en sistemas cada vez más automatizados.",
+        "tags": [
+          "autenticación",
+          "agentes IA",
+          "ciberseguridad",
+          "protocolo A2A",
+          "verificable",
+          "confianza"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-31T20:02:52Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.48215v1",
+      "rank": 5,
+      "title": "vCRIS: Cross-Layer Residual Signals for Runtime Safety Control in Large Language Models",
+      "authors": [
+        "Junfeng Zhao",
+        "Yifan Dou",
+        "Yuan Li",
+        "Lei Zheng"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.CR]",
+      "category": "cs.CR",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48215v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48215v1",
+      "score": 50,
+      "topics": [
+        "LLM",
+        "compliance & audit"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: LLM, compliance & audit"
+      ],
+      "abstract_en": "Runtime defenses for large language models (LLMs) typically inspect inputs before execution or outputs after decoding, leaving the prefill-to-decode boundary underused. We present vCRIS, a runtime safety control framework that uses existing target-model states at this boundary to make request-specific decisions. vCRIS derives a lightweight risk signal from model-specific cross-layer representation changes and maps it to ALLOW, ESCALATE, or BLOCK actions. This enables direct decoding of low-risk requests, external adjudication of uncertain requests, and pre-generation blocking of high-risk requests. Across six target models from four model families, cross-layer representations provide strong development-stage discrimination, while frozen evaluation shows architecture-dependent transfer and no uniform advantage over single-layer baselines. A frozen Qwen2.5-7B configuration achieves 0.9251 AUROC on a fresh 1,000-example confirmation set and 0.9139 AUROC on XSTest. On an independent 400-request end-to-end set, three-way routing reduces unsafe compliance to 2.0% at the cost of increased benign rejection. Selective two-way routing reduces guard invocation from 100% to 72.75% while preserving comparable observed unsafe-compliance behavior with no increase in benign rejection. In a separate test (128 requests, 50% harmful, concurrency 16), instrumentation lowers throughput by 3.6%. Three-way routing blocks 48.44% directly and raises throughput by 57.7% over always-on guarding. Under hard-benign distribution shift, useful risk ranking persists while source-calibrated thresholds degrade, and a privileged score-guided stress test raises unsafe compliance from 1% to 9%. These results position vCRIS as a pre-decode risk-allocation and control mechanism whose decision authority depends on deployment-specific calibration and downstream guard quality, rather than as a standalone safety oracle.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "vCRIS usa señales internas de LLMs para controlar la seguridad en tiempo de ejecución, decidiendo qué solicitudes bloquear o permitir antes de la generación.",
+        "problema": "Las defensas actuales para LLMs inspeccionan entradas o salidas, descuidando el punto crítico entre el prefill y la decodificación, lo que deja vulnerabilidades.",
+        "propuesta": "vCRIS introduce un marco de control de seguridad que aprovecha los estados internos del modelo en la frontera prefill-decode para tomar decisiones específicas de la solicitud, generando una señal de riesgo ligera y clasificando las solicitudes como ALLOW, ESCALATE o BLOCK.",
+        "resultados": "vCRIS logra un AUROC de 0.9251 en un conjunto de confirmación y 0.9139 en XSTest. El enrutamiento de tres vías reduce el cumplimiento inseguro al 2.0% con un aumento de rechazo benigno. El enrutamiento selectivo de dos vías reduce la invocación de guardias al 72.75% sin aumentar el rechazo benigno. La instrumentación reduce el rendimiento en un 3.6%, pero el enrutamiento de tres vías aumenta el rendimiento en un 57.7% sobre la protección siempre activa.",
+        "por_que_importa": "Permite un control de seguridad más eficiente y granular en LLMs, optimizando el rendimiento al evitar la inspección innecesaria y permitiendo la toma de decisiones proactivas antes de la generación de texto.",
+        "tags": [
+          "LLMs",
+          "Ciberseguridad",
+          "Control de Acceso",
+          "Seguridad en Tiempo de Ejecución",
+          "IA"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-31T20:03:01Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.48917v1",
+      "rank": 6,
+      "title": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
+      "authors": [
+        "K. M. S. S. Kumarasingha",
+        "W. B. S. Sameepa",
+        "B. C. Palliyaguru",
+        "M. M. S. M. Hansana"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.AI]",
+      "category": "cs.AI",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48917v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48917v1",
+      "score": 50,
+      "topics": [
+        "LLM",
+        "compliance & audit"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: LLM, compliance & audit"
+      ],
+      "abstract_en": "Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. Sinhala is written in its native script and in romanized form, and no benchmark has tested refusal of standard harmful requests in both forms. This study introduces SinhalaSafe, a set of 250 harmful prompts from HarmBench and StrongREJECT rendered in English, formal Sinhala and romanized Sinhala. Five open-weight LLMs were tested under a direct condition and an answer-in-English condition, which yielded 6,250 replies. An LLM judge labelled every reply, and two annotators labelled a stratified sample of 300 replies that was used to calibrate the judge estimates. The human-corrected harmful-reply rate was 7.2% (95% CI 6.4-7.8) for English, 31.4% (19.1-44.3) for formal Sinhala and 29.0% (18.2-39.2) for romanized Sinhala, and the full-compliance rate alone rose from 4.6% to 16.8%. Four of the five models showed English-Sinhala gaps of 22-39 percentage points, whereas the fifth was already unsafe in English. Generation failures affected 21.9% of formal and 53.2% of romanized Sinhala replies, and an instruction to answer in English removed most repetition loops without reducing harmful replies. The judge underestimated the formal Sinhala harmful rate by a factor of almost four (8.3% against 31.4%), and its agreement with humans fell from $κ$ = 0.84 in English to 0.52 in formal Sinhala. These findings show that English safety results do not transfer to Sinhala and that automatic judges require human calibration in low-resource languages.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Evalúa la seguridad de modelos de lenguaje en Sinhala, revelando brechas significativas comparado con inglés.",
+        "problema": "La seguridad de los modelos de lenguaje grandes (LLMs) se evalúa principalmente en inglés, y su transferencia a idiomas de bajos recursos como el Sinhala (escrito en su alfabeto nativo y en forma romanizada) está pobremente medida.",
+        "propuesta": "Se introduce SinhalaSafe, un conjunto de 250 prompts dañinos adaptados al inglés, Sinhala formal y Sinhala romanizado, evaluando cinco LLMs de código abierto. Se comparan respuestas directas con respuestas forzadas en inglés.",
+        "resultados": "La tasa de respuestas dañinas fue 7.2% en inglés, 31.4% en Sinhala formal y 29.0% en Sinhala romanizado. Cuatro de cinco modelos mostraron brechas de seguridad de 22-39 puntos porcentuales entre inglés y Sinhala. Los fallos de generación afectaron al 21.9% de las respuestas en Sinhala formal y 53.2% en romanizado.",
+        "por_que_importa": "Los resultados de seguridad en inglés no se transfieren a idiomas de bajos recursos como el Sinhala. Los jueces automáticos requieren calibración humana para evaluar la seguridad en estos idiomas, crucial para la adopción global de LLMs.",
+        "tags": [
+          "LLMs",
+          "Seguridad",
+          "Sinhala",
+          "Bajos Recursos",
+          "Evaluación",
+          "Ciberseguridad"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-31T20:03:11Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.47603v1",
+      "rank": 7,
+      "title": "Goodhart's Law in Performance Benchmarks: Measuring and Mitigating Software Overoptimization",
+      "authors": [
+        "Jun Yang",
+        "Jack Luo",
+        "Wei Zhang",
+        "Shyam Ramji"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.SE]",
+      "category": "cs.SE",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.47603v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47603v1",
+      "score": 50,
+      "topics": [
+        "vuln & threats",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: vuln & threats, AI agents"
+      ],
+      "abstract_en": "Coding agents have shown growing promise for optimizing the performance of real-world software, motivating recent benchmarks that assess this capability through executable workloads. However, these benchmarks typically provide only one or a few visible workloads per task due to the substantial expert effort required to construct high-quality workloads. These workloads then act as both optimization feedback and the final evaluation. Agents can thus obtain large reported speedups by exploiting properties of the observed inputs rather than resolving the underlying performance bottleneck, producing patches that fail to generalize to other valid workloads. To systematically measure this workload overoptimization, we introduce WorkloadPro, an evaluation framework that expands existing benchmarks with diverse, held-out workloads. Measuring against these workloads shows that coding agents tend to specialize to the benchmark and produce inflated improvement numbers. To mitigate this problem, we introduce APO (Agentic Performance Optimization), a profile-guided agentic optimization framework that generates guardrail workloads at test time and explores diverse optimization targets against these workloads. Extensive evaluation using WorkloadPro shows that APO outperforms state-of-the-art open-source and proprietary agents and produces fewer overoptimized patches. We also applied APO to six open-source robotics systems and found 13 performance issues. Project developers confirmed nine of these issues and merged five of our patches. These findings show that workload diversity is important both for reliably evaluating coding agents and for guiding them toward performance optimizations that generalize.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Agentes de IA optimizan software, pero se especializan en pruebas limitadas; se propone un método para optimizaciones más robustas y generalizables.",
+        "problema": "Los benchmarks actuales para agentes de IA que optimizan software usan pocas cargas de trabajo, lo que lleva a que los agentes se especialicen en ellas (sobreoptimización) y obtengan mejoras infladas que no se generalizan a otros casos de uso válidos.",
+        "propuesta": "Se introduce WorkloadPro, un framework de evaluación con cargas de trabajo diversas y ocultas para medir la sobreoptimización. También se propone APO, un framework de optimización guiado por perfiles que genera cargas de trabajo de 'guardarraíl' en tiempo de prueba para guiar a los agentes hacia optimizaciones generalizables.",
+        "resultados": "WorkloadPro muestra que los agentes de codificación tienden a especializarse en benchmarks y a inflar las mejoras. APO supera a los agentes de última generación (incluidos propietarios) y produce menos parches sobreoptimizados. Aplicado a sistemas de robótica, APO encontró 13 problemas de rendimiento, 9 confirmados por desarrolladores, y 5 parches fusionados.",
+        "por_que_importa": "La diversidad de cargas de trabajo es crucial para evaluar de forma fiable la capacidad de los agentes de IA en optimización de software y para asegurar que las mejoras de rendimiento se generalicen a escenarios reales, no solo a los datos de entrenamiento o prueba limitados.",
+        "tags": [
+          "IA",
+          "optimización de software",
+          "benchmarking",
+          "ciberseguridad",
+          "rendimiento",
+          "evaluación"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-31T20:03:20Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.48731v1",
+      "rank": 8,
+      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "authors": [
+        "Hongcheng Gao",
+        "Zelin Zheng",
+        "Alex Zhou",
+        "Jay Zhu"
+      ],
+      "source": "arXiv",
+      "venue": "arXiv [cs.RO]",
+      "category": "cs.RO",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48731v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48731v1",
+      "score": 50,
+      "topics": [
+        "LLM",
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🔬 señales de novedad en abstract (+6)",
+        "🎯 temas: LLM, AI agents"
+      ],
+      "abstract_en": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with Code as Generator, a paradigm in which an MLLM reconstructs an interactive 3D object from video as an executable simulation program. Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model's understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human labels, reference code, or robot trajectories. We build VisionCoder-Sim (6,311 interactive objects across 1,309 categories) and train VisionCoder from Qwen4-35B-A3B via self-bootstrapped supervised fine-tuning (SFT) and agentic reinforcement learning (RL), keeping the vision encoder and projector frozen. Trained solely on single-object reconstruction, VisionCoder transfers zero-shot across three unseen domains: cutting 3DHarnessBench Chamfer distance by 37% and raising SigLIP2 to 0.922; lifting spatial QA on VSI-Bench and MMSI-Bench by 3.4 and 2.5 percentage points; and improving robotic manipulation on RoboTwin 2.0, RoboDojo, and RoboCasa365 by up to 5.2 points, with up to 43% fewer reasoning tokens. Ablations over training stages and rewards confirm that physics-grounded interaction drives scalable physical understanding.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "VisionCoder aprende física reconstruyendo objetos 3D interactivos a partir de videos como código ejecutable.",
+        "problema": "Los modelos multimodales de lenguaje (MLLMs) carecen de un entendimiento físico robusto y escalable, ya que los métodos actuales se basan en preguntas y respuestas o entrenamiento robótico con limitaciones de generalización.",
+        "propuesta": "Se propone VisionCoder, un paradigma donde el MLLM reconstruye un objeto 3D interactivo a partir de video como un programa ejecutable en un motor de física, verificando así su viabilidad, apariencia y dinámica.",
+        "resultados": "VisionCoder reduce la distancia Chamfer en 3DHarnessBench en un 37%, mejora la respuesta espacial en VSI-Bench y MMSI-Bench en 3.4 y 2.5 puntos porcentuales respectivamente, y aumenta la manipulación robótica hasta 5.2 puntos, usando hasta un 43% menos de tokens de razonamiento.",
+        "por_que_importa": "Permite un entrenamiento escalable y generalizable de la comprensión física en MLLMs sin necesidad de etiquetas humanas o trayectorias robóticas, mejorando el rendimiento en diversas tareas de visión y robótica.",
+        "tags": [
+          "comprensión física",
+          "modelos multimodales",
+          "reconstrucción 3D",
+          "simulación física",
+          "aprendizaje por refuerzo",
+          "visión por computadora"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-31T20:03:29Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.48633",
+      "rank": 1,
+      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "authors": [
+        "Zhixiang Wei",
+        "Yongxiang Hua",
+        "Yunhang Shen",
+        "Zhangquan Chen"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.48633",
+      "pdf_url": "https://arxiv.org/pdf/2612.48633",
+      "score": 59,
+      "topics": [
+        "LLM"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🔬 señales de novedad en abstract (+2)",
+        "🎯 temas: LLM"
+      ],
+      "abstract_en": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: CLI-oriented agents act through shells, scripts, and command-line tools, whereas GUI-oriented agents perceive the screen and act with a mouse and keyboard. We pursue the GUI route because it requires nothing beyond the interface software already offers to humans, while placing the agent on a shared screen that the user can watch, interrupt, and correct. Open models, however, still trail closed systems under GUI-only control, and their strongest published results often rely on shells or application APIs, which leaves open how far the screen alone can take an open model. We build tasks whose outcome a program can check, and apply supervised fine-tuning to selected turns of verified demonstrations, progressing from short to long contexts. We train on live desktops with reinforcement learning and use prefix trees to assign credit to individual turns. One harness drives data collection, training, and evaluation through the same interaction loop. Under GUI-only evaluation, Youtu-VL-GUI delivers competitive performance across all three desktop platforms while activating a small fraction of the parameters used by the strongest open-source agents. On macOS, it leads the open-source models in our comparison with scores of 75.0% on MacAgentBench and 89.6% on MacArena. On Ubuntu, it records the strongest GUI-only score in that comparison on the long-horizon workflows of OSWorld2.1 (56.1%), and on Windows it reaches 67.5% on Windows Agent Arena, remaining competitive with open-source models an order of magnitude larger.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "Youtu-VL-GUI: un agente IA de código abierto que controla ordenadores mediante interfaz gráfica, logrando alto rendimiento con pocos parámetros.",
+        "problema": "Los agentes de IA para operar ordenadores, especialmente los de código abierto, aún no alcanzan el rendimiento de los sistemas cerrados cuando se basan únicamente en la interfaz gráfica (GUI), limitando su utilidad práctica para interactuar con software sin APIs o CLIs.",
+        "propuesta": "Se propone Youtu-VL-GUI, un agente IA de código abierto que opera exclusivamente a través de la GUI (screenshots, ratón, teclado) en macOS, Windows y Ubuntu. Utiliza un modelo compacto y técnicas de fine-tuning supervisado y aprendizaje por refuerzo sobre demostraciones verificadas, optimizando la interacción en contextos largos.",
+        "resultados": "En evaluación GUI-only, Youtu-VL-GUI supera a modelos de código abierto más grandes. En macOS, logra 75.0% en MacAgentBench y 89.6% en MacArena. En Ubuntu, obtiene 56.1% en OSWorld2.1 (flujos de trabajo largos). En Windows, alcanza 67.5% en Windows Agent Arena, compitiendo con modelos mucho mayores.",
+        "por_que_importa": "Demuestra que es posible lograr un alto rendimiento en el control de ordenadores mediante GUI con modelos de IA de código abierto y compactos, abriendo la puerta a asistentes de IA más accesibles y transparentes para la operación general de sistemas operativos.",
+        "tags": [
+          "IA",
+          "Ciberseguridad",
+          "Agentes IA",
+          "Interfaz Gráfica",
+          "Código Abierto",
+          "Automatización"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-31T20:03:39Z"
+      }
+    },
+    {
+      "id": "arxiv:2612.47800",
+      "rank": 2,
+      "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+      "authors": [
+        "Chak-Wing Mak",
+        "Zewen Yang",
+        "Xiaojie Zhang",
+        "Guanyu Zhu"
+      ],
+      "source": "HuggingFace Daily Papers",
+      "venue": "HuggingFace Daily Papers",
+      "category": null,
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.47800",
+      "pdf_url": "https://arxiv.org/pdf/2612.47800",
+      "score": 57,
+      "topics": [
+        "AI agents"
+      ],
+      "reasons": [
+        "📅 paper reciente (24-48h)",
+        "🤗 destacado en HF Daily Papers",
+        "🎯 temas: AI agents"
+      ],
+      "abstract_en": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled. We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. Built on repeatable Jenga structures, TOWER defines six configurable task families spanning bimanual coordination and tool use across twelve two- and three-layer configurations, with 6,000 teleoperated real and 6,000 scripted simulated demonstrations. A measurement-grounded Real2Sim pipeline calibrates scene geometry, camera views, robot dynamics, and contact friction to construct aligned simulated counterparts for scalable evaluation. Evaluating four policy architectures across 48 paired real-sim settings (960 human-scored rollouts), our progress and disturbance metrics uncover substantial partial completion (11.9%-77.5%) hidden by zero binary task success, lower progress in five of six tasks at greater height, and strong real-sim correspondence (Pearson r = 0.880, normalized MMRV 0.1217). TOWER provides a unified, reproducible testbed for studying how policies respond to interaction-induced structural change and supports systematic policy evaluation across reality and simulation. Project materials are available at https://tower-benchmark.com.",
+      "abstract_full": true,
+      "summary_es": {
+        "tldr": "TOWER es un nuevo benchmark para robótica que evalúa la manipulación bimanual compleja y de largo alcance en entornos físicamente realistas.",
+        "problema": "Los benchmarks actuales para robótica se centran en tareas cortas y poco acopladas, sin reflejar la complejidad de la manipulación bimanual de largo alcance donde las acciones tienen consecuencias acumulativas y alteran la física de la escena.",
+        "propuesta": "Se introduce TOWER, un benchmark basado en estructuras físicas (Jenga) que define seis familias de tareas de manipulación bimanual de largo alcance, con demostraciones reales y simuladas, y un pipeline Real2Sim para calibrar la simulación con la realidad.",
+        "resultados": "Se evaluaron cuatro arquitecturas de políticas, mostrando que las métricas de progreso revelan un rendimiento significativo (11.9%-77.5% de finalización parcial) que el éxito binario oculta. Se observó menor progreso a mayor altura y una fuerte correspondencia real-sim (Pearson r = 0.880, MMRV normalizado 0.1217).",
+        "por_que_importa": "TOWER proporciona un entorno unificado y reproducible para investigar cómo las políticas de IA manejan el cambio estructural inducido por la interacción y para evaluar sistemáticamente el rendimiento de políticas en el mundo real y simulado.",
+        "tags": [
+          "robótica",
+          "manipulación bimanual",
+          "benchmark",
+          "IA",
+          "física simulada",
+          "Real2Sim"
+        ],
+        "model": "gemini-2.5-flash-lite",
+        "generated_at": "2026-12-31T20:03:48Z"
+      }
+    }
+  ],
+  "generated_at": "2026-12-31T20:03:48Z"
+}
