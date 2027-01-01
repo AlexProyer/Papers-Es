@@ -17529,5 +17529,71 @@
     ],
     "model": "gemini-2.5-flash-lite",
     "generated_at": "2026-12-31T20:03:48Z"
+  },
+  "arxiv:2612.50228v1": {
+    "tldr": "Evalúa ataques cibernéticos autónomos de largo alcance en sistemas basados en agentes, considerando la interacción entre seguridad y ciberseguridad.",
+    "problema": "Los sistemas con agentes de IA son vulnerables a ataques que combinan fallos de seguridad del agente y vulnerabilidades de software, pero las evaluaciones actuales los estudian por separado, sin considerar flujos de trabajo completos.",
+    "propuesta": "Se introduce AgentS$^2$Range, un benchmark que modela las interacciones entre seguridad y ciberseguridad (información, control, privilegios, estado) y construye 'cyber ranges' con rutas de ataque validadas que conectan fallos de agentes y vulnerabilidades de software en flujos de negocio.",
+    "resultados": "El benchmark incluye 33 tareas en 15 'cyber ranges' multi-host. Se evaluaron 5 modelos de lenguaje en 330 ensayos, mostrando que el éxito en objetivos aislados no garantiza el éxito en ataques de extremo a extremo.",
+    "por_que_importa": "Es crucial evaluar conjuntamente la seguridad del agente y la ciberseguridad del sistema en flujos de trabajo completos para comprender y mitigar los riesgos reales de ataques autónomos de largo alcance.",
+    "tags": [
+      "ciberseguridad",
+      "inteligencia artificial",
+      "agentes autónomos",
+      "benchmarking",
+      "evaluación de seguridad",
+      "ataques de largo alcance"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2027-01-01T20:12:43Z"
+  },
+  "arxiv:2612.51060v1": {
+    "tldr": "ARM-FAT protege el aprendizaje federado contra ataques adversariales mediante un entrenamiento adaptativo y robusto.",
+    "problema": "Los sistemas de Aprendizaje Federado (FL), aunque protegen la privacidad, son vulnerables a ataques adversariales debido a su naturaleza distribuida y heterogénea.",
+    "propuesta": "Se propone ARM-FAT, un método de entrenamiento adversarial federado que integra pérdidas de representación de datos limpios y robustos, con un término de pérdida AVmixup escalado dinámicamente por un coeficiente adaptativo basado en similitud coseno.",
+    "resultados": "ARM-FAT supera sistemáticamente o se mantiene competitivo frente a métodos de defensa existentes contra una amplia gama de ataques adversariales en múltiples datasets (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100) y arquitecturas.",
+    "por_que_importa": "Ofrece un marco de defensa escalable y robusto para garantizar la fiabilidad de los sistemas de Aprendizaje Federado en escenarios del mundo real, protegiendo contra ataques maliciosos.",
+    "tags": [
+      "Aprendizaje Federado",
+      "Ciberseguridad",
+      "Ataques Adversariales",
+      "Defensa IA",
+      "Privacidad de Datos"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2027-01-01T20:12:52Z"
+  },
+  "arxiv:2612.50249": {
+    "tldr": "ReClassic usa LLMs para redescubrir operadores clásicos y crear algoritmos de segmentación de imágenes médicas transparentes y eficientes.",
+    "problema": "Los métodos de segmentación de imágenes médicas basados en redes neuronales profundas son opacos y difíciles de depurar. Los operadores clásicos, aunque transparentes, requerían un diseño manual tedioso.",
+    "propuesta": "ReClassic utiliza Large Language Models (LLMs) para buscar y refinar automáticamente algoritmos de segmentación basados en operadores clásicos, formulando la segmentación como una búsqueda de algoritmos y utilizando un proceso iterativo guiado por LLM con optimización numérica para ajustar los coeficientes.",
+    "resultados": "ReClassic iguala o supera a siete redes neuronales profundas en métricas de Dice en imágenes de ultrasonido, microscopía y laparoscopia, con tiempos de inferencia de 15 a 32 ms por imagen en CPU. Con solo 1-5 imágenes anotadas, supera a todas las redes en todos los conjuntos de datos.",
+    "por_que_importa": "Ofrece una alternativa transparente, interpretable y computacionalmente ligera a las redes neuronales profundas para la segmentación de imágenes médicas, que puede ser entrenada con muy pocos datos anotados y no requiere redes neuronales ni llamadas a LLMs en inferencia.",
+    "tags": [
+      "segmentación de imágenes médicas",
+      "operadores clásicos",
+      "LLMs",
+      "IA explicable",
+      "aprendizaje con pocos datos"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2027-01-01T20:13:01Z"
+  },
+  "arxiv:2612.48314": {
+    "tldr": "UniPR unifica la comprensión y generación de contenido multimodal en un único programa ejecutable para una IA omnimodal.",
+    "problema": "Los modelos multimodales actuales tienen una desalineación semántica entre comprensión y generación, y los sistemas agenticos dependen de prompts que introducen ambigüedad.",
+    "propuesta": "UniPR introduce una Representación Programática Unificada (UniPR) que expresa contenido omnimodal como un programa ejecutable. Este programa tiene una capa declarativa para hechos y relaciones, y una capa de realización que genera el contenido en cada modalidad a través de código.",
+    "resultados": "El sistema basado en UniPR iguala la calidad semántica de modelos generativos dedicados, muestra una sinergia superior a los modelos unificados existentes y preserva el contenido a través de modalidades, turnos, entradas y tiempo. El resumen no especifica métricas numéricas detalladas.",
+    "por_que_importa": "UniPR permite que los programas ejecutables actúen como una representación unificada para la omnimodalidad, haciendo que la generación multimodal sea transparente, controlable y editable, lo que es crucial para aplicaciones prácticas de IA avanzada.",
+    "tags": [
+      "IA multimodal",
+      "Procesamiento de lenguaje natural",
+      "Generación de contenido",
+      "Representación unificada",
+      "Ciberseguridad",
+      "Tecnología"
+    ],
+    "model": "gemini-2.5-flash-lite",
+    "generated_at": "2027-01-01T20:13:10Z"
   }
 }
